@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="leaflet" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 489.58 241.38">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Dégradé_sans_nom_4);
+      }
+
+      .st1 {
+        fill: url(#Dégradé_sans_nom_2);
+      }
+
+      .st2 {
+        fill: url(#Dégradé_sans_nom_3);
+      }
+
+      .st3 {
+        fill: url(#Dégradé_sans_nom);
+      }
+
+      .st4 {
+        fill: #3c3c3b;
+        fill-rule: evenodd;
+      }
+    </style>
+    <linearGradient id="Dégradé_sans_nom" data-name="Dégradé sans nom" x1="1280.55" y1="-1207.08" x2="1374.6" y2="-1207.08" gradientTransform="translate(-806.6185 -1256.9875) rotate(9.6) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#89c442"/>
+      <stop offset="1" stop-color="#74b844"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_2" data-name="Dégradé sans nom 2" x1="1282.68" y1="-1210.89" x2="1363.88" y2="-1210.89" gradientTransform="translate(-815.5919 -1262.6733) rotate(9.6) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#74b844"/>
+      <stop offset="1" stop-color="#4a9634"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_3" data-name="Dégradé sans nom 3" x1="831.81" y1="2984.78" x2="989.58" y2="2984.78" gradientTransform="translate(288.6032 -3008.7283) rotate(161.46) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c1ea71"/>
+      <stop offset="1" stop-color="#acda55"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_4" data-name="Dégradé sans nom 4" x1="835.4" y1="2976.21" x2="972.88" y2="2976.21" gradientTransform="translate(288.6106 -3008.5848) rotate(161.46) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#acda55"/>
+      <stop offset="1" stop-color="#89c442"/>
+    </linearGradient>
+  </defs>
+  <path class="st3" d="M254.44,92.39c2.24,2.61,46.1,17.22,61.35,34.97,15.25,17.76,21.9,33.6,19.75,48.84-2.15,15.23-11.47,14.98-15.54,20.53-4.07,5.54-9.69,12.38-20.49,11.66-14.14-.95-28.72-8.02-39.25-32.54-10.53-24.53-9.72-47.57-8.88-60.35.84-12.78,3.04-23.11,3.04-23.11h.02Z"/>
+  <path class="st1" d="M251.81,100.6l65.69,97.93-3.03,3.38"/>
+  <path class="st4" d="M.05,236.71l.61-4.33c17.52-9.34,39.35-12.94,57.11-21.95,5.33,2.4,7.7-1.06,13.38-.74,2.06,1.86-2.6,4.35,2.97,3.97,12.65,1.68,24.97-.68,37.41-1.74,13.12-1.12,26.15.13,39.02-.63,4.11-.24,10.44-5.93,15.48-3.1,2.28,4.13-7.44,4.49-4.83,9.05,25.76,6.06,90.19,31.68,101.21,3.81.15,1.7-1.93,5.06,1.11,4.59,21.72-9.72,58.63-30.71,65.13-36.21,7.14-6.04,16.66-5.85,26-8,16.82-3.87,34.77-7.81,49.33-16.29,9,6.25,27.84,9.36,37.91,7.18,10.51-2.28,26.82-19.73,35.55-25.9,3.43-2.42,8.45-7.13,12.14-4.46-2.48,1.7.44,6.68-2.6,5.82-1.59-3.04-4.76.47-7.07-.12-8.79,7.21-17.92,13.96-26.88,20.94-4.18,2.57,4.03,5.23-.87,6.07-23.14,4.6-58.38-6.92-72.97,9.07-23.11,7.91-44.98,9.92-67.76,22.2-13.09,7.06-29.1,19.9-42.73,26.65-2.31,1.15-5.69,1.55-8.42,3.23-3.32,2.04-4.14,4.6-6.94,5.2-6.98,1.51-21.4-2.14-30.48-3.46-30.28-4.4-62.61-16.74-91.18-18.31-11.3-.62-24.64,1.17-37.42,1.75-27.15,1.22-44.13,1.87-65.9,9.19-8.9,3-22.59,10.93-28.36,6.58L.05,236.71Z"/>
+  <path class="st2" d="M419.58,0c-3.05,4.94-72.6,40.81-93.47,74.47-20.87,33.67-26.83,60.17-19.26,85.09,7.56,24.92,22.03,23.79,30.27,32.01,8.25,8.22,19.44,18.19,37.3,14.17,23.4-5.28,45.94-20.89,57.16-64.65,11.21-43.77,3.86-82.09-.88-103.25-4.74-21.15-11.12-37.84-11.12-37.84H419.58Z"/>
+  <path class="st0" d="M418.4,7.39l-84.34,180.89,4.95,4.97"/>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="mapbox" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 177.8 177.8">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #4264fb;
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M88.9,0C39.8,0,0,39.8,0,88.9s39.8,88.9,88.9,88.9,88.9-39.8,88.9-88.9S138,0,88.9,0ZM131.1,110.7c-30.4,30.4-84.7,20.7-84.7,20.7,0,0-9.8-54.2,20.7-84.7,16.9-16.9,44.9-16.2,62.6,1.4C147.4,65.7,148,93.8,131.1,110.7H131.1Z"/>
+  <polygon class="st0" points="99.1 52.1 90.4 70 72.5 78.7 90.4 87.4 99.1 105.3 107.8 87.4 125.7 78.7 107.8 70 99.1 52.1"/>
+</svg>

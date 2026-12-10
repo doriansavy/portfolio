@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg class="logo arcgisonline" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 56 64">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .ao0 {
+        fill: url(#Dégradé_sans_nom_6);
+      }
+
+      .ao1 {
+        fill: url(#Dégradé_sans_nom_4);
+      }
+
+      .ao2 {
+        fill: url(#Dégradé_sans_nom_5);
+      }
+
+      .ao3 {
+        fill: #fff;
+      }
+    </style>
+    <radialGradient id="Dégradé_sans_nom_4" data-name="Dégradé sans nom 4" cx="-31.19" cy="72.92" fx="-31.19" fy="72.92" r="50.32" gradientTransform="translate(77.02 126.49) scale(1.08 -1.08)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#858dff"/>
+      <stop offset=".52" stop-color="#5864fa"/>
+    </radialGradient>
+    <linearGradient id="Dégradé_sans_nom_5" data-name="Dégradé sans nom 5" x1="28" y1="65.32" x2="28" y2="1.32" gradientTransform="translate(0 65.32) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4551e0" stop-opacity="0"/>
+      <stop offset=".07" stop-color="#4551e0" stop-opacity=".02"/>
+      <stop offset=".15" stop-color="#4551e0" stop-opacity=".07"/>
+      <stop offset=".22" stop-color="#4551e0" stop-opacity=".17"/>
+      <stop offset=".3" stop-color="#4551e0" stop-opacity=".3"/>
+      <stop offset=".38" stop-color="#4551e0" stop-opacity=".46"/>
+      <stop offset=".46" stop-color="#4551e0" stop-opacity=".67"/>
+      <stop offset=".5" stop-color="#4551e0" stop-opacity=".8"/>
+      <stop offset=".6" stop-color="#4551e0" stop-opacity=".78"/>
+      <stop offset=".71" stop-color="#4551e0" stop-opacity=".73"/>
+      <stop offset=".82" stop-color="#4551e0" stop-opacity=".63"/>
+      <stop offset=".93" stop-color="#4551e0" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#4551e0" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_6" data-name="Dégradé sans nom 6" x1="34.55" y1="61.54" x2="5.01" y2="10.37" gradientTransform="translate(0 65.32) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8087ff"/>
+      <stop offset=".06" stop-color="#8087ff" stop-opacity=".8"/>
+      <stop offset=".12" stop-color="#8087ff" stop-opacity=".59"/>
+      <stop offset=".19" stop-color="#8087ff" stop-opacity=".41"/>
+      <stop offset=".25" stop-color="#8087ff" stop-opacity=".26"/>
+      <stop offset=".32" stop-color="#8087ff" stop-opacity=".15"/>
+      <stop offset=".38" stop-color="#8087ff" stop-opacity=".07"/>
+      <stop offset=".44" stop-color="#8087ff" stop-opacity=".02"/>
+      <stop offset=".5" stop-color="#8087ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="uuid-8ef96c93-b911-430f-aaf9-d8969dfbec52">
+    <path class="ao1" d="M0,16.72v35.34l27.1,11.75c.57.25,1.23.25,1.8,0l22.72-9.85c2.66-1.15,4.38-3.78,4.38-6.68V11.94L28.9.19c-.57-.25-1.23-.25-1.8,0L4.38,10.04c-2.66,1.15-4.38,3.78-4.38,6.68Z"/>
+    <path class="ao2" d="M26.31,63.23c.43.49,1.04.77,1.69.77s1.26-.28,1.69-.77l12.07-13.74c1.12-1.28,1.74-2.92,1.74-4.62V6.58L28.9.19c-.58-.25-1.23-.25-1.8,0l-14.6,6.33v38.35c0,1.7.62,3.34,1.74,4.62l12.07,13.74Z"/>
+    <path class="ao0" d="M27.1.19L4.37,10.05c-2.65,1.15-4.37,3.76-4.37,6.65v35.36l27.1,11.75c.29.13.59.19.9.19V0c-.31,0-.61.06-.9.19Z"/>
+  </g>
+  <g id="uuid-d6f30754-996a-45ca-af27-089a9bc40825">
+    <path class="ao3" d="M40.64,43.45c.09-.04.19-.04.27,0l5.24,2.59c.05.03.09.08.09.14s-.03.12-.09.14l-11.03,5.44c-.31.15-.66.15-.97,0l-11.03-5.44c-.05-.03-.09-.08-.09-.14s.03-.12.09-.14l5.24-2.59c.09-.04.19-.04.27,0l5.61,2.77c.25.12.54.12.78,0l5.61-2.77h0ZM23.12,36.91c-.05.03-.09.08-.09.14s.03.12.09.14l11.12,5.48c.25.12.54.12.78,0l11.12-5.48c.05-.03.09-.08.09-.14s-.03-.12-.09-.14l-11.38-5.61c-.09-.04-.19-.04-.27,0l-11.38,5.61h0ZM19.87,28.33c-3.34-8.15,7.35-12.68,11.71-5.61.07.11.2.15.31.09,4.73-2.21,8.81,1.18,7.67,6.04-.04.17.04.34.2.42l8.06,3.98s.09.02.13-.01.06-.07.05-.12c-.4-2.28-1.55-4.31-3.58-5.94-.05-.04-.09-.1-.09-.17-.46-5.48-5.08-9.58-10.86-8.99-.07,0-.14-.02-.19-.06-6.91-6.27-17.38-1.9-18.21,7.49,0,.09-.06.16-.14.2-13.15,6.55-5.95,24.63,7.9,16.24-12.35,1.64-11.8-12.52-2.96-13.56h0Z"/>
+  </g>
+</svg>

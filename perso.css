@@ -1,0 +1,635 @@
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ GUIDE RAPIDE : OÙ MODIFIER QUOI ?                              ║
+   ╠═══════════════════════════════════════════════════════════════╣
+   ║ Look du site (couleurs, logos, polices, espaces)  → :root, sections 1 à 4 ║
+   ║ Ordre / affichage / colonnes des blocs            → :root, section 5      ║
+   ║ Frise (ligne, ronds, dates, taille des logos)     → :root, section 6      ║
+   ║ Couleur du « trou » du logo Aveyron               → --logo-trou-aveyron   ║
+   ║ Premier écran (hero) : marges, hauteur de la photo → :root, section 5      ║
+   ║ Ombre du carrousel / de la galerie                → --carousel-ombre      ║
+   ║ Réglages plus fins (largeur de colonnes, tailles) → notes « ✎ » plus bas  ║
+   ║                                                                           ║
+   ║ Ailleurs :                                                                ║
+   ║  • Textes, dates, photos, liens  → index.html (commentaires « ✎ »)       ║
+   ║  • Contact (e-mail, tél., envoi) → bloc CONTACT en haut de interactif.js ║
+   ║  • Libellés des fenêtres/échelle → bloc FRISE en haut de fiche.js        ║
+   ╚═══════════════════════════════════════════════════════════════╝
+   Astuce : pour tester une valeur, changez-la, enregistrez, rechargez la page (Ctrl+F5). */
+
+/* ═══════════════════════════════════════════════════════════════
+   PERSO.CSS : LE SEUL FICHIER À MODIFIER POUR PERSONNALISER LE SITE
+   (chargé en dernier dans index.html : ses valeurs priment sur le reste)
+
+   MODE D'EMPLOI
+   • Change uniquement ce qui est à droite des « : » dans la partie :root.
+   • Couleurs : #1b6b57, rgb(0,0,0) ou un nom (red, white…).
+   • Tailles : 20px, 2rem…  • Pour désactiver une ligne : mets-la en commentaire
+   • Un bloc caché : mets  none   • Un bloc visible : mets  block
+   ═══════════════════════════════════════════════════════════════ */
+
+:root{
+/* ══ 1. COULEURS GÉNÉRALES ═════════════════════════════════════ */
+  --blue:        #1b6b57;  /* couleur principale (boutons, accents) */
+  --white:       #0b2530;  /* couleur du texte et du pied de page */
+  --off-white:   #3d535c;  /* texte secondaire */
+  --muted:       #6b8089;  /* texte discret */
+  --bg:          #f3f6f1;  /* fond principal */
+  --bg-2:        #e9efe6;  /* fond des sections alternées */
+  --surface:     #ffffff;  /* fond des cartes */
+  --border:      #d5dfd5;  /* contours */
+  --texte-sur-principal: #ffffff; /* texte écrit sur la couleur principale */
+  --fond-pied-de-page:   #0b2530;
+  --texte-pied-de-page:  #94a3b8;
+  --fond-entete:         rgba(243,246,241,.82);
+
+/* ══ 2. LOGOS — PAR CATÉGORIE ══════════════════════════════════ */
+  /* 2a. LOGICIELS (QGIS, Python…) : couleurs d'origine conservées.
+     Pour les modifier : --logiciels-filtre: grayscale(1);  (noir et blanc)
+     ou opacity(.6) ou grayscale(1) opacity(.7). "none" = couleurs d'origine. */
+  --logiciels-filtre:        none;
+  --logiciels-filtre-survol: none;
+  --logiciels-fond:          #ffffff;
+  --logiciels-bordure:       #d5dfd5;
+  --logiciels-taille:        48px;
+  --logiciels-marge:         10px;  /* espace logo ↔ cadre */
+  --logiciels-arrondi:       12px;
+  --logiciels-espace:        14px;  /* espace entre deux logos */
+
+  /* 2b. LOGOS D'ORGANISMES (écoles, entreprises) */
+  --organismes-couleur:      #0b2530;  /* couleur des logos monochromes */
+  --organismes-filtre:       none;     /* ex : grayscale(1) */
+  --organismes-hauteur:      48px;
+  --organismes-largeur-max:  200px;
+
+  /* 2c. ICÔNE À CÔTÉ DES TITRES DE SECTION */
+  --icone-titre-couleur:     #ffffff;
+  --icone-titre-fond:        #1b6b57;
+  --icone-titre-taille:      24px;
+  --icone-titre-arrondi:     14px;
+
+  /* 2d. ICÔNE DANS LE CARRÉ DES CARTES (compétences, projets) */
+  --icone-carte-couleur:     #ffffff;
+  --icone-carte-fond:        #1b6b57;
+  --icone-carte-taille:      56px;
+  --icone-carte-arrondi:     14px;
+
+  /* 2e. LOGO DU SITE (en-tête) et bouton LinkedIn */
+  --logo-site-couleur:       #0b2530;
+  --linkedin-fond:           #0b2530;
+  --linkedin-icone:          #ffffff;
+
+  /* 2f. LOGO DANS LA FENÊTRE DE DÉTAIL (modale) */
+  --logo-modale-couleur:     #0b2530;
+
+  /* 2g. ÉPINGLE SUR LES CARTES (map) */
+  --epingle:                 #1b6b57;
+
+  /* 2h. « A » percé du logo Aveyron : doit avoir la couleur du fond derrière le logo */
+  --logo-trou-aveyron:       var(--bg);
+
+/* ══ 3. TEXTES ═════════════════════════════════════════════════ */
+  --police:               'Inter', system-ui, sans-serif;
+  --taille-titre-site:    clamp(3.8rem,5.6vw,6.8rem);
+  --taille-titre-section: clamp(3rem,3.6vw,4.2rem);
+  --taille-titre-carte:   2rem;
+  --taille-texte:         1.45rem;
+  --taille-menu:          1.4rem;
+  --graisse-titres:       700;  /* 400 fin … 900 très gras */
+  --couleur-titre-site:   #0b2530;
+  --couleur-mot-accent:   #1b6b57; /* mot mis en valeur dans le titre */
+  --couleur-sous-titre-section: #1b6b57;
+
+/* ══ 4. FORMES, ESPACES, EFFETS ════════════════════════════════ */
+  --arrondi-carte:   20px;
+  --arrondi-bouton:  12px;
+  --arrondi-image:   20px;
+  --arrondi-tag:     999px;
+  --espace-section:  96px;   /* air au-dessus/dessous de chaque bloc */
+  --espace-cartes:   24px;
+  --largeur-site:    1180px;
+  --padding-carte:   28px;
+  --ombre-carte:     none;   /* ex : 0 10px 30px rgba(0,0,0,.08) */
+  --ombre-survol:    0 18px 40px rgba(11,37,48,.08);
+  --soulevement-survol: -4px; /* 0px = la carte ne bouge plus */
+  --fond-tag:        #e9efe6;
+  --texte-tag:       #0b2530;
+  --fond-bouton:     #1b6b57;
+  --fond-bouton-survol: #0b2530;
+  --scroll-fluide:   smooth; /* auto = défilement brusque */
+
+/* ══ 5. AGENCEMENT DES BLOCS ═══════════════════════════════════ */
+  /* Ordre (1 = tout en haut) */
+  --ordre-hero:1; --ordre-experiences:2;
+  --ordre-competences:3; --ordre-formation:5;
+
+  /* Afficher (block) / masquer (none) */
+  --afficher-hero:block;        --afficher-competences:block;
+  --afficher-experiences:block;
+  --afficher-formation:none;   --afficher-contact:block;
+  --afficher-stats-hero:flex;   --afficher-photo:block;
+  --afficher-tags-cartes:flex;  --afficher-barre-logiciels:flex;
+  --afficher-pastille-hero:inline-flex;
+
+  /* Colonnes : repeat(3,1fr) = 3 par ligne, ou auto-fill pour adaptatif */
+  --colonnes-competences: repeat(auto-fill,minmax(340px,1fr));
+  --colonnes-experiences: repeat(auto-fill,minmax(300px,1fr));
+  --colonnes-formation:   repeat(3,1fr);
+
+  /* Hero : alignement et photo */
+  --hero-alignement:   center;  /* start | center | end (vertical) */
+  --hero-espace:       72px;    /* écart texte ↔ photo */
+  --photo-marge-gauche:auto;    /* auto = à droite, 0 = à gauche */
+  --photo-taille:      380px;
+  --photo-rotation:    0deg;
+  --photo-arrondi:     24px;
+  --carousel-ombre:    0 22px 40px -18px rgba(11,37,48,.32), 0 4px 14px -4px rgba(11,37,48,.12); /* ombre de l'image active */
+  --memoire-hauteur:   64vh;   /* hauteur de l'aperçu du mémoire */
+  --hero-hauteur:      calc(100svh - var(--header-h)); /* le hero remplit l'écran visible */
+  --hero-marge-haut:   56px;   /* air au-dessus du contenu */
+  --hero-marge-bas:    40px;
+  --photo-hauteur-max: 58svh;  /* la photo ne dépasse jamais cette hauteur */
+/* ══ 6. COULEUR DES STAGES / ÉTIQUETTES ═════════════════════════ */
+  --etiquette-fond:       #1b6b57; /* étiquettes (catégorie de la galerie) */
+  --etiquette-texte:      #ffffff;
+  --rose-stage:           #d6336c; /* ✎ COULEUR DES STAGES (fenêtre contextuelle + cartes) : les projets universitaires gardent le vert */
+
+/* ══ 7. THÈME TOUT VERT, SANS DÉGRADÉ ══════════════════════════ */
+  --vert-pale:            #e3eee6; /* teinte verte du hero (remplace l'ancien bleu) */
+  --couleur-logo-entete:  #0b2530; /* texte du logo dans l'en-tête */
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   NE RIEN MODIFIER CI-DESSOUS (sauf pour utilisateurs avancés)
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Général */
+html{scroll-behavior:var(--scroll-fluide)}
+body *:not(#x):not(svg):not(svg *){font-family:var(--police)}
+.container{max-width:var(--largeur-site)}
+main>section{padding:var(--espace-section) 0}
+h1,h2,h3,.titresite,.section-block__title,.card-premium__title{font-weight:var(--graisse-titres)}
+.titresite{font-size:var(--taille-titre-site);color:var(--couleur-titre-site)}
+.titresite em{color:var(--couleur-mot-accent);-webkit-text-fill-color:var(--couleur-mot-accent)}
+.section-block__title{font-size:var(--taille-titre-section)}
+.section-block__title small{color:var(--couleur-sous-titre-section)}
+.card-premium__title{font-size:var(--taille-titre-carte)}
+.card-premium__sub{font-size:var(--taille-texte)}
+header{background:var(--fond-entete)!important}
+header .menu li a{font-size:var(--taille-menu)}
+footer{background:var(--fond-pied-de-page)!important;color:var(--texte-pied-de-page)}
+footer .formulaire{display:var(--afficher-contact)}
+
+/* Cartes, tags, boutons */
+.cards--premium{gap:var(--espace-cartes)}
+.cards--skills{grid-template-columns:var(--colonnes-competences)!important}
+#experience .cards--premium{grid-template-columns:var(--colonnes-experiences)}
+#formation .cards--premium{grid-template-columns:var(--colonnes-formation)}
+.card-premium{padding:var(--padding-carte)!important;border-radius:var(--arrondi-carte)!important;background:var(--surface)!important;box-shadow:var(--ombre-carte)!important}
+.card-premium:hover{transform:translateY(var(--soulevement-survol));box-shadow:var(--ombre-survol)!important}
+.card-premium__tags{display:var(--afficher-tags-cartes)}
+.tag{background:var(--fond-tag)!important;color:var(--texte-tag)!important;border-radius:var(--arrondi-tag)}
+.btn,.btn-linkedin,.formulaire button{border-radius:var(--arrondi-bouton)!important}
+.btn--primary,.formulaire button{background:var(--fond-bouton)!important;color:var(--texte-sur-principal)!important}
+.btn--primary:hover{background:var(--fond-bouton-survol)!important}
+.track img{border-radius:var(--arrondi-image)}
+.hero-badge{display:var(--afficher-pastille-hero)}
+
+/* Agencement */
+#hero{order:var(--ordre-hero);display:var(--afficher-hero)}
+#skills{order:var(--ordre-competences);display:var(--afficher-competences)}
+#experience{order:var(--ordre-experiences);display:var(--afficher-experiences)}
+#formation{order:var(--ordre-formation);display:var(--afficher-formation)}
+.hero .grid{align-items:var(--hero-alignement);gap:var(--hero-espace)}
+.hero-stats{display:var(--afficher-stats-hero)}
+.profil{display:var(--afficher-photo);margin-left:var(--photo-marge-gauche);max-width:var(--photo-taille);transform:rotate(var(--photo-rotation));border-radius:var(--photo-arrondi)}
+
+/* ── LOGOS 2a : logiciels (couleurs d'origine, seul le cadre/filtre change) */
+.skill-logo-strip{display:var(--afficher-barre-logiciels);gap:var(--logiciels-espace)}
+.skill-logo-item{width:var(--logiciels-taille);height:var(--logiciels-taille);padding:var(--logiciels-marge);background:var(--logiciels-fond);border:1px solid var(--logiciels-bordure);border-radius:var(--logiciels-arrondi)}
+.skill-logo{filter:var(--logiciels-filtre);transition:filter .2s}
+.skill-logo-item:hover .skill-logo{filter:var(--logiciels-filtre-survol)}
+
+/* ── LOGOS 2b : organismes */
+.card-premium__badge--logo{height:var(--organismes-hauteur);background:none!important}
+.card-premium__badge--logo svg,.card-premium__badge--logo img{height:100%;width:auto;max-width:var(--organismes-largeur-max);color:var(--organismes-couleur)!important;filter:var(--organismes-filtre)}
+
+/* ── LOGOS 2c : icônes de titres de section */
+.section-block__header>svg{width:var(--icone-titre-taille);height:var(--icone-titre-taille);background:var(--icone-titre-fond);fill:var(--icone-titre-couleur);border-radius:var(--icone-titre-arrondi)}
+.section-block__header>svg *{fill:var(--icone-titre-couleur)}
+
+/* ── LOGOS 2d : icônes dans le carré des cartes */
+.card-premium__badge:not(.card-premium__badge--logo){width:var(--icone-carte-taille);height:var(--icone-carte-taille);background:var(--icone-carte-fond)!important;border-radius:var(--icone-carte-arrondi)}
+.card-premium__badge:not(.card-premium__badge--logo)>svg,.card-premium__badge:not(.card-premium__badge--logo)>svg *{fill:var(--icone-carte-couleur)!important}
+
+/* ── LOGOS 2e : site + LinkedIn */
+.btn-linkedin{background:var(--linkedin-fond)!important}
+.btn-linkedin *{color:var(--linkedin-icone);fill:var(--linkedin-icone);stroke:var(--linkedin-icone)}
+
+/* ── LOGOS 2f : modale */
+.modal__logo-slot svg,.modal__logo-slot img{color:var(--logo-modale-couleur)}
+
+/* ── RECOLORER UN LOGICIEL PRÉCIS (exemple : décommente et adapte)
+   Le numéro = position du logo dans sa rangée (1 = premier).
+.skill-logo-item:nth-child(1) .skill-logo, .skill-logo-item:nth-child(1) .skill-logo *{fill:#e34c26!important}
+*/
+
+/* Éléments sources masqués (remplacés par la galerie / l'atelier de compétences) */
+.frise-source{position:absolute!important;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+
+/* ── THÈME TOUT VERT : aucun dégradé dans l'en-tête, plus de bleu ── */
+/* ✎ Couleur du logo de l'en-tête : --couleur-logo-entete · teinte du hero : --vert-pale (section 7) */
+header,header.scrolled{background:var(--fond-entete)!important;background-image:none!important;box-shadow:none!important}
+.hero{background:repeating-radial-gradient(circle at 88% 6%,transparent 0 26px,rgba(27,107,87,.10) 26px 27px),radial-gradient(800px 400px at 90% 0,var(--vert-pale),transparent 70%),var(--bg)}
+.titresite em,.titresite span.accent{background:none!important;-webkit-text-fill-color:var(--couleur-mot-accent)!important;color:var(--couleur-mot-accent)!important}
+.card-premium__accent{background:var(--blue)!important}
+.exp-stats div{background:var(--blue)!important}
+
+/* ── ATELIER DE COMPÉTENCES (généré par interactif.js) */
+/* ✎ .atelier{grid-template-columns:minmax(260px,340px) 1fr} = largeur de la liste de gauche
+   ✎ .atelier__panel{min-height:380px;padding:40px} = hauteur minimale / marge du grand panneau
+   ✎ .atelier__tool{width:104px} et .atelier__tool span{width/height:104px} = taille des tuiles de logiciels */
+#skills .section-block__header{margin-bottom:40px}
+.atelier{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:28px;align-items:start}
+.atelier__nav{display:flex;flex-direction:column;gap:8px}
+.atelier__tab{display:flex;align-items:center;gap:14px;text-align:left;border:1px solid var(--border);background:var(--surface);border-radius:var(--arrondi-carte);padding:14px 16px;cursor:pointer;color:var(--white);transition:all .25s}
+.atelier__tab i{flex:none;width:var(--icone-carte-taille);height:var(--icone-carte-taille);box-sizing:border-box;padding:13px;border-radius:var(--icone-carte-arrondi);background:var(--bg-2);display:grid;place-items:center;transition:all .25s}
+.atelier__tab i svg,.atelier__tab i svg *{width:100%;height:100%;fill:var(--blue)!important;transition:fill .25s}
+.atelier__tab b{display:block;font-size:1.7rem}.atelier__tab small{color:var(--muted);font-size:1.25rem}
+.atelier__tab:hover{border-color:var(--blue);transform:translateX(4px)}
+.atelier__tab.is-on{background:var(--blue);border-color:var(--blue);color:var(--texte-sur-principal);transform:translateX(10px);box-shadow:var(--ombre-survol)}
+.atelier__tab.is-on small{color:rgba(255,255,255,.75)}
+.atelier__tab.is-on i{background:rgba(255,255,255,.18)}.atelier__tab.is-on i svg,.atelier__tab.is-on i svg *{fill:#fff!important}
+.atelier__panel{position:relative;min-height:380px;background:var(--surface);border:1px solid var(--border);border-radius:calc(var(--arrondi-carte) + 6px);padding:40px;overflow:hidden;opacity:0;transform:translateY(14px);transition:opacity .45s,transform .45s}
+.atelier__panel.is-in{opacity:1;transform:none}
+.atelier__num{position:absolute;right:28px;top:14px;font-size:8rem;font-weight:800;letter-spacing:-.05em;color:var(--bg-2);line-height:1;pointer-events:none}
+.atelier__panel h3{position:relative;font-size:clamp(2.8rem,3.4vw,4rem);margin:0 0 6px}
+.atelier__panel>p{position:relative;color:var(--muted);font-size:1.6rem;margin:0 0 28px}
+.atelier__tools{position:relative;display:flex;flex-wrap:wrap;gap:16px;margin-bottom:26px}
+.atelier__tool{width:104px;text-align:center;outline:none}
+.atelier__tool span{display:block;width:104px;height:104px;padding:24px;box-sizing:border-box;background:var(--logiciels-fond);border:1px solid var(--logiciels-bordure);border-radius:22px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.atelier__tool svg,.atelier__tool img{width:100%;height:100%;filter:var(--logiciels-filtre);transition:transform .3s}
+.atelier__tool em{display:block;margin-top:10px;font-style:normal;font-weight:600;font-size:1.3rem;color:var(--muted);transition:color .2s}
+.atelier__tool:hover span,.atelier__tool:focus-visible span{transform:translateY(-8px) rotate(-3deg);border-color:var(--blue);box-shadow:var(--ombre-survol)}
+.atelier__tool:hover svg{transform:scale(1.1)}.atelier__tool:hover em{color:var(--blue)}
+.atelier__tags{position:relative;display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:900px){.atelier{grid-template-columns:1fr}.atelier__nav{flex-direction:row;overflow-x:auto;padding-bottom:6px}.atelier__tab{flex:none}.atelier__tab:hover,.atelier__tab.is-on{transform:none}.atelier__panel{padding:26px}}
+
+/* ── LOGOS : jamais déformés (proportions toujours conservées) */
+.card-premium__badge--logo svg,.card-premium__badge--logo img,.modal__logo-slot svg,.modal__logo-slot img{object-fit:contain;display:block}
+/* « A » du logo Aveyron : couleur du fond pour paraître troué */
+.aveyron-inner{fill:var(--logo-trou-aveyron)!important}
+
+/* ── ESPACE CONTACT (généré par interactif.js) */
+/* ✎ .contact-grid{grid-template-columns:1fr 1.1fr;gap:56px} = largeur texte/formulaire et écart
+   ✎ #contact .formulaire textarea{min-height:150px} = hauteur de la zone de message
+   ✎ Textes, e-mail, téléphone : bloc CONTACT dans interactif.js */
+footer{padding:96px 0 28px}
+#contact .section-block__title{font-size:var(--taille-titre-section)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.contact__pitch h3{font-size:clamp(3rem,4vw,4.6rem);line-height:1.08;letter-spacing:-.03em;color:#fff;margin:0 0 18px}
+.contact__pitch p{font-size:1.7rem;line-height:1.6;color:var(--texte-pied-de-page);max-width:44ch;margin:0 0 32px}
+.contact__links{display:flex;flex-direction:column;gap:12px}
+.contact__link{display:flex;align-items:center;gap:14px;padding:14px 18px;border:1px solid rgba(255,255,255,.14);border-radius:var(--arrondi-bouton);color:#fff;text-decoration:none;font-size:1.5rem;font-weight:500;transition:all .25s}
+.contact__link i{flex:none;width:38px;height:38px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.contact__link i svg{width:18px;height:18px;fill:#fff}
+.contact__link em{margin-left:auto;font-style:normal;transition:transform .25s}
+a.contact__link:hover{border-color:var(--blue);background:rgba(255,255,255,.06);transform:translateX(6px)}
+a.contact__link:hover em{transform:translateX(6px)}
+#contact .formulaire{max-width:none;display:flex;flex-direction:column;gap:14px;padding:30px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:calc(var(--arrondi-carte) + 4px)}
+#contact .formulaire input,#contact .formulaire textarea{width:100%;box-sizing:border-box;padding:16px 18px;font-size:1.5rem;font-family:inherit;border-radius:var(--arrondi-bouton)}
+#contact .formulaire textarea{min-height:150px;resize:vertical}
+#contact .formulaire input::placeholder,#contact .formulaire textarea::placeholder{color:rgba(255,255,255,.5)}
+#contact .formulaire button{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;font-size:1.6rem;font-weight:700;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s}
+#contact .formulaire button:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.35)}
+#contact .formulaire button i{font-style:normal;transition:transform .25s}
+#contact .formulaire button:hover i{transform:translateX(6px)}
+.contact__ok{margin:0;font-size:1.4rem;color:#9fe0c6;min-height:1em}
+footer>.container>span{display:block;margin-top:72px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:1.3rem;color:var(--texte-pied-de-page)}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:36px}}
+
+/* Contact simplifié : e-mail + LinkedIn */
+footer{padding:72px 0 28px}
+footer>.container>span{margin-top:56px}
+.contact__pitch p{font-size:1.7rem;color:var(--texte-pied-de-page);margin:0 0 24px}
+.contact__trap{position:absolute!important;left:-9999px;opacity:0;height:0;width:0}
+.contact__ok.is-error{color:#fca5a5}
+#contact .formulaire button:disabled{opacity:.6;cursor:wait}
+
+/* ── HERO : tout le premier écran visible sans scroller, centré verticalement */
+/* ✎ Marges : --hero-marge-haut / --hero-marge-bas · hauteur max de la photo : --photo-hauteur-max (section 5)
+   ✎ Taille du titre : --taille-titre-site (section 3) · textes : index.html, section #hero */
+#hero.hero{min-height:var(--hero-hauteur);padding:var(--hero-marge-haut) 0 var(--hero-marge-bas);display:flex;align-items:center}
+#hero .container{padding-top:0;padding-bottom:0}
+#hero .grid--item.left{gap:0}
+.titresite{margin:20px 0 18px;font-size:clamp(3.2rem,min(5vw,7.5svh),6.4rem)}
+.hero-lead{margin-bottom:28px}
+.hero-cta{margin-bottom:34px}
+.hero-stats{padding-top:24px;gap:32px}
+.hero-stats b{font-size:clamp(2.8rem,5svh,3.8rem)}
+.profil{width:auto;height:min(var(--photo-hauteur-max),520px);max-width:100%;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:749px){#hero.hero{min-height:0;padding:28px 0 40px}.profil{height:auto;width:min(300px,80vw)}}
+
+/* ── CARROUSEL D'IMAGES : ombres jamais coupées */
+/* ✎ Ombre de l'image : --carousel-ombre (section 4) · .track-wrap{padding:48px 0 64px} = marge de sécurité des ombres */
+/* Marge de sécurité tout autour : le masque et le rognage ne touchent plus l'ombre */
+.track img{border-radius:var(--arrondi-image)!important;background:#fff;filter:none;box-shadow:none!important}
+.track img.side-prev,.track img.side-next{filter:saturate(.85) brightness(.97)}
+.track img.active{border-radius:var(--arrondi-image)!important;filter:none!important;box-shadow:var(--carousel-ombre),0 0 0 1px var(--border)!important}
+/* Contrôles : au-dessus de la marge de sécurité, bien lisibles */
+.dot{background:var(--border)}.dot.active{background:var(--blue)}
+.arrow{box-shadow:0 6px 16px -6px rgba(11,37,48,.25)!important;transition:transform .2s,box-shadow .2s,background .2s}
+.arrow:hover:not(:disabled){transform:translateY(-2px);background:var(--blue)!important}
+.arrow:hover:not(:disabled) svg{stroke:#fff}
+
+/* ── GALERIE DES RÉALISATIONS (générée par galerie.js) */
+/* ✎ .galerie__main{grid-template-columns:1.7fr 1fr} = part de l'image / du texte (ex. 1fr 1fr)
+   ✎ .galerie__stage{aspect-ratio:3/2} = format du grand cadre · .galerie__thumb{flex:0 0 clamp(110px,15vw,170px)} = taille des vignettes
+   ✎ .galerie__stage:hover img{transform:scale(1.35)} = niveau du zoom au survol (1 = pas de zoom) */
+.galerie{display:flex;flex-direction:column;gap:20px}
+.galerie__main{display:grid;grid-template-columns:1.7fr 1fr;gap:28px;align-items:stretch}
+.galerie__stage{position:relative;aspect-ratio:3/2;border-radius:calc(var(--arrondi-image) + 4px);overflow:hidden;cursor:zoom-in;box-shadow:var(--carousel-ombre);transition:background .5s}
+.galerie__stage img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.galerie__stage:hover img{transform:scale(1.35)}
+.galerie:not(.is-in) .galerie__stage img,.galerie:not(.is-in) .galerie__info{opacity:0}
+.galerie__count{position:absolute;left:18px;bottom:14px;color:#fff;font-weight:700;font-size:1.3rem;letter-spacing:.08em;text-shadow:0 1px 8px rgba(0,0,0,.7);pointer-events:none}
+.galerie__info{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:8px 4px;transition:opacity .4s,transform .4s;transform:none}
+.galerie:not(.is-in) .galerie__info{transform:translateY(12px)}
+.galerie__cat{align-self:flex-start;background:var(--etiquette-fond);color:var(--etiquette-texte);font-weight:600;font-size:1.2rem;padding:4px 12px;border-radius:999px}
+.galerie__info h4{font-size:clamp(2.2rem,2.6vw,3rem);line-height:1.15;letter-spacing:-.02em;margin:0}
+.galerie__desc{color:var(--off-white);font-size:1.5rem;line-height:1.6;margin:0}
+.galerie__tools{color:var(--muted);font-size:1.35rem;margin:0}.galerie__tools b{color:var(--white)}
+.galerie__btn{align-self:flex-start;margin-top:6px;border:0;cursor:pointer;background:var(--fond-bouton);color:var(--texte-sur-principal);font-weight:700;font-size:1.5rem;padding:13px 24px;border-radius:var(--arrondi-bouton);transition:transform .25s,background .25s}
+.galerie__btn:hover{transform:translateY(-2px);background:var(--fond-bouton-survol)}
+.galerie__btn i{display:inline-block;font-style:normal;transition:transform .25s}.galerie__btn:hover i{transform:translateX(6px)}
+.galerie__thumbs{display:flex;gap:14px;overflow-x:auto;padding:10px 4px 14px}
+.galerie__thumb{flex:0 0 clamp(110px,15vw,170px);aspect-ratio:3/2;padding:0;border:2px solid transparent;border-radius:14px;overflow:hidden;cursor:pointer;background:#111;opacity:.55;transition:opacity .25s,transform .25s,border-color .25s}
+.galerie__thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.galerie__thumb:hover{opacity:1;transform:translateY(-4px)}
+.galerie__thumb.is-on{opacity:1;border-color:var(--blue);transform:translateY(-4px);box-shadow:0 10px 20px -8px rgba(11,37,48,.4)}
+@media(max-width:860px){.galerie__main{grid-template-columns:1fr}.galerie__stage:hover img{transform:none}}
+
+/* LIGHTBOX : image seule, avec marges */
+#lightbox{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;
+  padding:clamp(24px,6vmin,72px);background:rgba(8,10,16,.88);backdrop-filter:blur(6px)}
+#lightbox.open{display:flex}
+#lightbox>img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb-btn{position:absolute;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;
+  background:rgba(255,255,255,.14);cursor:pointer;transition:background .2s}
+.lb-btn:hover{background:rgba(255,255,255,.28)}
+.lb-btn svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lb-prev{left:12px;top:50%;transform:translateY(-50%)}
+.lb-next{right:12px;top:50%;transform:translateY(-50%)}
+.lb-close{top:12px;right:12px}
+
+/* ═══ FENÊTRE EXPÉRIENCE : design aligné sur le site (ordre inchangé) ═══ */
+#exp-nav{background:rgba(243,246,241,.92);border-bottom:1px solid var(--border)}
+.is-exp .modal__section:not(.exp-stats){background:#fff;border:1px solid var(--border);border-radius:20px;padding:28px}
+.is-exp .modal__section-label{color:var(--blue);opacity:1;font-size:1.2rem;font-weight:600;letter-spacing:.16em}
+.is-exp .modal__logo-slot{width:auto;min-width:84px;max-width:180px;padding:14px 18px;background:#fff;border:1px solid var(--border);box-shadow:none}
+.is-exp .modal__category{color:var(--blue);opacity:1;font-size:1.2rem;font-weight:600;letter-spacing:.16em}
+.is-exp .exp-stats div{border-top:4px solid var(--blue)}
+.is-exp .exp-stats b{color:#fff}
+
+/* Frise des phases */
+.phases{list-style:none;margin:.6rem 0 0;padding:0;position:relative;display:flex;flex-direction:column;gap:2rem}
+.phases::before{content:"";position:absolute;left:19px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--blue),var(--border))}
+.phases__item{display:flex;gap:2rem;align-items:flex-start;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.phases__item.is-in{opacity:1;transform:none}
+.phases__dot{flex:0 0 40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:1.5rem;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px #fff;position:relative;z-index:1}
+.phases__body{flex:1;background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:1.6rem 2rem}
+.phases__body em{display:block;font-style:normal;font-size:1.2rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--blue);margin-bottom:.3rem}
+.phases__body h4{font-size:1.8rem;font-weight:700;letter-spacing:-.02em;margin:0 0 .5rem;color:var(--white)}
+.phases__body p{font-size:1.45rem;line-height:1.6;color:var(--off-white);margin:0}
+
+/* ═══ Fenêtre expérience : plus d'onglets ═══ */
+#exp-nav{display:none!important}
+
+/* ═══ Carte : contrôles et popup sur fond blanc ═══ */
+.maplibregl-ctrl-group{background:#fff!important;border:1px solid var(--border)!important;box-shadow:0 4px 14px rgba(11,37,48,.15)!important;backdrop-filter:none}
+.maplibregl-ctrl-group button{border-bottom:1px solid var(--border)!important;color:var(--white)!important}
+.maplibregl-ctrl-group button:hover{background:var(--blue-subtle)!important}
+.maplibregl-ctrl-group button span{filter:none!important;opacity:.8}
+.maplibregl-ctrl-attrib{background:rgba(255,255,255,.85)!important;color:var(--muted)!important}
+.maplibregl-ctrl-attrib a{color:var(--blue)!important}
+.maplibregl-popup.map-popup-premium .maplibregl-popup-content{background:#fff!important;border:1px solid var(--border)!important;box-shadow:0 8px 24px rgba(11,37,48,.18)!important;backdrop-filter:none}
+.maplibregl-popup.map-popup-premium .maplibregl-popup-tip{border-top-color:#fff!important}
+.map-popup__label{color:var(--white)}
+.map-popup__dot{box-shadow:0 0 0 4px var(--blue-glow)}
+
+/* Bouton plein écran de la carte */
+.map-fs{position:absolute;top:14px;left:14px;z-index:20;width:32px;height:32px;display:flex;align-items:center;justify-content:center;background:#fff;color:var(--white);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(11,37,48,.15);cursor:pointer;padding:0}
+.map-fs:hover{background:var(--blue-subtle);color:var(--blue)}
+#modal-map:fullscreen{width:100vw!important;height:100vh!important;border-radius:0!important;border:0!important}
+#modal-map.map-full{position:fixed!important;inset:0;width:100vw!important;height:100vh!important;z-index:10002;border-radius:0!important;border:0!important;margin:0!important}
+
+/* Carte des expériences : marges autour, jamais collée au bord ou à la barre de navigation */
+.is-exp #modal-map{margin:2.4rem 0 1.2rem!important;height:52vh!important;width:100%!important}
+.is-exp #modal-map.map-full,.is-exp #modal-map:fullscreen{margin:0!important}
+.maplibregl-ctrl-scale{background:rgba(255,255,255,.9)!important;color:var(--white)!important;border:2px solid var(--white)!important;border-top:0!important;font-size:1.1rem!important;font-weight:600;padding:1px 6px!important;margin:0 0 14px 14px!important}
+
+/* ── GALERIE DES EXPÉRIENCES : images entières, groupées par travail (fiche.js) */
+/* ✎ .xg__grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))} = taille des miniatures (230px → plus grand/petit)
+   ✎ .xg__tile{aspect-ratio:3/2} = format du cadre des miniatures · .xlb img{max-height:80vh} = taille de l'image agrandie
+   ✎ Titres, noms, ordre des photos : attribut data-photos dans index.html */
+.xg__hint{margin:0 0 18px;color:var(--muted);font-size:1.4rem}
+.xg__group{margin-bottom:34px}
+.xg__head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.xg__head h4{margin:0;font-size:1.9rem;letter-spacing:-.02em}
+.xg__head span{background:var(--blue);color:#fff;font-size:1.2rem;font-weight:600;padding:4px 12px;border-radius:999px}
+.xg__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.xg__tile{position:relative;padding:0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--bg-2);aspect-ratio:3/2;cursor:zoom-in;transition:transform .25s,box-shadow .25s,border-color .25s}
+.xg__tile img{width:100%;height:100%;object-fit:contain;display:block}
+.xg__tile i{position:absolute;right:10px;bottom:10px;font-style:normal;font-size:1.2rem;font-weight:600;background:var(--white);color:#fff;padding:5px 12px;border-radius:999px;opacity:0;transform:translateY(6px);transition:all .25s}
+.xg__tile:hover,.xg__tile:focus-visible{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 14px 30px -10px rgba(11,37,48,.3)}
+.xg__tile:hover i,.xg__tile:focus-visible i{opacity:1;transform:none}
+.xlb{position:fixed;inset:0;z-index:3000;display:none;align-items:center;justify-content:center;background:rgba(8,16,20,.92)}
+.xlb.is-open{display:flex}
+.xlb figure{margin:0;max-width:90vw;max-height:90vh;display:flex;flex-direction:column;align-items:center;gap:12px}
+.xlb img{max-width:90vw;max-height:80vh;object-fit:contain;border-radius:8px;background:#fff}
+.xlb figcaption{color:#fff;font-size:1.5rem;font-weight:600}
+.xlb button{position:absolute;border:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.14);width:48px;height:48px;border-radius:50%;font-size:2.4rem;line-height:1;transition:background .2s}
+.xlb button:hover{background:var(--blue)}
+.xlb__x{top:20px;right:20px;font-size:1.8rem!important}.xlb__p{left:20px}.xlb__n{right:20px}
+.xlb__p,.xlb__n{top:50%;transform:translateY(-50%)}
+.xg__item{margin:0;display:flex;flex-direction:column;gap:8px}
+.xg__item figcaption{font-size:1.35rem;font-weight:600;line-height:1.35;color:var(--white)}
+.xlb figcaption{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+.xlb figcaption b{font-size:1.8rem}.xlb figcaption small{font-size:1.25rem;font-weight:500;opacity:.7}
+
+/* ── MÉMOIRE (PDF) dans les fenêtres d'expérience (fiche.js) */
+/* ✎ Hauteur de l'aperçu : --memoire-hauteur (section 5) · textes des boutons : bloc FRISE de fiche.js */
+/* Titre « Mémoire » à gauche, boutons à droite sur la même ligne */
+.mem__head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 14px;margin-bottom:14px}
+.mem__head .modal__section-label{margin:0}
+.mem__bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.mem__btn{font:inherit;font-size:1.3rem;font-weight:600;color:var(--white);background:var(--bg-2);border:1px solid var(--border);border-radius:999px;padding:9px 16px;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.mem__btn:hover{transform:translateY(-2px);border-color:var(--blue)}
+.mem__btn--main{background:var(--blue);color:#fff;border-color:var(--blue)}
+
+/* ── IDENTITÉ « STAGE » : tout ce qui est vert devient rose dans la fenêtre contextuelle */
+#modal.is-stage{
+  --blue:var(--rose-stage);--blue-glow:rgba(214,51,108,.18);--blue-subtle:rgba(214,51,108,.09);--border-blue:rgba(214,51,108,.4);
+  --etiquette-fond:var(--rose-stage);--fond-bouton:var(--rose-stage);
+}
+#modal.is-stage .exp-stats div{background:linear-gradient(135deg,#d6336c,#f06595);box-shadow:0 14px 30px rgba(214,51,108,.25)}
+#modal.is-stage .exp-stats div{border-top-color:var(--rose-stage)}
+
+/* Aperçu du mémoire : directement dans la rubrique (pas de cadre supplémentaire) */
+#exp-memoire:focus{outline:0}
+.mem__view{display:flex;flex-direction:column;height:var(--memoire-hauteur);overflow:hidden}
+.mem__stage{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.mem__pages{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:14px 56px;box-sizing:border-box;overflow:hidden}
+.mem__pg{box-shadow:0 10px 30px -10px rgba(11,37,48,.45);background:#fff;flex:none}
+.mem__msg{color:var(--muted);font-size:1.4rem}
+.mem__nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#fff;color:var(--white);font-size:2.6rem;line-height:1;cursor:pointer;transition:background .2s,color .2s}
+.mem__nav:hover:not(:disabled){background:var(--blue);color:#fff}.mem__nav:disabled{opacity:.3;cursor:default}
+.mem__prev{left:8px}.mem__next{right:8px}
+.mem__count{text-align:center;font-size:1.25rem;font-weight:600;color:var(--muted);padding:6px 0 10px}
+.mem__view iframe{width:100%;height:100%;border:0;background:#fff}
+@media (max-width:700px){.mem__pages{padding:10px 44px}.mem__nav{width:36px;height:36px;font-size:2.2rem}}
+
+/* ── LOGO DU SITE (en-tête) */
+.logo-site{height:40px;width:auto;display:block}
+@media(max-width:749px){.logo-site{height:32px}}
+
+/* ── MES PROJETS : filtres par tags + grille de cartes image / titre (fiche.js) ── */
+/* ✎ Filtres : data-filtres de #projets-grid · tags : data-tags de chaque carte · images : data-image (index.html) */
+.proj-filtres{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 34px}
+.proj-filtre{font:inherit;font-size:1.5rem;font-weight:700;padding:11px 26px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.proj-filtre:hover{transform:translateY(-2px)}
+.proj-filtre.is-on{background:var(--blue);color:var(--texte-sur-principal)}
+#experience .card-premium{padding:0!important;gap:0;overflow:hidden;cursor:pointer;animation:projIn .45s both}
+@keyframes projIn{from{opacity:0;transform:translateY(14px)}}
+#experience .card-premium.is-hidden{display:none}
+#experience .card-premium>:not(.proj-img):not(.card-premium__body){display:none!important}
+#experience .card-premium__body>:not(.card-premium__title){display:none}
+.proj-img{aspect-ratio:3/2;background:#e9efe6;overflow:hidden}
+.proj-img img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s}
+#experience .card-premium:hover .proj-img img{transform:scale(1.05)}
+#experience .card-premium__body{flex:1;display:flex;align-items:center;justify-content:center;padding:16px 18px;border-top:1px solid var(--border)}
+#experience .card-premium__title{font-size:1.6rem;line-height:1.3;margin:0;text-align:center}
+#experience .card-premium__title br{display:none}
+/* Stages en rose, projets en vert (survol et focus) */
+#experience .card-premium.is-stage{--blue:var(--rose-stage,#d6336c)}
+@media(prefers-reduced-motion:reduce){#experience .card-premium{animation:none}}
+
+/* Fiche d'une réalisation cartographique (clic sur une carte) */
+#carte-view{position:fixed;inset:0;z-index:3000;display:none;align-items:center;justify-content:center;padding:clamp(16px,4vmin,48px);background:rgba(8,16,20,.88)}
+#carte-view.is-open{display:flex}
+.cv{position:relative;display:grid;grid-template-columns:1.6fr 1fr;width:100%;max-width:1200px;max-height:100%;background:#fff;border-radius:24px;overflow:hidden}
+.cv__img{display:flex;align-items:center;justify-content:center;min-height:0;background:var(--bg-2)}
+.cv__img img{display:block;max-width:100%;max-height:86vh;object-fit:contain}
+.cv__info{display:flex;flex-direction:column;gap:12px;padding:32px;overflow:auto}
+.cv__cat{align-self:flex-start;background:var(--etiquette-fond);color:var(--etiquette-texte);font-weight:600;font-size:1.2rem;padding:4px 12px;border-radius:999px}
+.cv__info h3{margin:0;font-size:2.4rem;line-height:1.15;letter-spacing:-.02em}
+.cv__info p{margin:0;font-size:1.45rem;line-height:1.6;color:var(--off-white)}
+.cv__src{color:var(--muted)!important}.cv__src b{color:var(--white)}
+.cv__tools{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;--logo-taille:48px}
+.cv__x{position:absolute;top:14px;right:14px;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:#fff;color:var(--white);font-size:1.8rem;cursor:pointer;box-shadow:0 4px 14px rgba(11,37,48,.2)}
+.cv__x:hover{background:var(--blue);color:#fff}
+.cv__p{left:12px}.cv__n{right:12px}
+@media(max-width:860px){.cv{grid-template-columns:1fr;overflow:auto}.cv__img img{max-height:50vh}}
+
+/* ═══ NAVIGATION COMMUNE (fenêtres projets + « Voir en grand ») ═══
+   Même structure partout : croix en haut à gauche ; précédent · compteur · suivant en haut à droite.
+   Même apparence : ronds blancs 44px, ombre, survol bleu. */
+.modal__close,.modal__card-nav-btn,.lb-btn{width:44px!important;height:44px!important;border-radius:50%;border:0!important;background:#fff!important;color:#0b2530!important;box-shadow:0 4px 14px rgba(11,37,48,.25);transition:background .2s,color .2s,transform .2s}
+.modal__close:hover,.modal__card-nav-btn:hover:not(:disabled),.lb-btn:hover{background:var(--blue)!important;color:#fff!important;transform:scale(1.08)}
+.modal__close:hover{transform:rotate(90deg) scale(1.08)}
+.modal__close svg,.modal__card-nav-btn svg,.lb-btn svg{width:20px;height:20px;stroke:currentColor!important;fill:none;stroke-width:2.2}
+.modal__card-nav-label,.lb-count{min-width:4.5rem;text-align:center;font:600 1.3rem "Sora",sans-serif;letter-spacing:.04em;padding:.5rem 1rem;border-radius:99px;background:#fff;color:#0b2530;box-shadow:0 4px 14px rgba(11,37,48,.25)}
+.modal__card-nav,.lb-nav{gap:.8rem}
+.modal__close,.lb-close{position:fixed!important;top:1.8rem;left:1.8rem;right:auto;z-index:10001}
+.modal__card-nav,.lb-nav{position:fixed!important;top:1.8rem;right:1.8rem;left:auto;z-index:10001;align-items:center}
+.lb-nav{display:flex}
+.lb-prev,.lb-next{position:static;transform:none}
+.lb-prev:hover,.lb-next:hover{transform:scale(1.08)}
+.lb-close{top:1.8rem;right:auto}
+@media(max-width:600px){.modal__close,.lb-close{top:1rem;left:1rem}.modal__card-nav,.lb-nav{top:1rem;right:1rem}}
+
+/* ═══ Fiche cartographique : plein écran, mêmes contrôles que les autres projets ═══ */
+#carte-view{z-index:3000;padding:0;background:#0b2530}
+.cv{grid-template-columns:minmax(0,2fr) minmax(320px,1fr);width:100vw;max-width:none;height:100vh;max-height:none;border-radius:0}
+.cv__img{height:100%;background:#0b2530}
+.cv__img img{max-width:100%;max-height:100vh;width:100%;height:100%;object-fit:contain}
+.cv__info{height:100%;padding:6.5rem 3.2rem 3.2rem}
+#carte-view .modal__close,#carte-view .modal__card-nav{z-index:3001}
+@media(max-width:860px){.cv{height:100dvh;grid-template-rows:50vh auto}.cv__img img{max-height:50vh}.cv__info{padding:5.5rem 2rem 2rem}}
+
+/* Compteur de projets à droite du texte de chaque filtre */
+.proj-n{display:inline-grid;place-items:center;min-width:2.2rem;height:2.2rem;margin-left:.7rem;padding:0 .5rem;border-radius:99px;font-size:1.1rem;font-weight:700;background:rgba(11,37,48,.1);color:inherit;transition:background .2s,color .2s}
+.proj-filtre.is-on .proj-n{background:rgba(255,255,255,.28)}
+
+/* Badge de distinction (Stage / Projet professionnel) : verre dépoli, lisible sur toute image */
+.proj-img{position:relative}
+.proj-badge{--k:#1b6b57;position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:6px 14px 6px 11px;border-radius:99px;font-size:1.15rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1;color:var(--k);
+  background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(10px) saturate(1.6);backdrop-filter:blur(10px) saturate(1.6);
+  border:1px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(11,37,48,.08),0 6px 18px rgba(11,37,48,.22);transition:transform .3s,box-shadow .3s}
+.proj-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k);box-shadow:0 0 0 3px color-mix(in srgb,var(--k) 22%,transparent)}
+.proj-badge.is-stage{--k:var(--rose-stage,#d6336c)}
+.proj-badge.is-pro{--k:#1b6b57}
+#experience .card-premium:hover .proj-badge{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(11,37,48,.08),0 10px 22px rgba(11,37,48,.28)}
+
+/* Logos d'organismes : couleurs d'origine
+   Toulouse Métropole : texte noir + « o » en dégradé orange → magenta (le dégradé est déjà dans le SVG).
+   Aveyron : ✎ mettez la couleur officielle dans --aveyron-couleur (par défaut : couleur des autres logos). */
+:root{--toulouse-couleur:#1d1d1b;--aveyron-couleur:var(--organismes-couleur,#0b2530)}
+svg.logo.toulouse{color:var(--toulouse-couleur)!important}
+svg.logo.aveyron{color:var(--aveyron-couleur)!important}
+
+/* CARTES RECTANGULAIRES : 3 par ligne, même largeur, hauteur selon l'image, ordre d'origine conservé */
+#projets-grid.cards--premium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:52px;align-items:start}
+@media(max-width:900px){#projets-grid.cards--premium{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px}}
+
+@media(max-width:520px){#projets-grid.cards--premium{grid-template-columns:1fr}}
+
+#projets-grid .card-premium:not(.is-hidden){display:flex;flex-direction:column;width:100%;height:auto;margin:0;overflow:visible;border-radius:0 18px 18px 18px;border:1px solid var(--border);background:#fff;box-shadow:0 2px 10px rgba(11,37,48,.06)}
+#projets-grid .proj-img{aspect-ratio:auto;min-height:150px;line-height:0;overflow:visible}
+#projets-grid .proj-img img{width:100%;height:auto;object-fit:cover;border-radius:0 18px 0 0;transform:none!important}
+/* Intercalaire « Stage » / « Projet professionnel » au-dessus de la carte */
+#projets-grid .proj-badge{top:-31px;left:-1px;gap:0;padding:0 18px;height:31px;display:inline-flex;align-items:center;border-radius:12px 12px 0 0;background:var(--k);color:#fff;border:1px solid var(--k);border-bottom:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;font-size:1.1rem;transition:none}
+#projets-grid .proj-badge::before{display:none}
+#experience #projets-grid .card-premium:hover .proj-badge{transform:none;box-shadow:none}
+/* Titre */
+#projets-grid .card-premium__body{position:relative;justify-content:flex-start;padding:18px 54px 20px 22px;border-top:0}
+#projets-grid .card-premium__body::before{content:"";position:absolute;left:22px;top:0;width:28px;height:3px;border-radius:3px;background:var(--blue)}
+#projets-grid .card-premium__title{font-size:1.65rem;font-weight:700;line-height:1.3;letter-spacing:-.01em;text-align:left;padding-top:.5rem}
+#projets-grid .card-premium__body::after{content:"→";position:absolute;right:18px;top:50%;display:grid;place-items:center;width:30px;height:30px;margin-top:-12px;border-radius:50%;font-size:1.4rem;color:var(--blue);background:color-mix(in srgb,var(--blue) 12%,transparent)}
+/* Angles droits partout (écrase les arrondis imposés ailleurs) + contour de survol rectangulaire aux dimensions de la carte */
+#projets-grid .card-premium,#projets-grid .card-premium::after,#projets-grid .card-premium__accent,#projets-grid .proj-img,#projets-grid .proj-img img,#projets-grid .card-premium__body,#projets-grid .proj-badge{border-radius:0!important}
+#projets-grid .card-premium,#projets-grid .card-premium:hover{transform:none!important;background:#fff!important}
+#projets-grid .card-premium{box-shadow:none!important}
+#projets-grid .card-premium:hover{border-color:var(--blue)!important;box-shadow:0 0 0 1px var(--blue)!important}
+#projets-grid .card-premium__accent{display:none}
+#projets-grid .proj-img{flex:none;display:block}
+/* Intercalaires arrondis en haut ; hauteur de titre identique pour toutes les cartes ; écarts égaux */
+#projets-grid .proj-badge{border-radius:14px 14px 0 0!important}
+#projets-grid .card-premium__body{min-height:12rem;align-items:flex-start}
+@media(max-width:520px){#projets-grid.cards--premium{gap:44px}}
+
+/* Barre d'accent et flèche interactives ; écarts réguliers autour des intercalaires */
+#projets-grid.cards--premium{padding-top:52px}
+#projets-grid .card-premium__body{padding-top:36px}
+#projets-grid .card-premium__body::before{top:20px;transition:width .45s cubic-bezier(.2,.8,.2,1)}
+#projets-grid .card-premium__body::after{transition:background .3s,color .3s,transform .35s cubic-bezier(.3,1.5,.5,1)}
+#projets-grid .card-premium__title{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+#projets-grid .card-premium:hover .card-premium__body::before{width:calc(100% - 44px)}
+#projets-grid .card-premium:hover .card-premium__body::after{background:var(--blue);color:#fff;transform:translateX(5px) scale(1.12)}
+#projets-grid .card-premium:hover .card-premium__title{transform:translateX(4px)}
+/* Plus d'encoches : « Stage » / « Projet professionnel » devient une pastille sous l'image, dans la carte (rien ne superpose l'image) */
+#projets-grid.cards--premium{padding-top:0;gap:28px}
+@media(max-width:900px){#projets-grid.cards--premium{gap:20px}}
+
+#projets-grid .proj-img{display:flex;flex-direction:column}
+#projets-grid .proj-img img{order:1}
+#projets-grid .proj-badge{order:2;position:static;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;height:auto;margin:18px 0 0 22px;padding:6px 14px 6px 11px;border:0;border-radius:99px!important;background:color-mix(in srgb,var(--k) 12%,#fff);color:var(--k);font-size:1.1rem;letter-spacing:.08em;line-height:1;transition:background .3s,color .3s}
+#projets-grid .proj-badge::before{display:block;content:"";width:7px;height:7px;border-radius:50%;background:var(--k);box-shadow:none;transition:background .3s}
+#projets-grid .card-premium:hover .proj-badge{background:var(--k);color:#fff}
+#projets-grid .card-premium:hover .proj-badge::before{background:#fff}
+#projets-grid .card-premium:has(.proj-badge) .card-premium__body{padding-top:12px;min-height:9rem}
+#projets-grid .card-premium:has(.proj-badge) .card-premium__body::before{display:none}
+/* Pastille en haut à gauche, dans une bande blanche au-dessus de l'image */
+#projets-grid .proj-img{background:#fff}
+#projets-grid .proj-badge{order:0;margin:16px 0 16px 22px}
+#projets-grid .card-premium:has(.proj-badge) .card-premium__body{padding-top:36px;min-height:12rem}
+#projets-grid .card-premium:has(.proj-badge) .card-premium__body::before{display:block}

@@ -1,0 +1,220 @@
+/* THÈME CLAIR v2 — visibilité & valeur ajoutée. Charger après style.css */
+:root{--blue:#1b6b57;--blue-glow:rgba(27,107,87,.18);--blue-subtle:rgba(27,107,87,.08);
+--white:#0b2530;--off-white:#3d535c;--muted:#6b8089;--bg:#f3f6f1;--bg-2:#e9efe6;--bg-3:#dfe8e0;
+--surface:#fff;--surface-hover:#f8fafc;--border:#d5dfd5;--border-blue:rgba(27,107,87,.4);
+--shadow-card:0 1px 2px rgba(11,37,48,.04),0 10px 30px rgba(11,37,48,.06);--shadow-blue:0 14px 40px rgba(27,107,87,.16)}
+body{background:#fff;color:var(--white)}body::before,.hero::before{display:none}
+.container{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Header */
+header{background:rgba(255,255,255,.8)!important;backdrop-filter:blur(14px);border-bottom:1px solid var(--border)!important;box-shadow:none!important}
+header .menu li a{color:var(--off-white)}header .menu li a:hover{color:var(--blue)}
+.btn-linkedin{background:var(--white)!important;border:0!important}.btn-linkedin *{color:#fff;fill:#fff;stroke:#fff}
+.mobile-menu{background:#fff}.burger .bar,.burger .bar::before,.burger .bar::after{background:var(--white)}
+
+/* Ordre : valeur d'abord (compétences → réalisations → expériences → parcours) */
+main{display:flex;flex-direction:column}
+#hero{order:1}#experience{order:2}#projects{order:3}#skills{order:4}
+main>section{padding:104px 0}
+.section-block,.section-block:hover{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;transform:none!important}
+.section-block__header{margin-bottom:44px;gap:16px;align-items:center}
+.section-block__header>svg{width:26px;height:26px;fill:var(--blue);padding:11px;box-sizing:content-box;background:var(--blue-subtle);border-radius:16px}
+.section-block__title{font-size:clamp(2.6rem,3.2vw,3.6rem);letter-spacing:-.03em;color:var(--white);line-height:1.1}
+.section-block__title small{display:block;font-size:1.5rem;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:6px}
+
+/* HERO */
+.hero{padding:150px 0 110px;background:radial-gradient(900px 420px at 85% 0,#d8eaf0 0,transparent 70%),#fff}
+.hero .grid{align-items:center;gap:72px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;font-size:1.3rem;font-weight:600;color:#065f46;background:#ecfdf5;border:1px solid #a7f3d0;padding:7px 14px;border-radius:999px}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 0 4px rgba(16,185,129,.2)}
+.titresite{font-size:clamp(3.6rem,5.4vw,6rem);line-height:1.04;letter-spacing:-.04em;color:var(--white);margin:22px 0}
+.titresite em{font-style:normal;background:linear-gradient(90deg,#1b6b57,#2a7fa6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{font-size:1.8rem;color:var(--off-white);max-width:54ch;margin-bottom:32px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px}
+.btn{display:inline-block;padding:15px 28px;border-radius:14px;font-weight:700;font-size:1.5rem;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn--primary{background:var(--blue);color:#fff;box-shadow:0 10px 24px rgba(27,107,87,.35)}
+.btn--ghost{background:#fff;color:var(--white);border:1px solid var(--border)}
+.hero-stats{list-style:none;display:flex;gap:36px;flex-wrap:wrap;padding-top:28px;border-top:1px solid var(--border)}
+.hero-stats b{display:block;font-size:3.6rem;line-height:1;letter-spacing:-.03em;color:var(--blue)}
+.hero-stats span{font-size:1.3rem;color:var(--muted);display:block;max-width:15ch;margin-top:6px;line-height:1.35}
+.profil{border-radius:32px;aspect-ratio:4/5;object-fit:cover;width:100%;max-width:380px;height:auto;margin-left:auto;display:block;border:0;box-shadow:0 30px 70px rgba(27,107,87,.25);transform:rotate(2deg)}
+
+/* CARTES */
+.cards--premium{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card-premium{background:#fff!important;border:1px solid var(--border)!important;border-radius:22px!important;box-shadow:var(--shadow-card)!important;color:var(--white)!important;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card-premium:hover{transform:translateY(-5px);border-color:var(--border-blue)!important;box-shadow:var(--shadow-blue)!important}
+.card-premium__title{color:var(--white)}.card-premium__sub,.card-premium__label{color:var(--muted)}
+.card-premium__badge svg:not(.skill-logo):not(.logo){fill:var(--blue)}
+.logo,.currentcardcolor{color:var(--white);fill:currentColor}
+.tag{background:var(--blue-subtle)!important;color:var(--blue)!important;border:0!important;border-radius:999px;font-weight:600}
+
+/* COMPÉTENCES = vitrine : fond contrasté, grandes cartes, logos visibles */
+#skills{background:linear-gradient(180deg,#e9efe6,#dfe8e0)}
+.cards--skills{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))!important;gap:26px}
+.cards--skills .card-premium{padding:8px}
+.cards--skills .card-premium__title{font-size:2.1rem;letter-spacing:-.02em}
+.cards--skills .card-premium__badge{background:var(--blue)!important;border-radius:16px;box-shadow:0 8px 20px rgba(27,107,87,.3)}
+.cards--skills .card-premium__badge svg:not(.skill-logo){fill:#fff!important}
+.skill-logo-strip{border-top:1px solid var(--border);padding-top:18px;margin-top:18px;gap:14px}
+.skill-logo-item{width:52px;height:52px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:9px;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.skill-logo-item:hover{transform:translateY(-3px) scale(1.08)}
+.skill-logo{width:100%;height:100%}
+
+/* RÉALISATIONS : plein cadre */
+#projects{background:#fff}
+.track img{border-radius:20px;box-shadow:0 20px 50px rgba(11,37,48,.18)}
+.arrow{background:#fff!important;border:1px solid var(--border)!important}.arrow svg{stroke:var(--white);fill:none}
+.carousel-counter{color:var(--muted)}
+
+/* EXPÉRIENCES : missions + outils (valeur), logo discret */
+#experience{background:var(--bg-2)}
+
+/* PARCOURS : compact, car déjà dans le CV */
+#formation{padding:64px 0 72px!important}
+#formation .section-block__title{font-size:2.2rem}
+#formation .cards--premium{grid-template-columns:repeat(3,1fr);gap:14px}
+#formation .card-premium{box-shadow:none!important;border-radius:16px!important}
+#formation .card-premium__tags,#formation .card-premium__accent{display:none}
+#formation .card-premium__title{font-size:1.6rem}
+@media(max-width:900px){#formation .cards--premium{grid-template-columns:1fr}.hero .grid{gap:40px}.profil{margin:0 auto;max-width:280px}}
+
+/* CONTACT */
+footer{background:var(--white)!important;color:#94a3b8;padding-top:20px}
+footer .section-block__title{color:#fff}footer .section-block__title small{color:#94a3b8}
+footer .section-block__header>svg{background:rgba(255,255,255,.1);fill:#fff}
+.formulaire{max-width:640px;gap:14px}
+.formulaire input,.formulaire textarea{background:rgba(255,255,255,.06)!important;color:#fff!important;border:1px solid rgba(255,255,255,.15)!important;border-radius:12px}
+.formulaire input:focus,.formulaire textarea:focus{border-color:var(--blue)!important;box-shadow:0 0 0 4px rgba(27,107,87,.25)}
+.formulaire button{background:var(--blue)!important;color:#fff!important;border-radius:12px}
+
+/* Modale */
+.modal__panel{background:#fff!important;color:var(--white)}.modal__text,.modal__category{color:var(--off-white)}
+.modal__close{color:var(--white)}.modal__backdrop{background:rgba(11,37,48,.55)!important}
+
+/* Modale expérience : colonne unique, moderne, plein écran */
+.is-exp .modal__panel{display:block;overflow-y:auto;scroll-behavior:smooth;background:linear-gradient(#e9efe6,#fff 40%)!important}
+.is-exp .modal__left{width:100%;max-width:1040px;height:auto;margin:0 auto;padding:0 2.4rem 6rem;overflow:visible;display:flex;flex-direction:column;gap:3.2rem}
+.is-exp .modal__divider,.is-exp .exp-hide{display:none}
+.is-exp .modal__close{position:fixed;background:#fff!important;color:#0b2530!important;box-shadow:0 4px 14px rgba(11,37,48,.15)}
+.is-exp .modal__card-nav{position:fixed;top:1.8rem;right:1.8rem;z-index:10}
+.is-exp .modal__section,.is-exp #modal-map{scroll-margin-top:8rem}
+.is-exp .modal__title{font-size:clamp(2.8rem,4vw,4.4rem);letter-spacing:-.03em}
+.is-exp .modal__text{font-size:1.7rem;line-height:1.7}
+#exp-nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:8px;padding:1.4rem 0;margin:0 -2.4rem;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);overflow-x:auto}
+#exp-nav button{border:0;background:var(--blue-subtle);color:var(--blue);font-weight:600;font-size:1.3rem;padding:8px 16px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+#exp-nav button:hover{background:var(--blue);color:#fff}
+.is-exp #modal-map{width:100%;height:48vh;min-height:280px;flex:none;border-radius:28px;overflow:hidden;box-shadow:var(--shadow-blue)}
+.exp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.exp-stats div{background:linear-gradient(135deg,#1b6b57,#2a7fa6);border-radius:22px;padding:22px;color:#fff;box-shadow:0 14px 30px rgba(27,107,87,.25)}
+.exp-stats b{display:block;font-size:3.6rem;line-height:1;letter-spacing:-.03em}
+.exp-stats span{display:block;margin-top:8px;font-size:1.3rem;opacity:.85}
+.is-exp .modal__tool-tag{font-size:1.4rem;padding:9px 18px;border-radius:999px;background:var(--blue-subtle);color:var(--blue);font-weight:600}
+.exp-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.exp-track img{flex:0 0 min(86%,640px);aspect-ratio:16/10;object-fit:cover;border-radius:24px;scroll-snap-align:center;box-shadow:0 16px 40px rgba(11,37,48,.18)}
+.exp-track p{color:var(--muted);padding:40px 0}
+
+/* ═══ DA v4 — CARTOGRAPHIQUE : vert forêt / bleu eau / papier carte ═══ */
+html{scroll-behavior:smooth}
+body{background:var(--bg)}
+/* Typographie unique : Inter partout, hiérarchie par graisse et taille */
+body *:not(#x):not(svg):not(svg *){font-family:'Inter',system-ui,sans-serif}
+h1,h2,h3,.titresite,.section-block__title,.modal__title,.card-premium__title,.hero-stats b,.exp-stats b{font-weight:700;letter-spacing:-.025em}
+.titresite{font-size:clamp(3.8rem,5.6vw,6.8rem);line-height:1.02}
+.titresite em{font-style:normal;background:none;color:var(--blue);-webkit-text-fill-color:var(--blue)}
+.section-block__title{font-size:clamp(3rem,3.6vw,4.2rem)}
+.section-block__title small{font-size:1.2rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--blue);margin-top:8px}
+.card-premium__title{font-size:2rem;line-height:1.25}
+.card-premium__sub{font-size:1.45rem;line-height:1.55}
+.hero-stats b{font-size:3.8rem;color:var(--white)}
+.hero-stats span{font-size:1.25rem}
+
+/* Rythme régulier : même respiration partout */
+main>section{padding:96px 0}
+.section-block__header{margin-bottom:48px}
+.section-block__header>svg{width:24px;height:24px;padding:12px;border-radius:14px;background:var(--blue);fill:#fff}
+.cards--premium{align-items:stretch;gap:24px}
+.card-premium{display:flex;flex-direction:column;height:100%;padding:28px!important;border-radius:20px!important;background:#fff!important;border:1px solid var(--border)!important;box-shadow:none!important}
+.card-premium:hover{transform:translateY(-4px);border-color:var(--blue)!important;box-shadow:0 18px 40px rgba(11,37,48,.08)!important}
+.card-premium__tags{margin-top:auto;padding-top:16px}
+.tag{background:var(--bg-2)!important;color:var(--white)!important;font-weight:500;font-size:1.2rem;padding:5px 12px;border-radius:999px}
+
+/* Logos et badges : boîtes de taille identique, logo contenu et centré à gauche */
+.card-premium__badge{width:56px;height:56px;padding:12px;border-radius:14px;box-sizing:border-box}
+.card-premium__badge--logo{width:100%;height:48px;padding:0;margin-bottom:20px}
+.card-premium__badge--logo svg,.card-premium__badge--logo img{height:100%;width:auto;max-width:200px;object-fit:contain}
+.cards--skills .card-premium__badge{width:56px;height:56px;margin-bottom:20px;background:var(--blue)!important}
+.skill-logo-item{width:48px;height:48px;border-radius:12px;padding:10px;background:#fff}
+.skill-logo-item svg,.skill-logo-item img{width:100%;height:100%;object-fit:contain}
+
+/* Images : cadre unique et uniforme */
+.track img{aspect-ratio:3/2;height:auto;object-fit:contain;background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:none}
+.arrow{border-radius:50%!important}
+.profil{aspect-ratio:4/5;border-radius:24px;transform:none;box-shadow:0 30px 60px rgba(11,37,48,.15)}
+
+/* Motifs cartographiques : courbes de niveau + graticule */
+.hero{background:repeating-radial-gradient(circle at 88% 6%,transparent 0 26px,rgba(27,107,87,.10) 26px 27px),radial-gradient(800px 400px at 90% 0,#d8eaf0,transparent 70%),var(--bg)}
+#skills{background:linear-gradient(rgba(27,107,87,.06) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,rgba(27,107,87,.06) 1px,transparent 1px) 0 0/56px 56px,var(--bg-2)}
+#projects,#experience{background:var(--bg)}
+#formation{background:var(--bg-2)}
+
+/* Header, boutons, pied de page */
+header{background:rgba(243,246,241,.82)!important}
+header .menu li a{font-size:1.4rem;font-weight:500}
+.btn{border-radius:12px;padding:15px 28px}
+.btn--primary{background:var(--blue);box-shadow:0 10px 24px rgba(27,107,87,.3)}.btn--primary:hover{background:var(--white)}
+.btn--ghost{background:#fff;border:1px solid var(--border);color:var(--white)}
+.hero-badge{background:#fff;border-color:var(--border);color:var(--white)}
+.btn-linkedin{border-radius:12px!important}
+footer{background:var(--white)!important}
+.formulaire button{border-radius:12px;background:var(--blue)!important}
+
+/* Modale expérience */
+.exp-stats div{background:var(--white);border-radius:20px;box-shadow:none}
+.exp-stats b{font-size:3.6rem}
+#exp-nav button{background:#fff;color:var(--white);border:1px solid var(--border)}
+#exp-nav button:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.is-exp .modal__tool-tag{background:#fff;border:1px solid var(--border);color:var(--white)}
+.is-exp .modal__panel{background:var(--bg)!important}
+.is-exp #modal-map{border-radius:20px;box-shadow:none;border:1px solid var(--border)}
+::selection{background:var(--blue);color:#fff}
+
+/* ═══ LOGOS D'OUTILS (logos.js) : galerie + fenêtres d'expérience ═══ */
+:root{
+  --logo-nom:block;        /* ✎ block = nom affiché sous le logo · none = logo seul */
+  --logo-taille:56px;      /* ✎ taille du carré de logo */
+}
+.outil,.is-exp .modal__tool-tag.has-logo{display:inline-flex;flex-direction:column;align-items:center;gap:6px;width:calc(var(--logo-taille) + 28px);padding:0;background:none;border:0;border-radius:0}
+.outil i,.has-logo i{display:block;width:var(--logo-taille);height:var(--logo-taille);padding:calc(var(--logo-taille)*.2);box-sizing:border-box;background:#fff;border:1px solid var(--border);border-radius:14px;transition:transform .2s,border-color .2s}
+.outil:hover i,.has-logo:hover i{transform:translateY(-3px);border-color:var(--blue)}
+.outil svg,.outil img,.has-logo svg,.has-logo img{width:100%;height:100%;object-fit:contain}
+.outil,.has-logo,.atelier__tool{flex:none;box-sizing:border-box}
+.outil small,.has-logo small,.atelier__tool em{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.outil small,.has-logo small{display:var(--logo-nom);font-size:1.15rem;font-weight:600;color:var(--muted);text-align:center;line-height:1.2}
+.outil--txt{width:auto;flex-direction:row;font-size:1.3rem;font-weight:600;color:var(--white);background:#fff;border:1px solid var(--border);border-radius:999px;padding:6px 14px}
+/* Galerie : sources + outils */
+.galerie__src{color:var(--muted);font-size:1.35rem;line-height:1.5;margin:0}.galerie__src b{color:var(--white)}.galerie__src:empty{display:none}
+.galerie__tools{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;margin:4px 0 0;--logo-taille:48px}
+.galerie__tools:empty{display:none}
+
+/* ═══ SOUS-COMPÉTENCES (librairies, frameworks) : liste verticale à DROITE du logiciel ═══ */
+/* Logiciel avec sous-compétences = grille : [logo + nom] | [liste]. Tailles réglables ci-dessous. */
+:root{--sub-texte:1.05rem;--sub-logo:16px}   /* ✎ taille du texte et du logo des sous-compétences */
+.outil.has-subs,.is-exp .modal__tool-tag.has-logo.has-subs,.atelier__tool.has-subs{display:grid;grid-template-columns:calc(var(--logo-taille) + 28px) auto;column-gap:12px;align-items:start;justify-items:center;width:auto}
+.outil.has-subs i,.has-logo.has-subs i,.atelier__tool.has-subs span{grid-column:1;grid-row:1;align-self:center}
+.outil.has-subs small,.has-logo.has-subs small,.atelier__tool.has-subs em{grid-column:1;grid-row:2}
+.atelier__tool.has-subs{grid-template-columns:104px auto}
+.subs{grid-column:2;grid-row:1;align-self:center;justify-self:start;list-style:none;display:flex;flex-direction:column;gap:5px;
+  width:max-content;margin:0;padding:2px 0 2px 12px;border-left:2px solid var(--border-blue);text-align:left}
+.subs li{position:relative;display:flex;align-items:center;gap:6px;font-size:var(--sub-texte);font-weight:600;color:var(--off-white);white-space:nowrap}
+.subs li::before{content:"";position:absolute;left:-12px;top:50%;width:8px;border-top:2px solid var(--border-blue)}   /* embranchement */
+.subs li i{display:block;flex:none;width:var(--sub-logo);height:var(--sub-logo);padding:0;background:none;border:0}
+.subs li i svg,.subs li i img{width:100%;height:100%;object-fit:contain}
+.outil:hover .subs li i,.has-logo:hover .subs li i{transform:none}
+.outil--txt.has-subs,.is-exp .modal__tool-tag.has-subs:not(.has-logo){display:inline-flex;flex-direction:row;align-items:center;gap:12px;border-radius:18px}
+.atelier .atelier__tools,.galerie .galerie__tools{align-items:flex-start}
+/* La liste est centrée sur le logo SANS agrandir la ligne : tous les logos restent alignés en haut */
+.subs{align-self:start;height:var(--sub-h,var(--logo-taille));justify-content:center;box-sizing:border-box}
+.atelier__tool.has-subs{--sub-h:104px}
+/* L'aperçu ne s'étire plus quand le texte (sous-compétences) est long */
+.galerie .galerie__main{align-items:start}

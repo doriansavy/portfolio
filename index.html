@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DS Portfolio</title>
+    <meta name="Portfolio"
+        content="Portfolio de Dorian Savy - Géomaticien diplômé du master Géomatique parcours SIGAT à l'Université Rennes 2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./light.css">
+    <link rel="stylesheet" href="./perso.css">
+    <link rel="stylesheet" href="./fiche.css">
+    <link rel="stylesheet" href="./schema.css">
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" crossorigin="" />
+
+</head>
+
+<body>
+    <header>
+        <div class="headercontainer">
+            <a class="site" href="./index.html" aria-label="Accueil">
+                <svg class="logo-site" role="img" aria-label="DS Portfolio" xmlns="http://www.w3.org/2000/svg"
+                    version="1.1" viewBox="0 0 944.65 316.59">
+                    <defs>
+                        <style>
+                            .lgo1 {
+                                fill: #6b7177;
+                            }
+
+                            .lgo2 {
+                                fill: #2f3946;
+                            }
+
+                            .lgo3 {
+                                fill: #1b6b57;
+                            }
+                        </style>
+                    </defs>
+                    <path class="lgo3"
+                        d="M139.25,232.12l-24.25-33.52,15.33-.37.06-16.17c-11.97-1.75-22.54-6.5-32.79-15.21l-56.81,52.22c1.84,6.15,2.06,11.46-.21,16.71-3.17,7.31-10.61,11.68-17.96,12.11-8.03.47-15.81-3.17-20.04-10.5-4.46-7.74-2.84-17.87,2.56-23.84,6.32-7,15.4-9.27,24.9-5.47l58.01-52.61c-13.92-19.99-12.8-45.32.08-65.09,20.16-30.98,61.31-37.48,90.07-14.04l51.29-47.78c-4.39-11.89,1.66-23.63,13.14-27.51,11.35-3.85,24.29,3.27,26.5,15.57,1.5,8.38-1.18,16.39-7.7,21.2-6.08,4.48-14.58,5.54-21.76,1.81l-9.94,9.22-41.29,38.55c15.19,20.47,15.51,47.27,2.09,67.92l57.62,52.68c12.24-5.26,24.92.99,28.8,12.6s-3.61,24.87-16.41,26.9c-8.03,1.27-15.24-1.41-20.14-7.35-4.58-5.55-5.81-13.21-2.68-21.04l-56.82-52.16c-9.77,8.4-20.71,13.31-33.34,15.18l.07,16.08,15.69.4-24.09,33.53ZM135.62,96.88l-.05-23.03c-5.19,1.92-9.02,4.95-11.19,9.59l-5.06,10.8,16.31,2.64ZM159.1,94.32l-3.84-8.6c-2.83-5.01-5.9-9.29-12.56-11.98l-.23,23.18,16.63-2.6ZM112.6,91.88l6.76-14.21c-5.78,2.73-10.63,6.19-14.61,11.27l7.85,2.95ZM174.25,88.47c-5.66-5.27-9.02-7.54-15.03-10.49l6.89,14.15,8.14-3.66ZM108.01,119.42l2.62-20.34-11.5-4.95c-5.34,7.72-8.97,16.39-9.31,25.33l18.2-.04ZM188.46,119.43c-.35-9.57-3.71-18.17-9.3-25.34l-11.46,5.07,2.68,20.3,18.08-.03ZM135.67,119.43l-.05-15.54-18.32-2.99-2.6,18.33,20.97.2ZM142.51,119.42h21.08s-2.94-18.48-2.94-18.48l-18.15,2.84v15.64ZM110.47,146.59l-2.71-20.47-18,.18c.78,9.64,3.67,18.21,9.27,25.16l11.43-4.87ZM135.66,141.38l-.09-15.11-20.92-.03,2.68,18.21,18.32-3.07ZM161.01,144.3l2.29-18.1-20.78-.02v15.25s18.49,2.87,18.49,2.87ZM179.44,151.37c5.64-7.82,8.64-15.63,9.18-25.08l-18.01-.09-2.99,20.03,11.82,5.13ZM135.55,171.47l.03-22.99-16.33,2.8c3.36,9.16,7.36,16.73,16.3,20.19ZM158.65,150.9l-16.19-2.34.12,23.33c9.59-4.69,13.79-12.34,16.07-21ZM118.56,166.7l-6.03-13.6-8.34,3.77c4.38,4.5,8.2,7.66,14.37,9.84ZM174.56,157.05l-8.97-3.55-6.98,14.38c5.93-2.87,10.79-5.92,15.95-10.82Z" />
+                    <path class="lgo3"
+                        d="M103.29,49.34c-41.06,20.7-59.22,70.1-35.5,111.61l-27.15,25.03c-15.28-26.43-24.21-52.19-18.69-83.26C29.97,57.54,63.12,20.91,107.24,8.38c37.08-10.39,75.95-2.75,106.36,21.59l-27.38,25.92c-24.38-17.72-55.99-20.17-82.93-6.55Z" />
+                    <path class="lgo3"
+                        d="M192.31,190.33l27.41,24.82c-24.4,35.52-51.21,68.92-80.42,101.44-28.77-32.06-55.63-64.94-80.45-101.33l27.17-24.94,6.97,10.76,46.32,59.27,42.09-53.86,10.92-16.15Z" />
+                    <path class="lgo3"
+                        d="M237.74,185.64l-27.13-24.53c14.91-25.23,14.06-55.45-1.28-80.27l28-25.87c15.12,22.27,22.17,48.13,20.95,74.5-2.62,20.41-9.93,38.84-20.53,56.17Z" />
+                    <path class="lgo2"
+                        d="M944.65,110.73l-23.35,39-.07,21.82-14.8.08-.25-22.76-21.09-35.2-24.36,56.82c-5.43,1.47-10.24,1.57-15.46.32l-26.01-60.23,15.71-.14,18.23,42.66,18.54-42.58,27.27.04,15.33,26.16,15.6-26.16,14.71.18Z" />
+                    <polygon class="lgo2"
+                        points="668.78 171.47 656.76 171.5 626.71 135.29 626.6 171.65 612.21 171.55 612.1 110.55 624.42 110.54 654.27 146.62 654.29 110.53 668.78 110.52 668.78 171.47" />
+                    <path class="lgo2"
+                        d="M371.69,137.91c1.57,17.41-9.5,31.31-26.74,33.05-11.25,1.14-22.7.39-34.51.65v-61.08s32.73.39,32.73.39c15.21.18,27.12,11.58,28.51,27ZM357.02,139.11c-.76-9.04-7.46-16.29-16.59-16.44l-15.51-.26.08,38.03c6.14.04,11.95.56,16.51-.57,10.34-2.56,16.4-10,15.5-20.76Z" />
+                    <path class="lgo2"
+                        d="M427.22,113.21c10.5,4.94,16.49,14.55,17.43,24.78,1.01,11.03-2.8,21.71-12.51,28.35-13.37,9.15-32.45,8.41-44.66-2.89s-12.56-33.01.06-44.75c10.67-9.93,26.39-11.74,39.68-5.49ZM429.81,137.8c-1.6-10.82-10.46-16.99-20.4-15.96-9.46.98-16.4,8.89-16.56,18.87-.19,11.63,8.72,20.31,20.03,19.6s18.7-10.54,16.93-22.52Z" />
+                    <path class="lgo2"
+                        d="M503.5,171.78l-10.69-.28-11.34-17.12-12.76.02v17.21s-14.44-.06-14.44-.06v-61.08s29.25.16,29.25.16c7.12.04,14.22,2.77,19.04,7.79s5.82,11.73,4.54,19.01c-.97,5.52-5.2,11.06-11.73,14.4l12.5,17.95c-.53.62-3.24,2.03-4.36,2ZM484.54,142.02c6.24-.2,8.63-6.35,8.18-10.94-.5-5.14-4.53-8.5-10.3-8.53l-13.71-.08-.03,20.07,15.85-.52Z" />
+                    <path class="lgo2"
+                        d="M804.19,158.64l-28.66-.04-4.35,10.41c-.48,1.14-3.58,2.68-4.73,2.67l-11.72-.14,27.45-61.05,15.27.06,27.52,60.03c-5.28,1.58-10.72,1.4-15.57.36l-5.21-12.3ZM799.27,147.27l-9.46-22.47-9.85,23.64c7.13.24,11.97-.01,19.3-1.17Z" />
+                    <path class="lgo2"
+                        d="M586.14,158.73l-28.69-.16-5.43,12.97-12.2.1c-.4,0-2.12-.75-2.11-1.1.01-.53.2-1.57.52-2.28l25.8-57.83,15.18.19,27.71,59.99c-5.24,1.51-10.57,1.28-15.69.38l-5.08-12.27ZM577.92,148.55c.4,0,2.48-1.07,3.13-1.4l-9.38-22.1-9.76,23.37,16.02.13Z" />
+                    <path class="lgo2"
+                        d="M740.92,170.55c-13.14,4.04-27.06,2.07-38.65-4.98l4.99-11.25c12.06,8.77,31.63,8.8,31.81.67.04-1.9-2.39-5.07-4.42-5.6l-16.04-4.25c-4.16-1.1-9.08-3.56-11.84-6.85-3.75-4.46-3.94-10.23-2.12-15.91,4.53-14.14,30.94-16.4,46.08-7.41l-4.19,10.97c-12.11-6.78-29-6.21-28.58,2.07.1,1.95,2.62,4.58,4.81,5.12l16.93,4.14c8.07,1.97,13.6,8.01,13.77,15.76s-4.16,14.92-12.57,17.51Z" />
+                    <polygon class="lgo2"
+                        points="531.87 171.57 517.31 171.59 517.25 110.53 531.81 110.54 531.87 171.57" />
+                    <polygon class="lgo1"
+                        points="589.41 239.48 589.14 215.7 578.08 237.05 566.54 215.98 566.4 239.42 562.04 239.52 561.9 204.59 566.07 205.08 577.97 228.42 589.82 204.97 593.53 204.59 593.79 239.46 589.41 239.48" />
+                    <path class="lgo1"
+                        d="M526.1,239.94c-10.48-.45-17.61-8.52-17.63-18.01-.03-9.69,7.89-17.33,17.98-17.71,10.72-.4,19.13,7.38,19.27,17.7s-8.11,18.52-19.62,18.02ZM522.37,209.97c-7.85,2.85-10.32,11.09-6.99,17.94,2.88,5.93,10.08,8.79,16.4,6.49,7.23-2.63,9.96-9.91,7.75-16.61-2.3-6.97-9.67-10.54-17.16-7.83Z" />
+                    <path class="lgo1"
+                        d="M819.83,239.1c-3.8,1.49-5.24-.47-7.11-2.73l-17.88-21.55-.44,24.64-5.09-.03v-34.87c1.13-.02,4.05.28,4.88.76l20.03,24.4.27-25.11,5.21.06.13,34.41Z" />
+                    <polygon class="lgo1"
+                        points="775.7 223.99 758.37 224.05 758.37 234.74 778.5 234.62 778.59 239.51 753.01 239.52 753.03 204.58 777.87 204.68 777.87 209.45 758.4 209.38 758.4 219.36 775.43 219.32 775.7 223.99" />
+                    <path class="lgo1"
+                        d="M458.56,232.83l-.2-10.74,5.18-.05-.21,14.11c-5.9,3.46-12.2,4.73-18.64,3.11-8.34-2.1-13.35-9.23-13.37-17.26-.02-8.18,5.69-15.45,14.28-17.28,6.57-1.4,13.28-.31,18.2,4.82l-3.32,3.31c-6.18-5.22-14.88-5.39-20.25.38-4.88,5.24-4.2,13.17.22,17.81,4.69,4.92,12.47,5.51,18.1,1.8Z" />
+                    <polygon class="lgo1"
+                        points="497.96 224.02 480.65 224.15 480.68 234.66 500.82 234.6 500.87 239.52 475.34 239.51 475.36 204.6 500.1 204.68 500.2 209.44 480.63 209.46 480.78 219.27 497.91 219.36 497.96 224.02" />
+                    <path class="lgo1"
+                        d="M629.58,231.04l-18.51-.06-3.66,7.66c-.61,1.27-4.67.94-5.56.23l15.35-33.72,5.72-.27,15.83,34.19-5.79.27-3.38-8.3ZM627.28,226.46l-7.31-16.16-6.93,16.28,14.24-.12Z" />
+                    <path class="lgo1"
+                        d="M721.31,231.32l3.84,3.09c-4.27,4.46-8.98,5.76-14.55,5.6-9.88-.28-17.06-7.93-17.43-17.03-.41-9.85,6.76-18,16.94-18.78,5.55-.43,10.76.92,14.71,5.45l-3.35,3.23c-5.76-5.28-13.46-5.11-18.67-.46s-5.6,12.97-.99,18.23,13.13,6.54,19.51.68Z" />
+                    <polygon class="lgo1"
+                        points="656.91 239.38 651.46 239.39 651.58 209.4 640.05 209.4 639.97 204.66 668.65 204.57 668.96 209.33 656.88 209.46 656.91 239.38" />
+                    <polygon class="lgo1"
+                        points="740.06 239.34 734.51 239.41 734.55 204.69 740.04 204.71 740.06 239.34" />
+                    <polygon class="lgo1"
+                        points="682.55 239.27 677.3 239.45 677.34 204.62 682.51 204.56 682.55 239.27" />
+                    <path class="lgo1"
+                        d="M491.41,199.86c-1.39,1.28-3.89,1.91-6.68,1.98l6.03-6.99,6.33-.22-5.68,5.24Z" />
+                </svg>
+            </a>
+            <nav class="navbar">
+                <ul class="menu list-unstyled">
+                    <li><a href="./index.html">Accueil</a></li>
+                    <li><a href="#experience">Mes projets</a></li>
+                    <li><a href="#skills">Compétences</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="right">
+                <a href="https://www.linkedin.com/in/dorian-savy-946645339/" target="_blank" class="btn-linkedin">
+                    <svg class="btn-linkedin__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                        <path
+                            d="M196.3 512L103.4 512L103.4 212.9L196.3 212.9L196.3 512zM149.8 172.1C120.1 172.1 96 147.5 96 117.8C96 103.5 101.7 89.9 111.8 79.8C121.9 69.7 135.6 64 149.8 64C164 64 177.7 69.7 187.8 79.8C197.9 89.9 203.6 103.6 203.6 117.8C203.6 147.5 179.5 172.1 149.8 172.1zM543.9 512L451.2 512L451.2 366.4C451.2 331.7 450.5 287.2 402.9 287.2C354.6 287.2 347.2 324.9 347.2 363.9L347.2 512L254.4 512L254.4 212.9L343.5 212.9L343.5 253.7L344.8 253.7C357.2 230.2 387.5 205.4 432.7 205.4C526.7 205.4 544 267.3 544 347.7L544 512L543.9 512z" />
+                    </svg>
+                    <span class="btn-linkedin__label">LinkedIn</span>
+                    <svg class="btn-linkedin__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+                <button class="burger"><span class="bar"></span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav>
+            <ul class="mobile-menu__list list-unstyled">
+                <li><a class="mobile-menu__link" href="./index.html">Accueil</a></li>
+                <li><a class="mobile-menu__link" href="#experience">Mes projets</a></li>
+                <li><a class="mobile-menu__link" href="#skills">Compétences</a></li>
+                <li><a class="mobile-menu__link" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <!-- ✎ PREMIER ÉCRAN : modifiez simplement les textes entre les balises ci-dessous.
+             • hero-badge : pastille du haut · h1.titresite : grand titre (le mot dans <em>…</em> est en vert)
+             • hero-lead : phrase d'intro · boutons : texte entre <a …>…</a>, destination dans href="#projects" / "#contact"
+             • hero-stats : chiffres clés → <li><b>3</b><span>légende</span></li> (copiez un <li> pour en ajouter)
+             • Photo : remplacez src="./images/photo_profil.png" par votre fichier (alt = description) -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="grid">
+                    <div class="grid--item left">
+                        <h1 class="titresite">Je transforme la donnée géographique en <em>outils d'aide à la
+                                décision</em></h1>
+                        <p class="hero-lead">Géomaticien diplômé du master Géomatique parcours SIGAT passionné par la
+                            donnée géographique, je recherche un emploi en tant que développeur SIG ou chargé d'études
+                            data et SIG ou
+                            équivalent.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#experience" class="btn btn--primary">Voir mes projets</a>
+                            <a href="#contact" class="btn btn--ghost">Me contacter</a>
+                        </div>
+                        <ul class="hero-stats">
+                            <li><b>3</b><span>stages en géomatique</span></li>
+                            <li><b>4</b><span>projets professionnels</span></li>
+                            <li><b>7</b><span>domaines de compétences</span></li>
+                        </ul>
+                    </div>
+                    <div class="grid--item right">
+                        <img class="profil" src="./images/photo_profil.png" alt="Dorian Savy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience">
+            <div class="container">
+                <div class="section-block">
+                    <div class="section-block__header">
+                        <!-- ✎ EXPÉRIENCES : une carte <div class="card-premium"> par expérience (fenêtre au clic). Attributs data-… :
+                             data-title     intitulé du poste
+                             data-category  « Type · période » (ex. « Stage · 13 mai – 18 oct. 2026 ») : type dans la pastille, période sous le logo
+                             data-desc / data-method / data-tools   résumé · méthodes · outils (séparés par « · »)
+                             data-stats     chiffres clés : « valeur:légende|valeur:légende » (ex. « 5 mois:Durée|12:Cartes produites »)
+                             data-phases    phases du projet : « Titre :: Période :: Description || Titre :: Période :: Description »
+                             data-photos    galerie : « Sous-titre :: image ~ nom | image ~ nom || Autre sous-titre :: image ~ nom »
+                                            (|| sépare les sous-parties, | sépare les images, ~ ajoute le nom d'une image ; sans « :: » = un seul groupe)
+     data-memoire   (optionnel) chemin du PDF du mémoire, ex. « documents/memoire.pdf » : affiche la rubrique Mémoire après la galerie
+                    (aperçu, plein écran, téléchargement). Sans cet attribut, la rubrique n'apparaît pas.
+     data-memoire-titre / data-memoire-info   (optionnels) titre affiché et ligne d'info (ex. « 58 pages · 2026 »)
+     data-memoire-nom   (optionnel) nom du fichier à l'enregistrement, ex. « Memoire_Dorian_Savy.pdf » (sinon : nom d'origine)
+                             Logo : <svg>/<img> dans card-premium__badge--logo. -->
+                        <!-- ✎ ATTRIBUTS : data-logo = logo de la carte et de la fenêtre (ex. « svg/adeupa.svg ») · data-tools = logiciels « QGIS · FME · Python(GeoPandas) » (logos de logos.js). Ordre des cartes = ordre d'affichage (plus récent en haut). -->
+                        <!-- ✎ (ancien mode d'emploi) PROJETS PROFESSIONNELS (Master) : copiez une carte de stage ci-dessous, mettez data-category="Projet Master · période" et ajoutez-la ici : elle apparaît dans la liste. -->
+                        <!-- Stages -->
+                        <?xml version="1.0" encoding="UTF-8"?>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="section-block__icon" viewBox="0 0 24 24">
+                            <path
+                                d="M19,4H17.9A5.009,5.009,0,0,0,13,0H11A5.009,5.009,0,0,0,6.1,4H5A5.006,5.006,0,0,0,0,9v3H24V9A5.006,5.006,0,0,0,19,4ZM8.184,4A3,3,0,0,1,11,2h2a3,3,0,0,1,2.816,2Z" />
+                            <path
+                                d="M13,15a1,1,0,0,1-2,0V14H0v5a5.006,5.006,0,0,0,5,5H19a5.006,5.006,0,0,0,5-5V14H13Z" />
+                        </svg>
+                        <h2 class="section-block__title">Mes projets <small>stages, projets de Master et réalisations
+                                cartographiques</small></h2>
+                    </div>
+                    <!-- ✎ FILTRES : liste des boutons, séparés par « · » (le 1er = « tout afficher »). Chaque carte a ses tags dans data-tags (mêmes intitulés que les filtres, séparés par « · ») et son image dans data-image. -->
+                    <div class="cards cards--premium" id="projets-grid"
+                        data-filtres="Tous · Développement web · Automatisation · Datavisualisation · Gestion de projet">
+                        <!-- ▶ FRISE DES PHASES (fenêtre Toulouse) : « Titre :: Période :: Description », phases séparées par ||
+                             ◀◀ MODIFIEZ le texte de data-phases ci-dessous (ajoutez/supprimez des phases à volonté). -->
+                        <div class="card-premium" data-tags="Développement web · Automatisation · Gestion de projet"
+                            data-image="images/prototype_tm.png" data-title="Géomaticien - Chargé de projet SIG"
+                            data-phases="Etude de l'existant :: 1er Juin - 28 Juil. 2026 :: Analyse du besoin (4 phases de concertation), audit de l'existant logiciel (2 outils GMAO et SIRoutier), définition des contraintes || 
+                            Etude des scénarios :: 23 - 29 Juil. 2026 :: 4 rencontres avec les demandeurs de l'étude, 4 rencontres avec les agents terrain, 1 rencontre avec la direction de la transition numérique, 1 formulaire d'enquête || 
+                            Conception technique :: 30 Juil. - 10 août 2026 :: Simulation d'un prototype web avec 1 couche de sélection spatiale et simulation via multi couches d'indicateurs (restriction interne et lien API impossible)  || 
+                            Développement technique :: 10 Août - 2 oct. 2026 :: 3 chaînes de traitements FME pour création d'une couche spatiale de sélection, 1 chaîne de traitements FME pour création des couches d'indicateurs, développement du prototype web (HTML, CSS, JS)||
+                            Validation des résultats et retour d'expérience :: 28 Sept. - 16 oct. 2026 :: Retour d'expérience et décision finale"
+                            data-stats="5 mois:Durée|2:Bases de données exploitées|4:Livrables techniques"
+                            data-photos=" Gestion de projet :: pdf/diagramme_gantt.pdf ~ Diagramme de Gantt | pdf/planning_effectif_mai_juillet.pdf ~ Planning effectif 1 | pdf/planning_effectif_aout_octobre.pdf ~ Planning effectif 2||
+                            Création de l'emprise des routes :: images/chaine_FME_emprise_routes1.png|images/chaine_FME_emprise_routes2.png |images/chaine_FME_emprise_routes3.png ||
+                            Création des indicateurs cartographiques et statistiques :: images/chaine_FME_indicateurs1.png|images/chaine_FME_indicateurs2.png |images/chaine_FME_indicateurs3.png ||
+                            Prototype web (Geostat) :: images/prototype_carto1.png | images/prototype_carto2.png |images/prototype_carto3.png | images/prototype_stats1.png | images/prototype_stats2.png | images/prototype_stats3.png | images/prototype_stats4.png"
+                            data-memoire="pdf/memoire_stage_tm.pdf" data-category="Stage · 18 mai – 16 oct. 2026"
+                            data-logo="svg/batiment-rose.svg" data-entreprise="Toulouse Métropole"
+                            data-proto-note="Dans le respect du principe de confidentialité, l&#39;interface présenté est une reproduction (données fictives)."
+                            data-desc="La gestion et l’entretien de l’espace public et en particulier du secteur routier métropolitain est un enjeu de sécurité majeure à Toulouse Métropole. Bien suivre ses activités c’est garantir une protection en cas de contentieux, pouvoir justifier facilement de son activité et ainsi suivre au mieux les processus afin d’optimiser la maintenance terrain. Fin janvier 2026, les gestionnaires de la maintenance routière formulent la demande de pouvoir établir des bilans plus précis de leur activité jusqu’alors peu avancés."
+                            data-method="Pour répondre à cette demande, il convenait d’étudier le besoin métier en profondeur et d’établir un diagnostic de l’existant logiciel pour pouvoir proposer des scénarios crédibles. La dernière étape consistait à développer un des scénarios afin de simuler un idéal et ainsi soumettre la proposition aux gestionnaires de la maintenance routière."
+                            data-tools="FME · QGIS · VSCode(HTML, CSS, JavaScript) · DBeaver(PostgreSQL, PostGIS=images/postgis.png) · Word · Excel · Powerpoint · Onenote">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge card-premium__badge--logo"></div>
+                            <div class="card-premium__body">
+                                <p class="card-premium__label">Stage · 18 mai – 16 oct. 2026</p>
+                                <h3 class="card-premium__title">Étude des processus techniques pour optimiser la
+                                    maintenance terrain</h3>
+                                <p class="card-premium__sub">Toulouse Métropole</p>
+                                <!-- ✎ DOMAINES D'ACTIVITÉ : modifiez les <span class="tag"> -->
+                                <div class="card-premium__tags"><span class="tag">Gestion de projet</span><span
+                                        class="tag">Analyse de données</span><span class="tag">Développement
+                                        web</span><span class="tag">Automatisation</span></div>
+                            </div>
+                        </div>
+                        <div class="card-premium" data-tags="Développement web · Automatisation · Gestion de projet"
+                            data-image="svg/logook.svg"
+                            data-title="Étude du potentiel de la donnée Waze pour une agence d’urbanisme"
+                            data-category="Projet Master · janv. – avr. 2026" data-logo="svg/batiment-vert.svg"
+                            data-entreprise="Adeupa"
+                            data-tools=" ArcGISPro · Python · HTML · CSS · JavaScript(Maplibre GL JS=svg/maplibre.svg) · pgAdmin(PostgreSQL,PostGIS=images/postgis.png)"
+                            data-stats="4 mois:Durée"
+                            data-desc="Depuis 2021 et la loi climat et résilience, la loi française impose aux grandes entreprises américaines actrices de la mobilité comme Google de fournir aux autorités organisatrices de la mobilité, les informations relatives au trafic routier pour organiser au mieux les programmes d’aménagement et pouvoir anticiper les phénomènes. A ce titre, la donnée Waze possède un fort potentiel. Il convenait alors d’étudier dans sa globalité le potentiel de cette donnée et d’identifier les opportunités d’usage que pourraient en faire les AOM et les agences d’urbanisme dans le cadre de leur activité."
+                            data-method="Waze fourni à ses partenaires une API en temps réel du trafic routier sur leur périmètre de compétence. Pour pouvoir produire des indicateurs fiables et représentatifs, il fallait d’abord trouver une méthode pour historiser cette donnée afin de constituer une base de données exploitable. Nous avons évalué le besoin de créer deux versions de cette base : une version brute pour maximiser les possibilités d’exploitation future de cette donnée et une version propre spécifique à notre étude de cas. Afin d’y parvenir, nous avons établi la combinaison scripts Python et BDD PostgréSQL comment étant la meilleure solution. Python est un outil gratuit, puissant et adapté pour une exécution continue. La librairie psycopg2 de Python permet de se connecter à PostgréSQL et ainsi générer des requêtes SQL (gestion des BDD, gestion des schémas, gestion des tables de données) afin d’insérer de la donnée en base selon un pas de temps régulier."
+                            data-photos=""
+                            data-livrables="Chaîne complète de traitement du flux Waze : historisation automatisée, base PostgreSQL hébergée en interne, indicateurs cartographiques et prototype web interactif."
+                            data-phases="Réflexions préliminaires :: Étape 1 :: Compréhension du flux de données, définition des livrables et de la méthodologie d’action technique || Automatisation et traitement de données :: Étape 2 :: Scripting Python et extraction des données || Production des indicateurs visuels :: Étape 3 :: Analyses sur les données extraites || Développement de la maquette web :: Étape 4 :: Visualisation de graphiques et de cartes pour rendre la donnée extraite interactive"
+                            data-difficultes="Flux de données complexe et pas toujours explicite | Choix de l'hébergement des scripts (pas de serveur à notre disposition, offres cloud trop chères et solutions Git trop restrictives)"
+                            data-solutions="Lecture préalable de la documentation officielle de Waze | L'hébergement local restait notre meilleure option. Sans serveur, un de nos ordinateurs a dû tourner en permanence pendant la collecte."
+                            data-impacts-operationnels="Cinq livrables opérationnels | Des documents mis en production "
+                            data-impacts-personnels="Développement d'un nouvel axe en Python : exploiter une API pour la création d'un historique| ">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge card-premium__badge--logo"></div>
+                            <div class="card-premium__body">
+                                <p class="card-premium__label">Projet Master · janv. – avr. 2026</p>
+                                <h3 class="card-premium__title">Étude du potentiel de la donnée Waze pour une agence
+                                    d’urbanisme</h3>
+                                <p class="card-premium__sub">Master SIGAT</p>
+                                <!-- ✎ DOMAINES D'ACTIVITÉ : modifiez les <span class="tag"> -->
+                                <div class="card-premium__tags"><span class="tag">Analyse de données</span><span
+                                        class="tag">Automatisation</span><span class="tag">Bases de données</span><span
+                                        class="tag">Développement web</span></div>
+                            </div>
+                        </div>
+                        <div class="card-premium" data-tags="Développement web · Gestion de projet"
+                            data-image="images/prototype_ddtm_general.png"
+                            data-title="Outil de facilitation des procédures d’échange de terres agricoles"
+                            data-category="Projet Master · janv. – avr. 2026" data-logo="svg/batiment-vert.svg"
+                            data-entreprise="DDTM 35"
+                            data-proto-note="Dans le respect du principe de confidentialité, l&#39;interface présenté est une reproduction (données fictives, périmètre changé et interface revue)."
+                            data-tools=" QGIS · HTML · CSS · JavaScript" data-stats="4 mois:Durée"
+                            data-desc="Garantir les échanges de terres agricoles entre les instances publiques, les exploitants agricoles et les propriétaires des terres est aujourd'hui une bataille administrative sans fin. Dans le cadre de la procédure d'Aménagement Foncier Agricole, Forestier et Environnemental et compte tenu de l'importance de ces échanges pour la mise en protection d'espaces naturels sensibles, la DDTM d'Ille-et-Vilaine souhaitait disposer d'une solution technique afin de comparer les scénarios et faciliter ces procédures."
+                            data-method="Dans un premier temps, il fallait comprendre cette procédure AFAFE en se documentant et en contactant des interlocuteurs experts. Une fois le contexte compris, la priorité était d'établir la manière dont nous allions proposer la réponse à la problématique. Dans cet objectif, l'outil web nous est apparu comme étant la meilleure option. Bien construit, il peut permettre de comparer des terres, simuler facilement des scénarios et surtout il permet de réunir à un seul endroit l'ensemble des informations relatives à la procédure. Cette simplication de la démarche pourrait ainsi favoriser le dialogue entre les interlocuteurs."
+                            data-difficultes="Deux référenciels spatiaux différents (parcelles cadastrales et parcelles agricoles). Une parcelle cadastrale peut contenir plusieurs parcelles agricoles et inversement. Exemple : calcul de la proportion de culture dans une parcelle cadastrale fait qu'il y avait des valeurs très petites car la superposition n'était pas parfaite."
+                            data-solutions="Déterminer un référentiel de base (parcelles agricoles). On garde uniquement les parcelles cadastrales qui intersectent à plus de 70% avec les parcelles agricoles. Pour les calculs, on a supprimé les valeurs trop petites pour éliminer les artefacts.| Solution 2"
+                            data-photos="Prototype web :: images/prototype_ddtm_general.png ~ Vue générale du périmètre| images/prototype_ddtm_proprio.png ~ Interface propriétaire | images/prototype_ddtm_exploitant.png ~ Interface exploitant | images/prototype_ddtm_risque.png ~ Indicateur parcelles à risque écologique | images/prototype_ddtm_comparaison.png ~ Fonctionnalité de comparaison des parcelles"
+                            data-impacts-operationnels="Un prototype opérationnel | Déclenchement officiel de sa mise en production"
+                            data-impacts-personnels="Ouverture culturelle | Approfondissement des compétences techniques en développement HTML, CSS, JS | Capacité à collaborer efficacement">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge card-premium__badge--logo"></div>
+                            <div class="card-premium__body">
+                                <p class="card-premium__label">Projet Master · janv. – avr. 2026</p>
+                                <h3 class="card-premium__title">Outil de facilitation des procédures d’échange de terres
+                                    agricoles</h3>
+                                <p class="card-premium__sub">Master SIGAT · DDTM</p>
+                                <!-- ✎ DOMAINES D'ACTIVITÉ : modifiez les <span class="tag"> -->
+                                <div class="card-premium__tags"><span class="tag">Analyse spatiale</span><span
+                                        class="tag">Cartographie</span><span class="tag">Développement web</span></div>
+                            </div>
+                        </div>
+                        <div class="card-premium" data-tags="Datavisualisation · Gestion de projet"
+                            data-image="images/sncf_1.jpg" data-title="Étude prospective pour un projet SNCF Réseau"
+                            data-category="Projet Master · sept. – déc. 2025" data-logo="svg/batiment-vert.svg"
+                            data-entreprise="SNCF Réseau" data-tools=" ArcGIS Pro · QGIS · RStudio "
+                            data-stats="4 mois:Durée"
+                            data-phases="Cadrage bibliographique :: 9 oct. – 4 nov. 2025 :: Recherche bibliographique, définition du cadre de vie, méthodologie de représentation, synthèse bibliographique et échantillonnage des établissements à solliciter || Enquête :: 22 oct. – 5 déc. 2025 :: Création, test et distribution du formulaire, rédaction de la méthodologie d’enquête et représentation du cadre de vie actuel || Analyse et représentation :: 20 nov. – 19 déc. 2025 :: Analyse de l’enquête et représentation du cadre de vie souhaité / souhaitable || Restitutions :: 5 et 9 janv. 2026 :: Restitution interne (5 janvier) puis restitution publique (9 janvier)"
+                            data-desc="SNCF réseau et ses collaborateurs travaillent depuis un moment sur un projet d’aménagement ferroviaire sur le secteur Bretagne. Dans le cadre de ce projet, ils souhaitaient établir une étude prospective afin de connaître et d’anticiper les ambitions des jeunes et leurs attentes concernant le train d’ici à 2050. Ce sont eux qui construiront le monde de demain. Dans cette optique, nous étions tenu d’enquêter auprès des jeunes entre 18 et 25 ans afin d'établir une cartographie de leur(s) cadre(s) de vie souhaité(s) et souhaitable(s) à l'horizon 2050."
+                            data-method="Afin d’enquêter efficacement et maximiser nos chances de réponses, nous avons choisi d’établir un formulaire en ligne. Sur un pas de temps assez resserré c’était d’autant plus légitime. Ensuite, il convenait d’analyser statistiquement (CAH, ACP, AFCM) les réponses des répondants pour faire ressortir différents profils de personnes. En croisant ces analyses avec des sources de données externes, on obtient des résultats mesurables et très parlants."
+                            data-photos="images/sncf_1.jpg | images/sncf_2.jpg | images/sncf_3.jpg | images/sncf_4.jpg | images/sncf_5.jpg | images/sncf_6.jpg | images/sncf_7.jpg |"
+                            data-difficultes="Collaboration en groupe de 20"
+                            data-solutions="Création de sous-groupe pour mieux se répartir le travail"
+                            data-impacts-operationnels="1 enquête en ligne | 1 recueil cartographique et statistiques | 1 analyse statistiques"
+                            data-impacts-personnels="Collaborer efficacement avec mon groupe | Mettre en place et respecter des normes standardisées pour harmoniser le travail (mises en page communes, tableau partagé à remplir ...)">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge card-premium__badge--logo"></div>
+                            <div class="card-premium__body">
+                                <p class="card-premium__label">Projet Master · sept. – déc. 2025</p>
+                                <h3 class="card-premium__title">Étude prospective pour un projet SNCF Réseau</h3>
+                                <p class="card-premium__sub">Master SIGAT · SNCF</p>
+                                <!-- ✎ DOMAINES D'ACTIVITÉ : modifiez les <span class="tag"> -->
+                                <div class="card-premium__tags"><span class="tag">Analyse spatiale</span><span
+                                        class="tag">Cartographie</span><span class="tag">Étude prospective</span></div>
+                            </div>
+                        </div>
+                        <div class="card-premium" data-tags="Automatisation · Datavisualisation"
+                            data-image="svg/chaine_detection_erreurs.svg" data-title="Technicien SIG"
+                            data-stats="2:Chaines de traitements|1:Atlas cartographique|1:Plugin Python"
+                            data-photos="svg/chaine_detection_erreurs.svg|svg/routes_etiquettes.svg | python/detection_erreurs_topologie.py"
+                            data-category="Stage · mai – jui. 2025" data-logo="svg/batiment-rose.svg"
+                            data-entreprise="Département de l'Aveyron"
+                            data-desc="Le SIG central du département de l'Aveyron administre l’ensemble des systèmes et jeux de données concernant le domaine routier au sein de la collectivité. Dans le cadre du plan de gestion de trafic, je devais produire un atlas cartographique permettant de visualiser l’ensemble des itinéraires de substitutions en cas d’accident sur l’ensemble du périmètre départemental. Début 2024, la collectivité se munit d’un nouveau logiciel pour la gestion de ces routes (GéoSIRoutier) mais le transfert de plateforme crée des problèmes de topologies sur les couches de données. Afin de pouvoir détecter en masse ces erreurs j’étais tenu de développer un module automatisé pour pouvoir détecter facilement ces artefacts."
+                            data-method="Chaine de traitements modeleur graphique QGIS, scripting Python, réalisation d'un atlas cartographique technique."
+                            data-tools="Python · QGIS(Modeleur Graphique=images/modeleurgraphique.png, PQGIS=Python)">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge card-premium__badge--logo card-premium__badge--wide"></div>
+                            <div class="card-premium__body">
+                                <p class="card-premium__label">Stage · mai – juin 2025</p>
+                                <h3 class="card-premium__title">Technicien SIG</h3>
+                                <p class="card-premium__sub">Département de l'Aveyron</p>
+                                <!-- ✎ DOMAINES D'ACTIVITÉ : modifiez les <span class="tag"> -->
+                                <div class="card-premium__tags"><span class="tag">Développement Python</span><span
+                                        class="tag">Automatisation</span><span class="tag">Cartographie</span><span
+                                        class="tag">Documentation</span></div>
+                            </div>
+                        </div>
+                        <div class="card-premium" data-tags="Datavisualisation · Gestion de projet"
+                            data-image="images/recueil-visuels-77.jpg"
+                            data-title="Étude sur l’impact du tourisme social et solidaire en Auvergne-Rhône-Alpes"
+                            data-category="Projet Master · janv. – avr. 2025"
+                            data-photos="images/recueil-visuels-78.jpg | images/recueil-visuels-77.jpg | images/recueil-visuels-76.jpg | images/recueil-visuels-75.jpg | images/recueil-visuels-74.jpg | images/recueil-visuels-11.jpg | images/recueil-visuels-10.jpg | images/recueil-visuels-7.jpg | images/recueil-visuels-4.jpg"
+                            data-logo="svg/batiment-vert.svg" data-entreprise="UNAT Auvergne-Rhône-Alpes"
+                            data-tools=" QGIS · Excel" data-stats="4 mois:Durée"
+                            data-desc="Entre 2023 et 2025, l’Union Nationale des Associations de Tourisme et de plein air d’Auvergne-Rhône-Alpes (AURA) a mené une étude et une enquête afin de diagnostiquer l’ensemble du secteur du tourisme social et solidaire (TSS) en AURA et sur l’ensemble du Massif Alpin français. En tant que géomaticien, nous étions tenu d’étudier et d’analyser les résultats de l’enquête en les croisant à des données externes afin de produire des indicateurs cartographiques et statistiques pour faire un bilan de la réalité du TSS au sein du périmètre d’étude. Le livrable final devait prendre la forme d’un recueil de communication visuel respectant les normes de présentation de l’UNAT (charte graphique, logos …)."
+                            data-method="À compléter : méthode employée." data-photos=""
+                            data-difficultes="Qualité des données"
+                            data-solutions="Il a fallu prendre contact avec le commanditaire et faire des concessions sur certaines représentations (manque d'informations)"
+                            data-impacts-operationnels="1 recueil de cartographique et statistiques de communication | Notre étude à fait l'objet d'un poste officiel sur le site du commanditaire"
+                            data-impacts-personnels="Développer mon esprit d'équipe">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge card-premium__badge--logo"></div>
+                            <div class="card-premium__body">
+                                <p class="card-premium__label">Projet Master · janv. – avr. 2025</p>
+                                <h3 class="card-premium__title">Étude sur l’impact du tourisme social et solidaire en
+                                    Auvergne-Rhône-Alpes</h3>
+                                <p class="card-premium__sub">Master SIGAT · UNAT</p>
+                                <!-- ✎ DOMAINES D'ACTIVITÉ : modifiez les <span class="tag"> -->
+                                <div class="card-premium__tags"><span class="tag">Analyse de données</span><span
+                                        class="tag">Cartographie</span><span class="tag">Étude territoriale</span></div>
+                            </div>
+                        </div>
+                        <div class="card-premium card-carte" data-nom="Offre de transport en commun à Milan"
+                            data-category="Cartographie de transport"
+                            data-desc="Etude de l&#x27;offre de transport en commun de la ville de Milan en Italie. Elle compare le métro, le tramway et le bus. Données issues du GTFS du 17 au 23 novembre 2025."
+                            data-method="Import des flux GTFS et traitement des données via script Python. Représentation visuelle des indicateurs sous ArcGIS Pro. Finition de la mise en page dans Adobe Illustrator (ajout des logos, titres, sources ...)."
+                            data-tools="ArcGIS Pro · Illustrator · Python(GeoPandas=images/geopandas.png)"
+                            data-sources="GTFS Comune di Milano (2025), Istat (2022)" data-tags="Datavisualisation"
+                            data-image="./images/gtfs_Milan.jpg">
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Offre de transport en commun
+                                    à Milan</h3>
+                            </div>
+                        </div>
+                        <div class="card-premium card-carte"
+                            data-nom="Jeunesse et immigration : quelle corrélation en Espagne?"
+                            data-category="Cartographie bivariée"
+                            data-desc="Carte bivariée croisant âge moyen et part des immigrés résidents sur le sol espagnol en 2024. Cette carte permet de visualiser assez facilement l&#x27;influence de l&#x27;immigration sur l&#x27;âge moyen. Tendance : Corrélation négative"
+                            data-method="" data-tools="QGIS · Illustrator"
+                            data-sources="Instituto Géografico Nacional, Atlas de las Areas Urbanas, Ministerio de Vivienda y Agenda Urbana"
+                            data-tags="Datavisualisation" data-image="./images/bivariee_espagne.jpg">
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Jeunesse et immigration : quelle corrélation en Espagne?
+                                </h3>
+                            </div>
+                        </div>
+                        <div class="card-premium card-carte" data-nom="Ventilation urbaine à Lyon"
+                            data-category="Analyse démographique"
+                            data-desc="Estimation de la population de chaque bâtiment à Lyon en 2023. On observe ainsi une forte dynamique centre - périphérie."
+                            data-method="Ventilation des données de population à partir de la poppulation des iris de l&#x27;Insee en 2023. Traitements géomatiques dans ArcGISPro et mise en page cartographique dans Illustrator."
+                            data-tools="ArcGISPro · Illustrator" data-sources="Opendatasoft, IGN, Insee, Openstreetmap"
+                            data-tags="Datavisualisation" data-image="./images/ventilation_lyon.jpg">
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Ventilation urbaine à Lyon</h3>
+                            </div>
+                        </div>
+                        <div class="card-premium card-carte" data-nom="Où travaillent les frontaliers du Nord-Est?"
+                            data-category="Cartographie de flux"
+                            data-desc="Représentation des flux domicile-travail en 2020 entre les départements frontaliers français et les pays frontaliers du Nord-Est. Les flux sont mis en valeur selon leur intensité et leur direction, révélant les logiques d&#x27;interface entre territoires."
+                            data-method="Calcul des points origines et destination pour construction des flux et représentation cartographique dans QGIS, finition graphique dans Illustrator."
+                            data-tools="QGIS · Illustrator"
+                            data-sources="Opendatasoft, IGN, Insee, Swisstopo, Openstreetmap"
+                            data-tags="Datavisualisation" data-image="./images/flux_interface_france.jpg">
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Où travaillent les frontaliers du Nord-Est?</h3>
+                            </div>
+                        </div>
+                        <div class="card-premium card-carte" data-nom="Résultats électoraux en Savoie Mont Blanc"
+                            data-category="Cartographie thématique"
+                            data-desc="Cartographie des résultats électoraux (législatives 2022) à l&#x27;échelle communale sur le territoire de Savoie Mont Blanc. La représentation met en évidence les contrastes politiques entre plaines et montagnes."
+                            data-method="Jointure des données électorales aux entités communales, discrétisation des résultats par parti politique, mise en page et habillage cartographique sous QGIS."
+                            data-tools="QGIS · Illustrator" data-sources="IGN, datagouv" data-tags="Datavisualisation"
+                            data-image="./images/elections_smb.jpg">
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Résultats électoraux en Savoie Mont Blanc</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-block">
+                    <div class="section-block__header">
+                        <!-- ✎ COMPÉTENCES : une carte <div class="card-premium"> par domaine (= un onglet de l'atelier).
+                             • Titre : <h3 class="card-premium__title"> · sous-titre/description : <p class="card-premium__sub">
+                             • Icône du domaine : le <svg> dans card-premium__badge
+                             • Logiciels : un <div class="skill-logo-item" title="NOM"> par outil dans .skill-logo-strip ;
+                               l'attribut title est le nom affiché sous le logo. Supprimez un bloc pour retirer un outil.
+                             • Les tags ovales ne sont plus affichés. Ordre des onglets = ordre des cartes. -->
+                        <!-- Competences -->
+                        <?xml version="1.0" encoding="UTF-8"?>
+                        <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 24 24">
+                            <path
+                                d="m16.578,14H7.422c-.337,0-.652-.17-.837-.453-.185-.283-.214-.639-.079-.948.957-2.187,3.114-3.599,5.494-3.599s4.537,1.413,5.494,3.599c.136.309.105.666-.079.948-.185.282-.499.453-.837.453Zm-4.578-6c-2.206,0-4-1.794-4-4S9.794,0,12,0s4,1.794,4,4-1.794,4-4,4Zm5.829,12.762c-.141,0-.282-.045-.4-.133-.227-.17-.321-.464-.236-.734l.627-2.011-1.585-1.29c-.213-.181-.291-.476-.194-.738.096-.262.346-.437.626-.437h2.001l.708-1.987c.097-.261.346-.434.625-.434s.528.173.625.434l.708,1.987h2.001c.28,0,.53.175.626.438s.017.558-.197.739l-1.577,1.285.652,1.987c.089.269-.001.565-.226.738-.225.173-.534.185-.771.031l-1.836-1.196-1.805,1.208c-.112.075-.242.113-.371.113Zm-8,3c-.141,0-.282-.045-.4-.133-.227-.17-.321-.464-.236-.734l.627-2.011-1.585-1.29c-.213-.181-.291-.476-.194-.738.096-.262.346-.437.626-.437h2.001l.708-1.987c.097-.261.346-.434.625-.434s.528.173.625.434l.708,1.987h2.001c.28,0,.53.175.626.438s.017.558-.197.739l-1.577,1.285.652,1.987c.089.269-.001.565-.226.738-.225.173-.534.185-.771.031l-1.836-1.196-1.805,1.208c-.112.075-.242.113-.371.113Zm-8-3c-.141,0-.282-.045-.4-.133-.227-.17-.321-.464-.236-.734l.627-2.011-1.585-1.29c-.213-.181-.291-.476-.194-.738.096-.262.346-.437.626-.437h2.001l.708-1.987c.097-.261.346-.434.625-.434s.528.173.625.434l.708,1.987h2.001c.28,0,.53.175.626.438s.017.558-.197.739l-1.577,1.285.652,1.987c.089.269-.001.565-.226.738-.225.173-.534.185-.771.031l-1.836-1.196-1.805,1.208c-.112.075-.242.113-.371.113Z" />
+                        </svg>
+                        <h2 class="section-block__title"> Compétences <small>ce que je sais faire</small></h2>
+                    </div>
+                    <div class="cards cards--premium cards--skills">
+                        <div class="card-premium">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge">
+                                <!-- SIG -->
+                                <?xml version="1.0" encoding="UTF-8"?>
+                                <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1"
+                                    viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="m12,18.838c-.572,0-1.143-.153-1.653-.459L.485,12.462c-.474-.284-.627-.898-.343-1.372.283-.475.897-.627,1.372-.343l9.861,5.917c.385.23.864.23,1.249,0l9.861-5.917c.474-.284,1.088-.131,1.372.343s.131,1.088-.343,1.372l-9.861,5.917c-.51.306-1.082.459-1.653.459Zm1.653,3.836l9.861-5.917c.474-.284.627-.898.343-1.372s-.898-.627-1.372-.343l-9.862,5.917c-.384.23-.863.23-1.248,0L1.515,15.042c-.475-.285-1.089-.131-1.372.343-.284.474-.131,1.088.343,1.372l9.861,5.917c.51.307,1.082.459,1.654.459s1.144-.152,1.653-.459Zm-1.653-16.84l5.308-3.185L13.653.456c-1.02-.612-2.287-.612-3.307,0l-3.655,2.193,5.308,3.185Zm11.515.539l-4.263-2.558-5.308,3.185,5.692,3.415,3.879-2.327c.301-.181.485-.506.485-.857s-.184-.677-.485-.857Zm-13.459.627l-5.308-3.185L.485,6.373c-.301.181-.485.506-.485.857s.184.677.485.857l3.879,2.327,5.692-3.415Zm1.944,1.166l-5.692,3.415,4.039,2.423c.51.306,1.081.459,1.653.459s1.143-.153,1.653-.459l4.039-2.423-5.692-3.415Z" />
+                                </svg>
+                            </div>
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">SIG</h3>
+                                <p class="card-premium__sub">Systèmes d'Information Géographique</p>
+                                <div class="card-premium__tags">
+                                    <span class="tag">ArcGIS Pro</span>
+                                    <span class="tag">ArcGIS Online</span>
+                                    <span class="tag">QGIS</span>
+                                </div>
+                                <div class="skill-logo-strip">
+                                    <div class="skill-logo-item" title="ArcGIS Pro"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 64">
+                                            <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1) -->
+                                            <defs>
+                                                <style>
+                                                    .ap0 {
+                                                        fill: url(#Dégradé_sans_nom_6);
+                                                    }
+
+                                                    .ap1 {
+                                                        fill: url(#Dégradé_sans_nom_4);
+                                                    }
+
+                                                    .ap2 {
+                                                        fill: url(#Dégradé_sans_nom_5);
+                                                    }
+
+                                                    .ap3 {
+                                                        fill: #fff;
+                                                    }
+                                                </style>
+                                                <radialGradient id="Dégradé_sans_nom_4" cx="-31.19" cy="89.54"
+                                                    fx="-31.19" fy="89.54" r="50.32"
+                                                    gradientTransform="translate(77.02 144.48) scale(1.08 -1.08)"
+                                                    gradientUnits="userSpaceOnUse">
+                                                    <stop offset="0" stop-color="#379be8" />
+                                                    <stop offset=".51" stop-color="#006fde" />
+                                                </radialGradient>
+                                                <linearGradient id="Dégradé_sans_nom_5" x1="34.55" y1="79.54" x2="5.01"
+                                                    y2="28.37" gradientTransform="translate(0 83.32) scale(1 -1)"
+                                                    gradientUnits="userSpaceOnUse">
+                                                    <stop offset="0" stop-color="#08f" />
+                                                    <stop offset=".06" stop-color="#0a8cff" stop-opacity=".8" />
+                                                    <stop offset=".12" stop-color="#1591ff" stop-opacity=".59" />
+                                                    <stop offset=".19" stop-color="#1e96ff" stop-opacity=".41" />
+                                                    <stop offset=".25" stop-color="#2599ff" stop-opacity=".26" />
+                                                    <stop offset=".32" stop-color="#2b9cff" stop-opacity=".15" />
+                                                    <stop offset=".38" stop-color="#2f9eff" stop-opacity=".07" />
+                                                    <stop offset=".44" stop-color="#329fff" stop-opacity=".02" />
+                                                    <stop offset=".5" stop-color="#33a0ff" stop-opacity="0" />
+                                                </linearGradient>
+                                                <linearGradient id="Dégradé_sans_nom_6" x1="28" y1="83.32" x2="28"
+                                                    y2="19.32" gradientTransform="translate(0 83.32) scale(1 -1)"
+                                                    gradientUnits="userSpaceOnUse">
+                                                    <stop offset="0" stop-color="#0a67c4" stop-opacity="0" />
+                                                    <stop offset=".08" stop-color="#0a67c4" stop-opacity=".02" />
+                                                    <stop offset=".16" stop-color="#0a67c4" stop-opacity=".08" />
+                                                    <stop offset=".24" stop-color="#0a67c4" stop-opacity=".19" />
+                                                    <stop offset=".32" stop-color="#0a67c4" stop-opacity=".34" />
+                                                    <stop offset=".41" stop-color="#0a67c4" stop-opacity=".53" />
+                                                    <stop offset=".49" stop-color="#0a67c4" stop-opacity=".76" />
+                                                    <stop offset=".5" stop-color="#0a67c4" stop-opacity=".8" />
+                                                    <stop offset=".59" stop-color="#0a67c4" stop-opacity=".78" />
+                                                    <stop offset=".68" stop-color="#0a67c4" stop-opacity=".72" />
+                                                    <stop offset=".78" stop-color="#0a67c4" stop-opacity=".61" />
+                                                    <stop offset=".87" stop-color="#0a67c4" stop-opacity=".46" />
+                                                    <stop offset=".97" stop-color="#0a67c4" stop-opacity=".27" />
+                                                    <stop offset="1" stop-color="#0a67c4" stop-opacity=".2" />
+                                                </linearGradient>
+                                            </defs>
+                                            <g id="uuid-794c4c5f-2a84-45f7-9029-b7a4b44ec51a">
+                                                <path class="ap1"
+                                                    d="M0,16.72v35.34l27.1,11.75c.57.25,1.23.25,1.8,0l22.72-9.85c2.66-1.15,4.38-3.78,4.38-6.68V11.94L28.9.19c-.57-.25-1.23-.25-1.8,0L4.38,10.04c-2.66,1.15-4.38,3.78-4.38,6.68Z" />
+                                                <path class="ap2"
+                                                    d="M27.1.19L4.37,10.05C1.72,11.2,0,13.81,0,16.7v35.36l27.1,11.75c.29.13.59.19.9.19V0c-.31,0-.61.06-.9.19Z" />
+                                                <path class="ap0"
+                                                    d="M26.31,63.23c.43.49,1.04.77,1.69.77s1.26-.28,1.69-.77l12.07-13.74c1.12-1.28,1.74-2.92,1.74-4.62V6.58L28.9.19c-.58-.25-1.23-.25-1.8,0l-14.6,6.33v38.35c0,1.7.62,3.34,1.74,4.62l12.07,13.74h0Z" />
+                                            </g>
+                                            <g id="uuid-9610038c-7c4b-4928-8b2b-6209b1b456b2">
+                                                <path class="ap3"
+                                                    d="M28,12.9c-11.1,0-20.1,9-20.1,20.1s9,20.1,20.1,20.1,20.1-9,20.1-20.1-9-20.1-20.1-20.1ZM28,48.47c-4.07,0-7.79-1.53-10.6-4.05.17-1.28.77-2.9,1.6-4.29.86-1.42-.31-2.65-1.62-3.3s-4.52-1.5-5.23-2.87,1.15-2.35,2.53-3.14c1.39-.78-.22-2.57.83-3.48,1.49-1.28,2.24-.91,2.85-2.65.41-1.17-.37-2.3-1.31-3.78,4.32-4.19,8.69-4.51,10.92-4.24,7.96.95,3.43,3.57,4.02,5.06s2.99,1.98,2.77,4.27c-.14,1.49-3.13.91-4.02.91-1.52,0-5.07,2.53-4.84,4.92.28,2.89,1.29,3.14,3.16,3.18,1.88.04,3.08.51,2.46,2.03-.62,1.52-.84,3.32-.29,5.47.55,2.15,2.15,1.09,3.01.16.86-.94,3.4-3.56,3.36-5.2-.04-1.64,1.37-2.3,2.23-3.67.86-1.37-.05-3.83-.05-3.83,1.59,0,4.2.04,4.09,2.51-.38,8.77-7.12,16-15.9,16h0Z" />
+                                            </g>
+                                        </svg></div>
+                                    <div class="skill-logo-item" title="ArcGIS Online"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 64">
+                                            <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1) -->
+                                            <defs>
+                                                <style>
+                                                    .ao0 {
+                                                        fill: url(#Dégradé_sans_nom_6);
+                                                    }
+
+                                                    .ao1 {
+                                                        fill: url(#Dégradé_sans_nom_4);
+                                                    }
+
+                                                    .ao2 {
+                                                        fill: url(#Dégradé_sans_nom_5);
+                                                    }
+
+                                                    .ao3 {
+                                                        fill: #fff;
+                                                    }
+                                                </style>
+                                                <radialGradient id="Dégradé_sans_nom_4" cx="-31.19" cy="72.92"
+                                                    fx="-31.19" fy="72.92" r="50.32"
+                                                    gradientTransform="translate(77.02 126.49) scale(1.08 -1.08)"
+                                                    gradientUnits="userSpaceOnUse">
+                                                    <stop offset="0" stop-color="#858dff" />
+                                                    <stop offset=".52" stop-color="#5864fa" />
+                                                </radialGradient>
+                                                <linearGradient id="Dégradé_sans_nom_5" x1="28" y1="65.32" x2="28"
+                                                    y2="1.32" gradientTransform="translate(0 65.32) scale(1 -1)"
+                                                    gradientUnits="userSpaceOnUse">
+                                                    <stop offset="0" stop-color="#4551e0" stop-opacity="0" />
+                                                    <stop offset=".07" stop-color="#4551e0" stop-opacity=".02" />
+                                                    <stop offset=".15" stop-color="#4551e0" stop-opacity=".07" />
+                                                    <stop offset=".22" stop-color="#4551e0" stop-opacity=".17" />
+                                                    <stop offset=".3" stop-color="#4551e0" stop-opacity=".3" />
+                                                    <stop offset=".38" stop-color="#4551e0" stop-opacity=".46" />
+                                                    <stop offset=".46" stop-color="#4551e0" stop-opacity=".67" />
+                                                    <stop offset=".5" stop-color="#4551e0" stop-opacity=".8" />
+                                                    <stop offset=".6" stop-color="#4551e0" stop-opacity=".78" />
+                                                    <stop offset=".71" stop-color="#4551e0" stop-opacity=".73" />
+                                                    <stop offset=".82" stop-color="#4551e0" stop-opacity=".63" />
+                                                    <stop offset=".93" stop-color="#4551e0" stop-opacity=".5" />
+                                                    <stop offset="1" stop-color="#4551e0" stop-opacity=".4" />
+                                                </linearGradient>
+                                                <linearGradient id="Dégradé_sans_nom_6" x1="34.55" y1="61.54" x2="5.01"
+                                                    y2="10.37" gradientTransform="translate(0 65.32) scale(1 -1)"
+                                                    gradientUnits="userSpaceOnUse">
+                                                    <stop offset="0" stop-color="#8087ff" />
+                                                    <stop offset=".06" stop-color="#8087ff" stop-opacity=".8" />
+                                                    <stop offset=".12" stop-color="#8087ff" stop-opacity=".59" />
+                                                    <stop offset=".19" stop-color="#8087ff" stop-opacity=".41" />
+                                                    <stop offset=".25" stop-color="#8087ff" stop-opacity=".26" />
+                                                    <stop offset=".32" stop-color="#8087ff" stop-opacity=".15" />
+                                                    <stop offset=".38" stop-color="#8087ff" stop-opacity=".07" />
+                                                    <stop offset=".44" stop-color="#8087ff" stop-opacity=".02" />
+                                                    <stop offset=".5" stop-color="#8087ff" stop-opacity="0" />
+                                                </linearGradient>
+                                            </defs>
+                                            <g id="uuid-8ef96c93-b911-430f-aaf9-d8969dfbec52">
+                                                <path class="ao1"
+                                                    d="M0,16.72v35.34l27.1,11.75c.57.25,1.23.25,1.8,0l22.72-9.85c2.66-1.15,4.38-3.78,4.38-6.68V11.94L28.9.19c-.57-.25-1.23-.25-1.8,0L4.38,10.04c-2.66,1.15-4.38,3.78-4.38,6.68Z" />
+                                                <path class="ao2"
+                                                    d="M26.31,63.23c.43.49,1.04.77,1.69.77s1.26-.28,1.69-.77l12.07-13.74c1.12-1.28,1.74-2.92,1.74-4.62V6.58L28.9.19c-.58-.25-1.23-.25-1.8,0l-14.6,6.33v38.35c0,1.7.62,3.34,1.74,4.62l12.07,13.74Z" />
+                                                <path class="ao0"
+                                                    d="M27.1.19L4.37,10.05c-2.65,1.15-4.37,3.76-4.37,6.65v35.36l27.1,11.75c.29.13.59.19.9.19V0c-.31,0-.61.06-.9.19Z" />
+                                            </g>
+                                            <g id="uuid-d6f30754-996a-45ca-af27-089a9bc40825">
+                                                <path class="ao3"
+                                                    d="M40.64,43.45c.09-.04.19-.04.27,0l5.24,2.59c.05.03.09.08.09.14s-.03.12-.09.14l-11.03,5.44c-.31.15-.66.15-.97,0l-11.03-5.44c-.05-.03-.09-.08-.09-.14s.03-.12.09-.14l5.24-2.59c.09-.04.19-.04.27,0l5.61,2.77c.25.12.54.12.78,0l5.61-2.77h0ZM23.12,36.91c-.05.03-.09.08-.09.14s.03.12.09.14l11.12,5.48c.25.12.54.12.78,0l11.12-5.48c.05-.03.09-.08.09-.14s-.03-.12-.09-.14l-11.38-5.61c-.09-.04-.19-.04-.27,0l-11.38,5.61h0ZM19.87,28.33c-3.34-8.15,7.35-12.68,11.71-5.61.07.11.2.15.31.09,4.73-2.21,8.81,1.18,7.67,6.04-.04.17.04.34.2.42l8.06,3.98s.09.02.13-.01.06-.07.05-.12c-.4-2.28-1.55-4.31-3.58-5.94-.05-.04-.09-.1-.09-.17-.46-5.48-5.08-9.58-10.86-8.99-.07,0-.14-.02-.19-.06-6.91-6.27-17.38-1.9-18.21,7.49,0,.09-.06.16-.14.2-13.15,6.55-5.95,24.63,7.9,16.24-12.35,1.64-11.8-12.52-2.96-13.56h0Z" />
+                                            </g>
+                                        </svg></div>
+                                    <div class="skill-logo-item" title="QGIS"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 128 128">
+                                            <polygon fill="#EE7913"
+                                                points="68.613,69.625 86.891,69.625 71.697,54.625 52.613,54.625 52.613,72.746 68.613,88.548 " />
+                                            <linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="402.5244"
+                                                y1="-220.8706" x2="400.6479" y2="-97.5023"
+                                                gradientTransform="matrix(1 0 0 -1 -300.5195 -92.5547)">
+                                                <stop offset="0" style="stop-color:#589632" />
+                                                <stop offset="1" style="stop-color:#93B023" />
+                                            </linearGradient>
+                                            <polygon fill="url(#SVGID_1_)"
+                                                points="126.613,109.057 94.488,77.625 76.613,77.625 76.613,96.033 107.143,126.625 126.613,126.625 " />
+                                            <polygon fill="#F0E64A"
+                                                points="76.613,77.625 94.488,77.625 86.891,69.625 68.613,69.625 68.613,88.548 76.613,96.033 " />
+                                            <linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="365.4619"
+                                                y1="-221.1455" x2="363.5923" y2="-98.227"
+                                                gradientTransform="matrix(1 0 0 -1 -300.5195 -92.5547)">
+                                                <stop offset="0" style="stop-color:#589632" />
+                                                <stop offset="1" style="stop-color:#93B023" />
+                                            </linearGradient>
+                                            <path fill="url(#SVGID_2_)"
+                                                d="M68.923,101.552c-1.165,0.242-1.769,0.157-4.685,0.157c-20.866,0-38.612-17.158-38.612-39.406 c0-22.248,17.551-39.027,38.612-39.027s37.833,16.78,37.833,39.027c0,3.619-0.451,7.099-1.284,10.398L120.1,92.012 c4.979-8.726,7.765-18.869,7.765-29.857c0-34.289-27.363-59.963-64.016-59.963C27.363,2.191,0,27.696,0,62.154 c0,34.625,27.363,60.638,63.848,60.638c9.417,0,16.069-1.469,23.042-3.761L68.923,101.552z" />
+                                            <polygon opacity="0.15" fill="#FFFFFF"
+                                                points="53.083,54.625 71.697,54.625 126.613,109.057 126.613,126.625 " />
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-premium">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge">
+                                <!-- Automatisation -->
+                                <?xml version="1.0" encoding="UTF-8"?>
+                                <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="m24,12c0,6.617-5.383,12-12,12-2.555,0-5.022-.814-7.066-2.305l-1.268,1.268c-.605.605-1.645.17-1.649-.689l-.018-4.314c-.002-.533.428-.962.96-.96l4.314.018c.859.004,1.294,1.044.689,1.649l-.869.869c1.452.947,3.15,1.464,4.907,1.464,4.963,0,9-4.038,9-9,0-.829.672-1.5,1.5-1.5s1.5.671,1.5,1.5Zm-21,0C3,7.038,7.038,3,12,3c1.769,0,3.463.51,4.913,1.458l-.876.876c-.605.605-.17,1.645.689,1.649l4.314.018c.532.002.962-.428.96-.96l-.018-4.314c-.003-.859-1.044-1.294-1.649-.689l-1.274,1.274c-2.041-1.492-4.488-2.311-7.06-2.311C5.383,0,0,5.383,0,12c0,.829.671,1.5,1.5,1.5s1.5-.671,1.5-1.5Zm13.642-.976l-.227.133c.052.274.085.555.085.844s-.033.57-.085.844l.227.133c.715.418.956,1.336.538,2.052-.279.478-.781.743-1.296.743-.258,0-.518-.066-.756-.205l-.243-.142c-.408.345-.873.617-1.385.799v.276c0,.829-.671,1.5-1.5,1.5s-1.5-.671-1.5-1.5v-.276c-.513-.183-.977-.455-1.385-.799l-.243.142c-.238.139-.499.205-.755.205-.516,0-1.018-.266-1.296-.743-.418-.715-.177-1.634.538-2.052l.227-.133c-.052-.274-.085-.555-.085-.844s.033-.57.085-.844l-.227-.133c-.715-.418-.956-1.336-.538-2.052.417-.716,1.336-.957,2.052-.538l.243.142c.408-.345.873-.617,1.385-.799v-.276c0-.829.671-1.5,1.5-1.5s1.5.671,1.5,1.5v.276c.513.183.977.455,1.385.799l.243-.142c.715-.418,1.632-.179,2.052.538.418.715.177,1.634-.538,2.052Zm-4.642-.524c-.827,0-1.5.673-1.5,1.5s.673,1.5,1.5,1.5,1.5-.673,1.5-1.5-.673-1.5-1.5-1.5Z" />
+                                </svg>
+                            </div>
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Automatisation</h3>
+                                <p class="card-premium__sub">Chaînes de traitements géomatiques</p>
+                                <div class="card-premium__tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">FME</span>
+                                    <span class="tag">ETL</span>
+                                </div>
+                                <div class="skill-logo-strip">
+                                    <div class="skill-logo-item" title="Python">
+                                        <?xml version="1.0" encoding="UTF-8"?>
+                                        <!DOCTYPE svg
+                                            PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+                                        <svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/"
+                                            xmlns:cc="http://web.resource.org/cc/"
+                                            xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+                                            xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg"
+                                            xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="110px"
+                                            height="110px" viewBox="0.21 -0.077 110 110"
+                                            enable-background="new 0.21 -0.077 110 110" xml:space="preserve">
+                                            <linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="63.8159"
+                                                y1="56.6829" x2="118.4934" y2="1.8225"
+                                                gradientTransform="matrix(1 0 0 -1 -53.2974 66.4321)">
+                                                <stop offset="0" style="stop-color:#387EB8" />
+                                                <stop offset="1" style="stop-color:#366994" />
+                                            </linearGradient>
+                                            <path fill="url(#SVGID_1_)"
+                                                d="M55.023-0.077c-25.971,0-26.25,10.081-26.25,12.156c0,3.148,0,12.594,0,12.594h26.75v3.781 c0,0-27.852,0-37.375,0c-7.949,0-17.938,4.833-17.938,26.25c0,19.673,7.792,27.281,15.656,27.281c2.335,0,9.344,0,9.344,0 s0-9.765,0-13.125c0-5.491,2.721-15.656,15.406-15.656c15.91,0,19.971,0,26.531,0c3.902,0,14.906-1.696,14.906-14.406 c0-13.452,0-17.89,0-24.219C82.054,11.426,81.515-0.077,55.023-0.077z M40.273,8.392c2.662,0,4.813,2.15,4.813,4.813 c0,2.661-2.151,4.813-4.813,4.813s-4.813-2.151-4.813-4.813C35.46,10.542,37.611,8.392,40.273,8.392z" />
+                                            <linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="97.0444"
+                                                y1="21.6321" x2="155.6665" y2="-34.5308"
+                                                gradientTransform="matrix(1 0 0 -1 -53.2974 66.4321)">
+                                                <stop offset="0" style="stop-color:#FFE052" />
+                                                <stop offset="1" style="stop-color:#FFC331" />
+                                            </linearGradient>
+                                            <path fill="url(#SVGID_2_)"
+                                                d="M55.397,109.923c25.959,0,26.282-10.271,26.282-12.156c0-3.148,0-12.594,0-12.594H54.897v-3.781 c0,0,28.032,0,37.375,0c8.009,0,17.938-4.954,17.938-26.25c0-23.322-10.538-27.281-15.656-27.281c-2.336,0-9.344,0-9.344,0 s0,10.216,0,13.125c0,5.491-2.631,15.656-15.406,15.656c-15.91,0-19.476,0-26.532,0c-3.892,0-14.906,1.896-14.906,14.406 c0,14.475,0,18.265,0,24.219C28.366,100.497,31.562,109.923,55.397,109.923z M70.148,101.454c-2.662,0-4.813-2.151-4.813-4.813 s2.15-4.813,4.813-4.813c2.661,0,4.813,2.151,4.813,4.813S72.809,101.454,70.148,101.454z" />
+                                        </svg>
+                                    </div>
+                                    <div class="skill-logo-item" title="FME"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 48" fill="none">
+                                            <path fill="#00D7FF"
+                                                d="M93.826 29.189c3.094 0 5.603-2.55 5.603-5.695 0-3.145-2.509-5.695-5.603-5.695s-5.602 2.55-5.602 5.695c0 3.145 2.508 5.695 5.602 5.695Z">
+                                            </path>
+                                            <path fill="#F55215"
+                                                d="M93.826 14.804c3.094 0 5.603-2.55 5.603-5.694 0-3.145-2.509-5.695-5.603-5.695s-5.602 2.55-5.602 5.695c0 3.145 2.508 5.694 5.602 5.694Z">
+                                            </path>
+                                            <path class="currentcardcolor"
+                                                d="M0 0h22.062v5.365H5.894v8.213H19.86v5.044H5.894V32.72H0V0ZM24.2 0h5.14l11.1 15.257v-.025L51.613 0h5.14v32.727H50.86V11.052l-9.4 11.932h-2.04l-9.327-11.982v21.725H24.2V0ZM59.272 0h22.062v5.365H65.166v8.205h13.966v5.052H65.166v8.731h16.176v5.366H59.28L59.272 0Z">
+                                            </path>
+                                            <path fill="#F55215"
+                                                d="M47.97 46.264c1.61 0 2.914-1.327 2.914-2.963 0-1.636-1.305-2.962-2.915-2.962s-2.914 1.326-2.914 2.962c0 1.636 1.305 2.963 2.914 2.963Z">
+                                            </path>
+                                            <path class="currentcardcolor"
+                                                d="M81.326 43.194c0-.51-.106-.98-.34-1.415-.235-.436-.527-.782-.948-1.037a2.628 2.628 0 0 0-1.408-.387c-.535 0-1.02.132-1.45.395-.429.264-.769.617-1.012 1.07a3.074 3.074 0 0 0-.364 1.473c0 .527.121 1.029.364 1.473.243.444.583.806 1.012 1.07.43.263.915.395 1.45.395.437 0 .825-.09 1.19-.264.356-.172.656-.403.898-.7.243-.287.38-.542.47-.888l-1.312.025a1.222 1.222 0 0 1-.72.568c-.162.049-.348.082-.559.082-.283 0-.542-.074-.777-.214a1.47 1.47 0 0 1-.55-.625 1.87 1.87 0 0 1-.179-.593h4.227c0-.115.008-.296.008-.428Zm-4.186-.568c.032-.123.08-.238.138-.345.145-.264.331-.461.566-.593.235-.131.494-.197.778-.197.242 0 .47.05.688.156.218.099.388.239.518.412.13.172.21.362.227.567H77.14ZM68.833 46.214c-.477 0-.915-.131-1.311-.395a2.781 2.781 0 0 1-.923-1.061c-.227-.445-.332-.938-.332-1.482 0-.543.113-1.028.34-1.473.227-.444.534-.806.923-1.07a2.278 2.278 0 0 1 1.303-.394c.3 0 .575.04.826.131.251.09.534.272.72.437.187.164.349.386.414.716v-1.12h1.222v5.538h-1.222v-.987c-.122.288-.219.444-.47.65-.21.173-.421.288-.672.379a2.89 2.89 0 0 1-.818.131Zm.308-1.21c.3 0 .567-.073.81-.23.243-.156.437-.362.574-.625.146-.264.21-.56.21-.88a1.85 1.85 0 0 0-.21-.873 1.539 1.539 0 0 0-.583-.625 1.567 1.567 0 0 0-.81-.23c-.29 0-.558.073-.8.221a1.609 1.609 0 0 0-.584.61c-.145.263-.218.559-.218.904 0 .346.073.659.218.914.146.263.34.46.583.6.251.14.519.215.81.215ZM72.541 40.503h1.231v1.004c.089-.205.202-.386.34-.535a1.498 1.498 0 0 1 1.125-.469h.583v1.12h-.51c-.291 0-.55.074-.777.213-.227.14-.397.354-.518.634-.122.28-.186.609-.186.996v2.575h-1.28l-.008-5.538ZM56.657 41.598h1.093v-1.12h-1.093v-2.114l-1.28.814v1.3h-2.072v-.798c0-.107.016-.172.04-.197.041-.041.13-.058.211-.058h.85l.008-1.078h-1.06c-.43 0-.753.107-.98.313-.218.206-.324.494-.324.872l-.008.947h-1.101v1.119h1.093v4.435h1.263v-4.435h2.073v2.32c0 .568.056.996.21 1.317.138.288.364.568.64.7.259.115.575.098.907.098h.623v-1.102h-.356c-.154 0-.284-.009-.397-.066a.664.664 0 0 1-.283-.297c-.073-.148-.057-.337-.057-.584v-2.386ZM58.187 40.503h1.376l1.069 3.506.097.337h.016l.097-.329 1.037-3.514h.947l.996 3.473.113.37h.016l.13-.386 1.068-3.457h1.352l-1.837 5.538h-1.19l-1.134-3.587h-.008L61.19 46.04h-1.157l-1.846-5.538ZM23.414 46.264c-.478 0-.915-.132-1.311-.395a2.78 2.78 0 0 1-.923-1.062c-.227-.444-.332-.938-.332-1.481 0-.543.113-1.029.34-1.473.226-.453.534-.806.923-1.07a2.278 2.278 0 0 1 1.303-.395c.3 0 .575.041.826.132.25.09.534.271.72.436.187.164.349.387.413.716v-1.12h1.223v5.539h-1.223v-.988c-.121.288-.218.445-.47.65-.21.173-.42.288-.671.379a2.793 2.793 0 0 1-.818.132Zm.308-1.21c.3 0 .566-.074.81-.23.242-.157.437-.362.574-.626.146-.263.21-.56.21-.88 0-.321-.072-.61-.21-.873a1.539 1.539 0 0 0-.583-.625 1.474 1.474 0 0 0-.81-.23c-.29 0-.558.074-.809.222a1.55 1.55 0 0 0-.583.609c-.146.263-.218.56-.218.905 0 .346.072.658.218.913.146.264.34.461.583.601.243.14.534.214.818.214ZM36.028 43.227c0-.51-.105-.98-.34-1.415-.235-.436-.526-.782-.947-1.037a2.628 2.628 0 0 0-1.41-.387c-.533 0-1.02.132-1.448.395-.43.264-.77.617-1.012 1.07a3.074 3.074 0 0 0-.365 1.473c0 .527.122 1.029.365 1.473.243.444.583.806 1.012 1.07.429.263.915.395 1.449.395.437 0 .826-.09 1.19-.264.364-.172.656-.403.899-.7.243-.287.38-.542.47-.888l-1.312.025a1.219 1.219 0 0 1-.72.568c-.163.049-.349.082-.56.082-.283 0-.542-.074-.777-.214a1.471 1.471 0 0 1-.55-.625 1.875 1.875 0 0 1-.178-.593h4.226c.008-.123.008-.304.008-.428Zm-4.178-.568c.033-.123.081-.238.138-.345a1.47 1.47 0 0 1 .567-.593c.234-.131.493-.197.777-.197.243 0 .47.05.688.156.219.099.389.239.526.412.138.172.21.362.227.567H31.85ZM29.397 38.413c-.43 0-.753.107-.98.313-.218.206-.324.494-.324.872l-.008.947h-1.1v1.11h1.092v4.428h1.263v-4.428h1.093v-1.11H29.34v-.799c0-.107.017-.173.04-.197.041-.041.13-.058.211-.058h.85l.009-1.078h-1.053ZM17.552 46.255c-.655 0-1.206-.115-1.643-.337-.437-.222-.761-.518-.972-.872a2.242 2.242 0 0 1-.315-1.152h1.32c0 .033 0 .066.008.099 0 .032.008.065.016.098.032.198.113.37.25.535.138.165.316.28.543.37.227.091.486.132.793.132.365 0 .656-.041.9-.123.234-.083.412-.206.533-.362.122-.165.179-.362.179-.61a.732.732 0 0 0-.203-.534 1.498 1.498 0 0 0-.558-.354 6.21 6.21 0 0 0-.907-.239 8.521 8.521 0 0 1-1.336-.386 2.51 2.51 0 0 1-.963-.675c-.26-.297-.397-.683-.397-1.152 0-.412.097-.774.291-1.087.195-.312.494-.56.899-.74.405-.181.907-.272 1.514-.272s1.085.09 1.49.272c.404.18.712.436.915.765.202.33.307.716.307 1.16h-1.32a.912.912 0 0 0-.153-.526 1.037 1.037 0 0 0-.47-.362c-.21-.09-.478-.132-.793-.132-.34 0-.616.041-.818.132-.203.09-.348.197-.421.337a.92.92 0 0 0-.122.47c0 .205.065.37.203.51.137.14.332.254.59.345.26.09.6.173 1.021.239.502.09.931.222 1.303.386a2.3 2.3 0 0 1 .907.708c.227.304.348.691.348 1.152 0 .46-.121.864-.364 1.202-.243.337-.583.584-1.02.757-.437.164-.955.246-1.555.246ZM41.776 46.255c-.656 0-1.206-.115-1.643-.337-.438-.222-.761-.518-.972-.872a2.22 2.22 0 0 1-.316-1.152h1.32c0 .033 0 .066.008.099 0 .032.008.065.016.098.033.198.114.37.251.535.138.165.316.28.543.37.226.09.486.132.793.132.364 0 .656-.041.899-.123.235-.083.413-.206.534-.362.122-.165.178-.362.178-.61a.732.732 0 0 0-.202-.534 1.498 1.498 0 0 0-.559-.354 6.21 6.21 0 0 0-.907-.239 8.51 8.51 0 0 1-1.335-.386 2.451 2.451 0 0 1-.964-.675c-.259-.297-.388-.683-.388-1.152 0-.412.097-.774.291-1.087.194-.312.494-.56.899-.74.404-.181.906-.272 1.514-.272.607 0 1.085.09 1.49.272.404.18.712.436.914.765.203.33.308.716.308 1.16h-1.32a.913.913 0 0 0-.154-.526c-.097-.157-.259-.272-.47-.362-.21-.09-.477-.132-.793-.132-.34 0-.615.041-.817.132-.203.09-.349.197-.421.337a.92.92 0 0 0-.122.47c0 .205.065.37.203.51.137.14.332.254.59.345.26.09.6.173 1.02.239.503.09.932.222 1.304.386.373.165.672.404.907.708.227.304.348.691.348 1.152 0 .46-.121.864-.364 1.202-.243.337-.583.584-1.02.757-.446.164-.964.246-1.563.246ZM3.125 46.272a2.177 2.177 0 0 1-1.409-.51 2.148 2.148 0 0 1-.485-.593v.938H.008v-7.611h1.287v2.23l-.032.732c.121-.214.267-.403.461-.568.195-.165.405-.288.64-.378.235-.091.486-.132.745-.132.51 0 .963.132 1.368.395.405.263.72.625.955 1.07.235.452.349.946.349 1.48 0 .536-.114 1.038-.349 1.482-.234.453-.55.807-.955 1.07a2.35 2.35 0 0 1-1.352.395ZM2.89 45.07c.292 0 .559-.075.81-.215.243-.14.445-.345.583-.608.146-.264.218-.568.218-.922 0-.354-.072-.642-.218-.905a1.552 1.552 0 0 0-.583-.61 1.537 1.537 0 0 0-.81-.221c-.291 0-.566.074-.81.23a1.718 1.718 0 0 0-.582.625c-.146.264-.219.56-.219.88 0 .322.073.626.219.89a1.614 1.614 0 0 0 1.392.855ZM6.088 46.922h.907c.186 0 .34-.033.47-.099a.824.824 0 0 0 .307-.271c.081-.115.162-.288.251-.519l.065-.189-2.097-5.3h1.352l1.288 3.366.137.576.146-.568 1.263-3.365 1.376-.008-2.137 5.43c-.033.091-.073.182-.113.272-.041.09-.073.173-.114.264-.194.42-.38.732-.575.938a1.596 1.596 0 0 1-.655.428c-.243.082-.56.123-.956.123H6.08l.008-1.078Z">
+                                            </path>
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-premium">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge">
+                                <!-- Webmapping competence -->
+                                <?xml version="1.0" encoding="UTF-8"?>
+                                <svg class="skill-logo" xmlns="http://www.w3.org/2000/svg" version="1.1"
+                                    viewBox="0 0 683.38 699.93">
+                                    <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+                                    <defs>
+                                        <style>
+                                            .st0 {
+                                                fill: #212121;
+                                            }
+                                        </style>
+                                    </defs>
+                                    <path id="webmapping" class="st0"
+                                        d="M533.38,349.93c82.84,0,150,67.16,150,150,0,62.09-47.33,127.16-140,196.67-5.93,4.44-14.07,4.44-20,0-92.67-69.5-140-134.58-140-196.67,0-82.84,67.16-150,150-150ZM350.79,483.29c-.49,5.48-.74,11.03-.74,16.64,0,40.03,15.22,78.7,42.41,116.25-18.02,31.97-38.58,50.38-59.08,50.38-39.9,0-80.02-69.8-101.26-173.46l-1.94-9.82h120.61ZM179.1,483.29c12.16,69.41,32.77,128.46,59.74,169.78-85.43-25.23-156.55-83.72-198.38-160.48l-4.88-9.3h143.52ZM533.38,449.93c-27.61,0-50,22.39-50,50s22.39,50,50,50,50-22.39,50-50-22.39-50-50-50ZM447.53,266.61c1.26,16.14,2.07,32.72,2.4,49.64l.16,20.32c-37.14,18.97-66.96,50.24-84.09,88.44l-3.47,8.29h-140.02c-3.77-31.53-5.85-65.11-5.85-100.01,0-11.43.22-22.72.66-33.84l.8-16.55,1.11-16.28h228.3ZM169,266.63c-1.54,21.67-2.34,43.94-2.34,66.66,0,27.65,1.18,54.64,3.45,80.67l1.9,19.34H15.26C5.35,401.72,0,368.13,0,333.28c0-22.83,2.3-45.13,6.67-66.68l162.33.02h0ZM660.1,266.61c4.37,21.54,6.67,43.84,6.67,66.68,0,13.05-.75,25.92-2.21,38.57-33.29-34.09-79.76-55.26-131.18-55.26-11.4,0-22.55,1.04-33.38,3.03l-.35-15.65h0l-.6-15.49-1.29-21.86,162.33-.02h.01ZM427.93,13.5c100.61,29.7,181.41,105.59,217.85,203.11h-153.03c-10.52-80.55-31.88-149.74-61.23-197.44l-3.6-5.67h0ZM238.84,13.5c-29.36,44.98-51.18,110.97-62.77,188.46l-2.05,14.66H20.99C56.94,120.4,136.06,45.25,234.78,14.72l4.06-1.23h0ZM333.38,0C377.34,0,421.57,84.73,440.51,206.11l1.56,10.49h-217.39C242.67,89.64,288.17,0,333.38,0Z" />
+                                </svg>
+                            </div>
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Cartographie en ligne</h3>
+                                <p class="card-premium__sub">Programmation web & webmapping</p>
+                                <div class="card-premium__tags">
+                                    <span class="tag">HTML</span>
+                                    <span class="tag">CSS</span>
+                                    <span class="tag">JavaScript</span>
+                                </div>
+                                <div class="skill-logo-strip">
+                                    <div class="skill-logo-item" title="HTML">
+                                        <svg class="skill-logo" xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 362.8 512">
+
+                                            <defs>
+                                                <style>
+                                                    .ai0 {
+                                                        fill: #ebebeb;
+                                                    }
+
+                                                    .ai1 {
+                                                        fill: #f16529;
+                                                    }
+
+                                                    .ai2 {
+                                                        fill: #e44d26;
+                                                    }
+
+                                                    .ai3 {
+                                                        fill: #fff;
+                                                    }
+                                                </style>
+                                            </defs>
+                                            <path class="currentcardcolor"
+                                                d="M33.8,0h23v22.8h21.2V0h23v69h-23v-23h-21v23h-23.2M131.4,23h-20.3V0h63.7v23h-20.4v46h-23M184.9,0h24.1l14.8,24.3L238.6,0h24.1v69h-23v-34.2l-16.1,24.8-16.1-24.8v34.2h-22.6M274.1,0h23v46.2h32.6v22.8h-55.6" />
+                                            <path class="ai2" d="M33,471L0,100.6h362.8l-33,370.2-148.7,41.2" />
+                                            <path class="ai1" d="M181.4,480.5V131h148.3l-28.3,316" />
+                                            <path class="ai0"
+                                                d="M67.4,176.3h114v45.4h-64.2l4.2,46.5h60v45.3h-101.6M81.8,336.3h45.6l3.2,36.3,50.8,13.6v47.4l-93.2-26" />
+                                            <path class="ai3"
+                                                d="M295,176.3h-113.8v45.4h109.6M286.7,268.2h-105.5v45.4h56l-5.3,59-50.7,13.6v47.2l93-25.8" />
+                                        </svg>
+                                    </div>
+                                    <div class="skill-logo-item" title="CSS"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362.73401 511.99998">
+                                            <defs id="defs3478" />
+                                            <g inkscape:label="Calque 1" inkscape:groupmode="layer" id="layer1"
+                                                transform="translate(-193.633,-276.3622)">
+                                                <g id="g3013" transform="translate(119,276.3622)">
+                                                    <polygon id="polygon2989"
+                                                        points="437.367,100.62 404.321,470.819 255.778,512 107.644,470.877 74.633,100.62 "
+                                                        style="fill:#264de4" />
+                                                    <polygon id="polygon2991"
+                                                        points="376.03,447.246 404.27,130.894 256,130.894 256,480.523 "
+                                                        style="fill:#2965f1" />
+                                                    <polygon id="polygon2993"
+                                                        points="150.31,268.217 154.38,313.627 256,313.627 256,268.217 "
+                                                        style="fill:#ebebeb" />
+                                                    <polygon id="polygon2995"
+                                                        points="256,176.305 255.843,176.305 142.132,176.305 146.26,221.716 256,221.716 "
+                                                        style="fill:#ebebeb" />
+                                                    <polygon id="polygon2997"
+                                                        points="256,433.399 256,386.153 255.801,386.206 205.227,372.55 201.994,336.333 177.419,336.333 156.409,336.333 162.771,407.634 255.791,433.457 "
+                                                        style="fill:#ebebeb" />
+                                                    <path class="currentcardcolor" id="path2999"
+                                                        d="m 160,0 55,0 0,23 -32,0 0,23 32,0 0,23 -55,0 z"
+                                                        inkscape:connector-curvature="0" />
+                                                    <path class="currentcardcolor" id="path3001"
+                                                        d="m 226,0 55,0 0,20 -32,0 0,4 32,0 0,46 -55,0 0,-21 32,0 0,-4 -32,0 z"
+                                                        inkscape:connector-curvature="0" />
+                                                    <path class="currentcardcolor" id="path3003"
+                                                        d="m 292,0 55,0 0,20 -32,0 0,4 32,0 0,46 -55,0 0,-21 32,0 0,-4 -32,0 z"
+                                                        inkscape:connector-curvature="0" />
+                                                    <polygon id="polygon3005"
+                                                        points="311.761,313.627 306.49,372.521 255.843,386.191 255.843,433.435 348.937,407.634 349.62,399.962 360.291,280.411 361.399,268.217 369.597,176.305 255.843,176.305 255.843,221.716 319.831,221.716 315.699,268.217 255.843,268.217 255.843,313.627 "
+                                                        style="fill:#ffffff" />
+                                                </g>
+                                            </g>
+                                        </svg></div>
+                                    <div class="skill-logo-item" title="JavaScript"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730.2 1034">
+                                            <style>
+                                                .cls-2 {
+                                                    fill: #fefefd;
+                                                }
+
+                                                .cls-3 {
+                                                    fill: #e4a42a;
+                                                }
+
+                                                .cls-4 {
+                                                    fill: #f0bd24;
+                                                }
+
+                                                .cls-5 {
+                                                    fill: #ebeae8;
+                                                }
+                                            </style>
+                                            <g id="JS_logo">
+                                                <polygon class="cls-3"
+                                                    points="0 202.23 730.2 202.22 664.9 949.36 363.46 1034 67.96 949.34 0 202.23" />
+                                                <polygon class="cls-4"
+                                                    points="366.47 263.13 366.53 970.59 608.15 902.21 665.93 264.2 366.47 263.13" />
+                                                <path class="currentcardcolor"
+                                                    d="M296.46.02c-.48-.17,1.17,1,2.14,1h42.95c.35,34.54.3,102.53.18,136.49-38.6,5.22-74.76.16-112.14,2.5v-47.43s65.31-.05,65.31-.05L294.46.02h2Z" />
+                                                <polygon class="currentcardcolor"
+                                                    points="503.36 1.16 503.36 49.91 458.23 50.07 503.35 94.27 503.35 138.83 389.38 138.83 389.37 94.16 434.13 93.95 389.34 50.08 389.46 1.15 503.36 1.16" />
+                                                <polygon class="cls-5"
+                                                    points="366.43 356 186.83 354.96 161.61 633.47 366.6 633.94 366.46 541.02 258.46 541.02 264.64 448.1 366.43 448.1 366.43 356" />
+                                                <polygon class="cls-5"
+                                                    points="258.07 678.94 264.82 750.99 366.43 780.22 366.43 875.79 179.06 822.58 165.57 678.93 258.07 678.94" />
+                                                <polygon class="cls-2"
+                                                    points="366.43 356 558.42 354.96 578.55 501.83 485.68 501.83 481.17 448.1 366.43 448.1 366.43 356" />
+                                                <polygon class="cls-2"
+                                                    points="366.46 541.02 580.46 542.01 554.37 821.97 366.43 875.79 366.43 780.22 467.04 751.19 476.49 633.02 366.6 633.94 366.46 541.02" />
+                                            </g>
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-premium">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge">
+                                <!-- Base données -->
+                                <svg id="Layer_1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                                    class="basedonnees" data-name="Layer 1">
+                                    <path
+                                        d="m23.196 19.134-.974-.562c.166-.497.278-1.019.278-1.572s-.111-1.075-.278-1.572l.974-.562c.478-.276.642-.888.366-1.366s-.887-.643-1.366-.366l-.973.562c-.705-.794-1.644-1.375-2.723-1.594v-1.101c0-.552-.448-1-1-1s-1 .448-1 1v1.101c-1.079.22-2.018.801-2.723 1.594l-.973-.562c-.48-.277-1.09-.111-1.366.366-.276.479-.112 1.09.366 1.366l.974.562c-.166.497-.278 1.019-.278 1.572s.111 1.075.278 1.572l-.974.562c-.478.276-.642.888-.366 1.366.278.482.896.639 1.366.366l.973-.562c.705.794 1.644 1.375 2.723 1.594v1.101c0 .553.448 1 1 1s1-.447 1-1v-1.101c1.079-.22 2.018-.801 2.723-1.594l.973.562c.47.273 1.088.116 1.366-.366.276-.479.112-1.09-.366-1.366zm-5.696-.634c-.827 0-1.5-.673-1.5-1.5s.673-1.5 1.5-1.5 1.5.673 1.5 1.5-.673 1.5-1.5 1.5zm-17.5-14c0-2.485 3.806-4.5 8.5-4.5s8.5 2.015 8.5 4.5-3.806 4.5-8.5 4.5-8.5-2.015-8.5-4.5zm11.542 19.233c-.977.172-2.008.267-3.042.267-4.224 0-8.5-1.447-8.5-4.214v-.96c1.876 1.334 4.92 2.174 8.5 2.174.317 0 .625-.014.933-.027.52 1.054 1.238 1.989 2.109 2.761zm-11.542-13.166v-2.167c1.876 1.596 4.92 2.6 8.5 2.6.86 0 1.682-.067 2.468-.18-.85.898-1.514 1.971-1.938 3.16-.177.006-.349.02-.53.02-4.865 0-8.5-1.812-8.5-3.433zm0 5v-1.74c1.876 1.334 4.92 2.174 8.5 2.174.02 0 .039-.002.059-.002-.036.329-.059.663-.059 1.002 0 .686.084 1.352.229 1.995-.077.002-.152.005-.229.005-4.865 0-8.5-1.812-8.5-3.434z" />
+                                </svg>
+                            </div>
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Bases de données</h3>
+                                <p class="card-premium__sub">Conception et gestion de BDD spatiales</p>
+                                <div class="card-premium__tags">
+                                    <span class="tag">PostgreSQL</span>
+                                    <span class="tag">PostGIS</span>
+                                    <span class="tag">PySQL</span>
+                                </div>
+                                <div class="skill-logo-strip">
+                                    <div class="skill-logo-item" title="PostgreSQL"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432.071 445.383">
+                                            <g id="orginal"
+                                                style="fill-rule:nonzero;clip-rule:nonzero;stroke:#000000;stroke-miterlimit:4;">
+                                            </g>
+                                            <g id="Layer_x0020_3"
+                                                style="fill-rule:nonzero;clip-rule:nonzero;fill:none;stroke:#FFFFFF;stroke-width:12.4651;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;">
+                                                <path
+                                                    style="fill:#000000;stroke:#000000;stroke-width:37.3953;stroke-linecap:butt;stroke-linejoin:miter;"
+                                                    d="M323.205,324.227c2.833-23.601,1.984-27.062,19.563-23.239l4.463,0.392c13.517,0.615,31.199-2.174,41.587-7c22.362-10.376,35.622-27.7,13.572-23.148c-50.297,10.376-53.755-6.655-53.755-6.655c53.111-78.803,75.313-178.836,56.149-203.322 C352.514-5.534,262.036,26.049,260.522,26.869l-0.482,0.089c-9.938-2.062-21.06-3.294-33.554-3.496c-22.761-0.374-40.032,5.967-53.133,15.904c0,0-161.408-66.498-153.899,83.628c1.597,31.936,45.777,241.655,98.47,178.31 c19.259-23.163,37.871-42.748,37.871-42.748c9.242,6.14,20.307,9.272,31.912,8.147l0.897-0.765c-0.281,2.876-0.157,5.689,0.359,9.019c-13.572,15.167-9.584,17.83-36.723,23.416c-27.457,5.659-11.326,15.734-0.797,18.367c12.768,3.193,42.305,7.716,62.268-20.224 l-0.795,3.188c5.325,4.26,4.965,30.619,5.72,49.452c0.756,18.834,2.017,36.409,5.856,46.771c3.839,10.36,8.369,37.05,44.036,29.406c29.809-6.388,52.6-15.582,54.677-101.107" />
+                                                <path style="fill:#336791;stroke:none;"
+                                                    d="M402.395,271.23c-50.302,10.376-53.76-6.655-53.76-6.655c53.111-78.808,75.313-178.843,56.153-203.326c-52.27-66.785-142.752-35.2-144.262-34.38l-0.486,0.087c-9.938-2.063-21.06-3.292-33.56-3.496c-22.761-0.373-40.026,5.967-53.127,15.902 c0,0-161.411-66.495-153.904,83.63c1.597,31.938,45.776,241.657,98.471,178.312c19.26-23.163,37.869-42.748,37.869-42.748c9.243,6.14,20.308,9.272,31.908,8.147l0.901-0.765c-0.28,2.876-0.152,5.689,0.361,9.019c-13.575,15.167-9.586,17.83-36.723,23.416 c-27.459,5.659-11.328,15.734-0.796,18.367c12.768,3.193,42.307,7.716,62.266-20.224l-0.796,3.188c5.319,4.26,9.054,27.711,8.428,48.969c-0.626,21.259-1.044,35.854,3.147,47.254c4.191,11.4,8.368,37.05,44.042,29.406c29.809-6.388,45.256-22.942,47.405-50.555 c1.525-19.631,4.976-16.729,5.194-34.28l2.768-8.309c3.192-26.611,0.507-35.196,18.872-31.203l4.463,0.392c13.517,0.615,31.208-2.174,41.591-7c22.358-10.376,35.618-27.7,13.573-23.148z" />
+                                                <path
+                                                    d="M215.866,286.484c-1.385,49.516,0.348,99.377,5.193,111.495c4.848,12.118,15.223,35.688,50.9,28.045c29.806-6.39,40.651-18.756,45.357-46.051c3.466-20.082,10.148-75.854,11.005-87.281" />
+                                                <path
+                                                    d="M173.104,38.256c0,0-161.521-66.016-154.012,84.109c1.597,31.938,45.779,241.664,98.473,178.316c19.256-23.166,36.671-41.335,36.671-41.335" />
+                                                <path
+                                                    d="M260.349,26.207c-5.591,1.753,89.848-34.889,144.087,34.417c19.159,24.484-3.043,124.519-56.153,203.329" />
+                                                <path style="stroke-linejoin:bevel;"
+                                                    d="M348.282,263.953c0,0,3.461,17.036,53.764,6.653c22.04-4.552,8.776,12.774-13.577,23.155c-18.345,8.514-59.474,10.696-60.146-1.069c-1.729-30.355,21.647-21.133,19.96-28.739c-1.525-6.85-11.979-13.573-18.894-30.338 c-6.037-14.633-82.796-126.849,21.287-110.183c3.813-0.789-27.146-99.002-124.553-100.599c-97.385-1.597-94.19,119.762-94.19,119.762" />
+                                                <path
+                                                    d="M188.604,274.334c-13.577,15.166-9.584,17.829-36.723,23.417c-27.459,5.66-11.326,15.733-0.797,18.365c12.768,3.195,42.307,7.718,62.266-20.229c6.078-8.509-0.036-22.086-8.385-25.547c-4.034-1.671-9.428-3.765-16.361,3.994z" />
+                                                <path
+                                                    d="M187.715,274.069c-1.368-8.917,2.93-19.528,7.536-31.942c6.922-18.626,22.893-37.255,10.117-96.339c-9.523-44.029-73.396-9.163-73.436-3.193c-0.039,5.968,2.889,30.26-1.067,58.548c-5.162,36.913,23.488,68.132,56.479,64.938" />
+                                                <path
+                                                    style="fill:#FFFFFF;stroke-width:4.155;stroke-linecap:butt;stroke-linejoin:miter;"
+                                                    d="M172.517,141.7c-0.288,2.039,3.733,7.48,8.976,8.207c5.234,0.73,9.714-3.522,9.998-5.559c0.284-2.039-3.732-4.285-8.977-5.015c-5.237-0.731-9.719,0.333-9.996,2.367z" />
+                                                <path
+                                                    style="fill:#FFFFFF;stroke-width:2.0775;stroke-linecap:butt;stroke-linejoin:miter;"
+                                                    d="M331.941,137.543c0.284,2.039-3.732,7.48-8.976,8.207c-5.238,0.73-9.718-3.522-10.005-5.559c-0.277-2.039,3.74-4.285,8.979-5.015c5.239-0.73,9.718,0.333,10.002,2.368z" />
+                                                <path
+                                                    d="M350.676,123.432c0.863,15.994-3.445,26.888-3.988,43.914c-0.804,24.748,11.799,53.074-7.191,81.435" />
+                                                <path style="stroke-width:3;" d="M0,60.232" />
+                                            </g>
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-premium">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge">
+                                <!-- Statistiques -->
+                                <?xml version="1.0" encoding="UTF-8"?>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="statistiques" data-name="Layer 1"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M23,22H5a3,3,0,0,1-3-3V1A1,1,0,0,0,0,1V19a5.006,5.006,0,0,0,5,5H23a1,1,0,0,0,0-2Z" />
+                                    <path d="M6,20a1,1,0,0,0,1-1V12a1,1,0,0,0-2,0v7A1,1,0,0,0,6,20Z" />
+                                    <path d="M10,10v9a1,1,0,0,0,2,0V10a1,1,0,0,0-2,0Z" />
+                                    <path d="M15,13v6a1,1,0,0,0,2,0V13a1,1,0,0,0-2,0Z" />
+                                    <path d="M20,9V19a1,1,0,0,0,2,0V9a1,1,0,0,0-2,0Z" />
+                                    <path
+                                        d="M6,9a1,1,0,0,0,.707-.293l3.586-3.586a1.025,1.025,0,0,1,1.414,0l2.172,2.172a3,3,0,0,0,4.242,0l5.586-5.586A1,1,0,0,0,22.293.293L16.707,5.878a1,1,0,0,1-1.414,0L13.121,3.707a3,3,0,0,0-4.242,0L5.293,7.293A1,1,0,0,0,6,9Z" />
+                                </svg>
+                            </div>
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Statistiques</h3>
+                                <p class="card-premium__sub">Analyses statistiques & datavisualisation</p>
+                                <div class="card-premium__tags">
+                                    <span class="tag">RStudio</span>
+                                    <span class="tag">Flourish</span>
+                                </div>
+                                <div class="skill-logo-strip">
+                                    <div class="skill-logo-item" title="RStudio"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 619.59 619.59">
+                                            <defs>
+                                                <style>
+                                                    .r0 {
+                                                        fill: #fff;
+                                                    }
+
+                                                    .r1 {
+                                                        fill: #75aadb;
+                                                    }
+                                                </style>
+                                            </defs>
+                                            <circle class="r1" cx="309.8" cy="309.8" r="309.8" />
+                                            <path class="r0"
+                                                d="M415.82,408.67h33.6v26.1h-51.3l-85-127.4h-45.3v101.3h44.3v26.1h-111.5v-26.1h38.3v-224.5l-38.3-4.7v-24.7c14.5,3.3,27.1,5.6,42.9,5.6,23.8,0,48.1-5.6,71.9-5.6,46.2,0,89.1,21,89.1,72.3,0,39.7-23.8,64.9-60.7,75.6l72,106ZM267.82,282.17l24.3.5c59.3.9,82.1-21.9,82.1-52.3,0-35.5-25.7-49.5-58.3-49.5-15.4,0-31.3,1.4-48.1,3.3v98Z" />
+                                        </svg></div>
+                                    <div class="skill-logo-item" title="Flourish"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218.49 218.48">
+                                            <path class="currentcardcolor"
+                                                d="M119.48,218.38l-20.49.1-6.56-68.69-53.19,43.85-14.4-14.38,43.87-53.21L.2,119.54c-.27-7.13-.27-13.43.01-20.53l68.53-6.64L25.03,39.54l14.19-14.77,53.22,43.89L99,0l20.46.07,6.54,68.66,53.01-43.82,14.59,14.56-43.86,52.85,68.74,6.79-.19,20.43-68.54,6.58,43.84,52.95-14.36,14.57-53.23-43.81-6.53,68.56Z" />
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-premium">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge">
+                                <!-- Design -->
+                                <svg id="Layer_1" height="512" viewBox="0 0 24 24" width="512"
+                                    xmlns="http://www.w3.org/2000/svg" data-name="Layer 1">
+                                    <path
+                                        d="m12.883 15.216-7.935 7.935a2.9 2.9 0 1 1 -4.1-4.1l7.935-7.935zm4.217-8.316a2.967 2.967 0 0 0 -4.1 0l-2.8 2.8 4.1 4.1 2.8-2.8a2.9 2.9 0 0 0 0-4.1zm-12.237-1.755 1.55.442.442 1.55a1.191 1.191 0 0 0 2.29 0l.442-1.55 1.55-.442a1.191 1.191 0 0 0 0-2.29l-1.55-.442-.442-1.55a1.191 1.191 0 0 0 -2.29 0l-.442 1.55-1.55.442a1.191 1.191 0 0 0 0 2.29zm12 12 1.55.442.442 1.55a1.191 1.191 0 0 0 2.29 0l.442-1.55 1.55-.442a1.191 1.191 0 0 0 0-2.29l-1.55-.442-.442-1.55a1.191 1.191 0 0 0 -2.29 0l-.442 1.55-1.55.442a1.191 1.191 0 0 0 0 2.29zm.893-12.645 1.355.387.389 1.357a1.042 1.042 0 0 0 2 0l.387-1.355 1.357-.389a1.042 1.042 0 0 0 0-2l-1.355-.387-.389-1.357a1.042 1.042 0 0 0 -2 0l-.387 1.355-1.357.389a1.042 1.042 0 0 0 0 2z" />
+                                </svg>
+                            </div>
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Design graphique</h3>
+                                <p class="card-premium__sub">Design graphique et cartographique</p>
+                                <div class="card-premium__tags">
+                                    <span class="tag">Illustrator</span>
+                                    <span class="tag">Photoshop</span>
+                                    <span class="tag">Canva</span>
+                                </div>
+                                <div class="skill-logo-strip">
+                                    <div class="skill-logo-item" title="Illustrator">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="a" viewBox="0 0 250 250"
+                                            data-zotero-connector-injected="true">
+                                            <defs>
+                                                <style>
+                                                    .b {
+                                                        fill: #300;
+                                                    }
+
+                                                    .c {
+                                                        fill: #ff9a00;
+                                                    }
+                                                </style>
+                                            </defs>
+                                            <rect class="b" width="250" height="250" rx="42.74" ry="42.74" />
+                                            <path class="c"
+                                                d="M122.11,66.15h-37.41l-42.97,115.62h33.48l5.58-17.27h42.98l5.58,17.27h34.5l-41.73-115.62ZM102.27,135.65h-12.17l12.17-37.69,12.17,37.69h-12.17Z" />
+                                            <rect class="c" x="168.12" y="90.74" width="30.98" height="91.03" />
+                                            <path class="c"
+                                                d="M200.12,74.28c.09,8.49-6.78,14.49-16.5,14.41-9.73.08-16.59-5.92-16.5-14.41-.09-8.49,6.78-14.49,16.5-14.41,9.73-.08,16.59,5.92,16.5,14.41Z" />
+                                        </svg>
+                                    </div>
+                                    <div class="skill-logo-item" title="Photoshop"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 240 234"
+                                            style="enable-background:new 0 0 240 234;">
+                                            <style type="text/css">
+                                                .st0 {
+                                                    fill: #001E36;
+                                                }
+
+                                                .st1 {
+                                                    fill: #31A8FF;
+                                                }
+                                            </style>
+                                            <g id="Layer_2_1_">
+                                                <g id="Surfaces">
+                                                    <g id="Photo_Surface">
+                                                        <g id="Outline_no_shadow">
+                                                            <path class="st0"
+                                                                d="M42.5,0h155C221,0,240,19,240,42.5v149c0,23.5-19,42.5-42.5,42.5h-155C19,234,0,215,0,191.5v-149 C0,19,19,0,42.5,0z" />
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g id="Outlined_Mnemonics_Logos">
+                                                    <g id="Ps">
+                                                        <path class="st1"
+                                                            d="M54,164.1V61.2c0-0.7,0.3-1.1,1-1.1c1.7,0,3.3,0,5.6-0.1c2.4-0.1,4.9-0.1,7.6-0.2c2.7-0.1,5.6-0.1,8.7-0.2 c3.1-0.1,6.1-0.1,9.1-0.1c8.2,0,15,1,20.6,3.1c5,1.7,9.6,4.5,13.4,8.2c3.2,3.2,5.7,7.1,7.3,11.4c1.5,4.2,2.3,8.5,2.3,13 c0,8.6-2,15.7-6,21.3c-4,5.6-9.6,9.8-16.1,12.2c-6.8,2.5-14.3,3.4-22.5,3.4c-2.4,0-4,0-5-0.1c-1-0.1-2.4-0.1-4.3-0.1v32.1 c0.1,0.7-0.4,1.3-1.1,1.4c-0.1,0-0.2,0-0.4,0H55.2C54.4,165.4,54,165,54,164.1z M75.8,79.4V113c1.4,0.1,2.7,0.2,3.9,0.2H85 c3.9,0,7.8-0.6,11.5-1.8c3.2-0.9,6-2.8,8.2-5.3c2.1-2.5,3.1-5.9,3.1-10.3c0.1-3.1-0.7-6.2-2.3-8.9c-1.7-2.6-4.1-4.6-7-5.7 c-3.7-1.5-7.7-2.1-11.8-2c-2.6,0-4.9,0-6.8,0.1C77.9,79.2,76.5,79.3,75.8,79.4L75.8,79.4z" />
+                                                        <path class="st1"
+                                                            d="M192,106.9c-3-1.6-6.2-2.7-9.6-3.4c-3.7-0.8-7.4-1.3-11.2-1.3c-2-0.1-4.1,0.2-6,0.7c-1.3,0.3-2.4,1-3.1,2 c-0.5,0.8-0.8,1.8-0.8,2.7c0,0.9,0.4,1.8,1,2.6c0.9,1.1,2.1,2,3.4,2.7c2.3,1.2,4.7,2.3,7.1,3.3c5.4,1.8,10.6,4.3,15.4,7.3 c3.3,2.1,6,4.9,7.9,8.3c1.6,3.2,2.4,6.7,2.3,10.3c0.1,4.7-1.3,9.4-3.9,13.3c-2.8,4-6.7,7.1-11.2,8.9c-4.9,2.1-10.9,3.2-18.1,3.2 c-4.6,0-9.1-0.4-13.6-1.3c-3.5-0.6-7-1.7-10.2-3.2c-0.7-0.4-1.2-1.1-1.1-1.9v-17.4c0-0.3,0.1-0.7,0.4-0.9 c0.3-0.2,0.6-0.1,0.9,0.1c3.9,2.3,8,3.9,12.4,4.9c3.8,1,7.8,1.5,11.8,1.5c3.8,0,6.5-0.5,8.3-1.4c1.6-0.7,2.7-2.4,2.7-4.2 c0-1.4-0.8-2.7-2.4-4c-1.6-1.3-4.9-2.8-9.8-4.7c-5.1-1.8-9.8-4.2-14.2-7.2c-3.1-2.2-5.7-5.1-7.6-8.5c-1.6-3.2-2.4-6.7-2.3-10.2 c0-4.3,1.2-8.4,3.4-12.1c2.5-4,6.2-7.2,10.5-9.2c4.7-2.4,10.6-3.5,17.7-3.5c4.1,0,8.3,0.3,12.4,0.9c3,0.4,5.9,1.2,8.6,2.3 c0.4,0.1,0.8,0.5,1,0.9c0.1,0.4,0.2,0.8,0.2,1.2v16.3c0,0.4-0.2,0.8-0.5,1C192.9,107.1,192.4,107.1,192,106.9z" />
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </svg></div>
+                                    <div class="skill-logo-item" title="Canva">
+                                        <svg class="skill-logo" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+                                            viewBox="0 0 1000 1000">
+                                            <circle fill="#7D2AE7" cx="500" cy="500" r="500" />
+                                            <radialGradient id="SVGID_1_" cx="-518.2288208" cy="995.4498901"
+                                                r="0.5263158"
+                                                gradientTransform="matrix(956.0023804 -1116.0019531 -1116.0019531 -956.0023804 1606545.125 374194.40625)"
+                                                gradientUnits="userSpaceOnUse">
+                                                <stop offset="0" style="stop-color:#6420FF" />
+                                                <stop offset="1" style="stop-color:#6420FF;stop-opacity:0" />
+                                            </radialGradient>
+                                            <circle fill="url(#SVGID_1_)" cx="500" cy="500" r="500" />
+                                            <radialGradient
+                                                id="SVGID_00000117647336901685724320000015110313155365707427_"
+                                                cx="-518.6608887" cy="995.4567871" r="0.5263158"
+                                                gradientTransform="matrix(957.4968262 1352.49646 1352.49646 -957.4968262 -849470.875 1654747.375)"
+                                                gradientUnits="userSpaceOnUse">
+                                                <stop offset="0" style="stop-color:#00C4CC" />
+                                                <stop offset="1" style="stop-color:#00C4CC;stop-opacity:0" />
+                                            </radialGradient>
+                                            <circle
+                                                fill="url(#SVGID_00000117647336901685724320000015110313155365707427_)"
+                                                cx="500" cy="500" r="500" />
+                                            <radialGradient
+                                                id="SVGID_00000075881692766492370910000017058772241445797514_"
+                                                cx="-518.2340698" cy="995.6984863" r="0.5263158"
+                                                gradientTransform="matrix(1023.0001221 -1030.0015869 -473.7113647 -470.4913025 1002020.375 -64428.1367188)"
+                                                gradientUnits="userSpaceOnUse">
+                                                <stop offset="0" style="stop-color:#6420FF" />
+                                                <stop offset="1" style="stop-color:#6420FF;stop-opacity:0" />
+                                            </radialGradient>
+                                            <circle
+                                                fill="url(#SVGID_00000075881692766492370910000017058772241445797514_)"
+                                                cx="500" cy="500" r="500" />
+                                            <radialGradient
+                                                id="SVGID_00000016049705552293927210000005799934364463053756_"
+                                                cx="-518.7322998" cy="995.3734741" r="0.5263158"
+                                                gradientTransform="matrix(595.9987183 1371.9995117 2298.4060059 -998.4311523 -1978199.625 1705647.125)"
+                                                gradientUnits="userSpaceOnUse">
+                                                <stop offset="0" style="stop-color:#00C4CC;stop-opacity:0.725916" />
+                                                <stop offset="0.0001" style="stop-color:#00C4CC" />
+                                                <stop offset="1" style="stop-color:#00C4CC;stop-opacity:0" />
+                                            </radialGradient>
+                                            <circle
+                                                fill="url(#SVGID_00000016049705552293927210000005799934364463053756_)"
+                                                cx="500" cy="500" r="500" />
+                                            <path fill="#FFFFFF" d="M898.8052368,527.4105225c-1.342041,0-2.5368042,0.8999634-3.1315308,2.6894531
+	c-8.1105347,23.0842896-19.0579224,36.8631592-28.0631714,36.8631592c-5.1737061,0-7.2631226-5.7683716-7.2631226-14.8262329
+	c0-22.5842285,13.5841675-70.5447693,20.34729-92.4353333c0.7999878-2.2568359,1.2526245-4.6221008,1.3474121-7.0152588
+	c0-6.3678894-3.4841919-9.5021057-12.0894775-9.5021057c-8.6105347,0-19.3052979,3.6815796-28.9578857,20.6963196
+	c-3.3842163-15.0247498-13.5315552-21.5921021-27.7105713-21.5921021c-16.3684082,0-32.1894531,10.5473633-45.2262573,27.6120911
+	c-13.0315552,17.0647583-28.3052979,22.7363281-39.8474121,19.9500122
+	c8.3052979-20.2484131,11.3421631-35.4226074,11.3421631-46.6663208c0-17.6621094-8.7053223-28.3084412-22.7842407-28.3084412
+	c-21.4473877,0-33.7841797,20.4473877-33.7841797,41.940033c0,16.6168213,7.5157471,33.7315674,24.1315308,42.039978
+	c-13.8842163,31.3916016-34.1789551,59.802124-41.8894653,59.802124c-9.9526367,0-12.8895264-48.6578979-12.2894897-83.4837036
+	c0.2947388-19.950531,1.989502-20.9952393,1.989502-27.0646973c0-3.4326477-2.2894897-5.8210754-11.2947388-5.8210754
+	c-21.0421143,0-27.6105957,17.8610535-28.5579224,38.358429c-0.3631592,7.7715759-1.5789185,15.4799805-3.6315918,22.9847412
+	c-8.8526001,31.4420776-26.9631348,55.2736816-38.8052368,55.2736816c-5.5210571,0-6.9631348-5.5210571-6.9631348-12.6842651
+	c0-22.5889282,12.6368408-50.8978577,12.6368408-74.9773254c0-17.7610474-7.7631836-28.9552612-22.4421387-28.9552612
+	c-17.2105103,0-40.0473633,20.5473633-61.6394653,58.9552612c7.1147156-29.4031372,10-57.9105225-10.9947205-57.9105225
+	c-4.5689697,0.0705261-9.0547485,1.2305298-13.0847473,3.3831482c-2.8857727,1.4926453-4.4279175,4.1789551-4.2289429,7.1642151
+	c1.9900208,31.393158-25.2736816,111.6405334-51.1441956,111.6405334c-4.7263489,0-6.965271-5.0737305-6.965271-13.331543
+	c0-22.5895386,13.4826355-70.4484558,20.2489624-92.3884583c0.8241882-2.3878784,1.2773438-4.8878784,1.3431396-7.4131775
+	c0-5.9700012-3.6816101-9.054718-12.0894775-9.054718c-9.2536621,0-19.2536621,3.5326233-28.9552917,20.5473633
+	c-3.3831482-15.0247498-13.5325928-21.5921021-27.6615601-21.5921021c-23.2341919,0-49.2541809,24.5773621-60.6468506,56.6668396
+	c-15.2736511,42.7868652-46.0699768,84.081604-87.512619,84.081604c-37.6121063,0-57.4626312-31.2947388-57.4626312-80.6984558
+	c0-71.4431458,52.4378815-129.7515869,91.2936859-129.7515869c18.6068268,0,27.4626312,11.841095,27.4626312,30
+	c0,21.9905701-12.2389526,32.1895142-12.2389526,40.5473938c0,2.5373535,2.0894775,5.0747375,6.3184204,5.0747375
+	c16.9152832,0,36.7663269-19.8505554,36.7663269-46.9152527c0-27.0647583-21.9405518-46.915802-60.8457947-46.915802
+	c-64.2289581,0-128.9057922,64.6768188-128.9057922,147.5126038c0,65.9199829,32.5373688,105.6726685,88.7563171,105.6726685
+	c38.358429,0,71.8905029-29.7999878,90-64.6789551c2.039978,28.9052734,15.1247253,43.9315186,35.0747375,43.9315186
+	c17.7610474,0,32.1394958-10.5473022,43.1341858-29.1525269c4.2289734,19.4525757,15.4231873,29.005249,30,29.005249
+	c16.7163391,0,30.6468506-10.6000366,43.930542-30.2526855c-0.1989441,15.4263306,3.3331604,29.9526367,16.7163086,29.9526367
+	c6.3184204,0,13.8805237-1.4420776,15.2236938-6.9631348c14.0299988-58.2610474,48.9073486-105.8231506,59.5547485-105.8231506
+	c3.1315308,0,3.9789429,2.98526,3.9789429,6.6168213c0,15.8210449-11.1473389,48.2589417-11.1473389,68.9537048
+	c0,22.4368286,9.505188,37.2157593,29.1578979,37.2157593c21.7894287,0,43.9262695-26.668396,58.7052002-65.6721191
+	c4.6263428,36.4194946,14.6263428,65.819519,30.2000122,65.819519c19.2000122,0,53.2841797-40.3474121,73.9263916-83.1326599
+	c8.0631104,1.0447693,20.2525635,0.7958069,31.8947144-7.462616c-4.9263306,12.5868225-7.8632202,26.3679199-7.8632202,40.1005249
+	c0,39.7000122,18.9052734,50.7946777,35.2263794,50.7946777c17.7578735,0,32.1367798-10.5473022,43.1315308-29.1525269
+	c3.6315918,16.7631226,12.8842163,28.9525757,29.9526367,28.9525757c26.663208,0,49.8473511-27.2631226,49.8473511-49.6526489
+	C904.3262939,531.0473633,901.7894897,527.4105225,898.8052368,527.4105225z M345.0747375,564.8737183
+	c-10.7957764,0-15.0247498-10.8947144-15.0247498-27.0631714c0-28.0595093,19.2036743-75.024231,39.552124-75.024231
+	c8.8557739,0,12.2389221,10.4973755,12.2389221,23.2831421
+	C381.8410339,514.5773926,363.5821228,564.8737183,345.0747375,564.8737183L345.0747375,564.8737183z M714.1315918,480.9952698
+	c-6.4210815-7.6621094-8.7579346-18.1094971-8.7579346-27.363678c0-11.4426575,4.1790161-21.0942383,9.2052612-21.0942383
+	c5.0210571,0,6.5158081,4.925293,6.5158081,11.7910767C721.0947266,455.7710571,717.0157471,472.5868225,714.1315918,480.9952698
+	L714.1315918,480.9952698z M797.663208,564.8737183c-10.7474365,0-14.9790039-12.4842529-14.9790039-27.0631714
+	c0-27.1142273,19.2052612-75.024231,39.7052612-75.024231c8.8526611,0,12.0368652,10.3479004,12.0368652,23.2831421
+	C834.4263306,514.5773926,816.4684448,564.8737183,797.663208,564.8737183L797.663208,564.8737183z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-premium">
+                            <div class="card-premium__accent"></div>
+                            <div class="card-premium__badge">
+                                <!-- Bureautique -->
+                                <?xml version="1.0" encoding="UTF-8"?>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="bureautique" data-name="Layer 1"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M19,1H5C2.239,1,0,3.239,0,6V14c0,2.761,2.239,5,5,5h6v2H7c-.553,0-1,.448-1,1s.447,1,1,1h10c.553,0,1-.448,1-1s-.447-1-1-1h-4v-2h6c2.761,0,5-2.239,5-5V6c0-2.761-2.239-5-5-5ZM6.802,15.359c-1.909-.449-3.404-2.058-3.729-3.992-.469-2.791,1.377-5.249,3.927-5.767v4.485c0,.53,.211,1.039,.586,1.414l3.169,3.169c-1.093,.724-2.482,1.036-3.952,.691Zm5.367-2.105l-2.875-2.875c-.188-.188-.293-.442-.293-.707V5.601c2.282,.463,4,2.48,4,4.899,0,1.019-.308,1.964-.832,2.754Zm7.832,1.746h-3c-.552,0-1-.448-1-1s.448-1,1-1h3c.552,0,1,.448,1,1s-.448,1-1,1Zm0-4h-3c-.552,0-1-.448-1-1s.448-1,1-1h3c.552,0,1,.448,1,1s-.448,1-1,1Zm0-4h-3c-.552,0-1-.448-1-1s.448-1,1-1h3c.552,0,1,.448,1,1s-.448,1-1,1Z" />
+                                </svg>
+                            </div>
+                            <div class="card-premium__body">
+                                <h3 class="card-premium__title">Bureautique</h3>
+                                <p class="card-premium__sub">Suites bureautiques et collaboration</p>
+                                <div class="card-premium__tags">
+                                    <span class="tag">Microsoft Office</span>
+                                    <span class="tag">Google Workspace</span>
+                                </div>
+                                <div class="skill-logo-strip">
+                                    <div class="skill-logo-item" title="Microsoft Office"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 23">
+                                            <path fill="#f35325" d="M1 1h10v10H1z" />
+                                            <path fill="#81bc06" d="M12 1h10v10H12z" />
+                                            <path fill="#05a6f0" d="M1 12h10v10H1z" />
+                                            <path fill="#ffba08" d="M12 12h10v10H12z" />
+                                        </svg></div>
+                                    <div class="skill-logo-item" title="Google Workspace"><svg class="skill-logo"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21.56 22">
+                                            <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1) -->
+                                            <defs>
+                                                <style>
+                                                    .gg0 {
+                                                        fill: #4285f4;
+                                                    }
+
+                                                    .gg1 {
+                                                        fill: #fbbc05;
+                                                    }
+
+                                                    .gg2 {
+                                                        fill: #34a853;
+                                                    }
+
+                                                    .gg3 {
+                                                        fill: #ea4335;
+                                                    }
+                                                </style>
+                                            </defs>
+                                            <path class="gg0"
+                                                d="M21.56,11.25c0-.78-.07-1.53-.2-2.25h-10.36v4.26h5.92c-.26,1.37-1.04,2.53-2.21,3.31v2.77h3.57c2.08-1.92,3.28-4.74,3.28-8.09Z" />
+                                            <path class="gg2"
+                                                d="M11,22c2.97,0,5.46-.98,7.28-2.66l-3.57-2.77c-.98.66-2.23,1.06-3.71,1.06-2.86,0-5.29-1.93-6.16-4.53H1.18v2.84c1.81,3.59,5.52,6.06,9.82,6.06Z" />
+                                            <path class="gg1"
+                                                d="M4.84,13.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09v-2.84H1.18c-.75,1.48-1.18,3.15-1.18,4.93s.43,3.45,1.18,4.93l2.85-2.22s.81-.62.81-.62Z" />
+                                            <path class="gg3"
+                                                d="M11,4.38c1.62,0,3.06.56,4.21,1.64l3.15-3.15c-1.91-1.78-4.39-2.87-7.36-2.87C6.7,0,2.99,2.47,1.18,6.07l3.66,2.84c.87-2.6,3.3-4.53,6.16-4.53Z" />
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <!-- ✎ CONTACT : e-mail, téléphone, texte et envoi du formulaire se règlent dans le bloc CONTACT en haut de interactif.js.
+                 Le lien LinkedIn est repris du bouton LinkedIn de l'en-tête (attribut href). Le texte « Tous droits réservés » est plus bas. -->
+            <section id="contact" class="contact">
+                <div class="section-block">
+                    <div class="section-block__header">
+                        <!-- Contact -->
+                        <?xml version="1.0" encoding="UTF-8"?>
+                        <svg xmlns="http://www.w3.org/2000/svg" id="Filled" viewBox="0 0 24 24" width="512"
+                            height="512">
+                            <path
+                                d="M23.954,5.542,15.536,13.96a5.007,5.007,0,0,1-7.072,0L.046,5.542C.032,5.7,0,5.843,0,6V18a5.006,5.006,0,0,0,5,5H19a5.006,5.006,0,0,0,5-5V6C24,5.843,23.968,5.7,23.954,5.542Z" />
+                            <path
+                                d="M14.122,12.546l9.134-9.135A4.986,4.986,0,0,0,19,1H5A4.986,4.986,0,0,0,.744,3.411l9.134,9.135A3.007,3.007,0,0,0,14.122,12.546Z" />
+                        </svg>
+                        <h2 class="section-block__title">Contact</h2>
+                    </div>
+                    <form class="formulaire">
+                        <input type="text" placeholder="Nom">
+                        <input type="email" placeholder="Email">
+                        <textarea placeholder="Message"></textarea>
+                        <button>Envoyer</button>
+                    </form>
+                </div>
+            </section>
+            <span>
+                Tous droits réservés Dorian Savy
+            </span>
+        </div>
+    </footer>
+    <!-- ── Modal projet ──────────────────────────────────────── -->
+    <div id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+
+        <!-- Fond cliquable pour fermer -->
+        <div class="modal__backdrop"></div>
+
+        <div class="modal__panel">
+
+            <!-- Bouton fermer -->
+            <button class="modal__close" aria-label="Fermer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+
+            <!-- Navigation entre cartes de la même rubrique -->
+            <div class="modal__card-nav" id="modal-card-nav" aria-hidden="true">
+                <button class="modal__card-nav-btn" id="modal-card-prev" aria-label="Carte précédente">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <span class="modal__card-nav-label" id="modal-card-nav-label"></span>
+                <button class="modal__card-nav-btn" id="modal-card-next" aria-label="Carte suivante">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Colonne gauche : texte -->
+            <div class="modal__left">
+
+                <!-- En-tête : icône + titre -->
+                <div class="modal__header">
+                    <div class="modal__logo-slot" id="modal-logo">
+                        <!-- Logo dynamique injecté par JS -->
+                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5.5" y="5.5" width="12" height="12" rx="3.5" stroke="var(--blue)"
+                                stroke-width="1.4" fill="rgba(0,123,255,0.12)" />
+                            <rect x="22.5" y="5.5" width="12" height="12" rx="3.5" stroke="var(--blue)"
+                                stroke-width="1.4" fill="rgba(0,123,255,0.06)" opacity="0.7" />
+                            <rect x="5.5" y="22.5" width="12" height="12" rx="3.5" stroke="var(--blue)"
+                                stroke-width="1.4" fill="rgba(0,123,255,0.06)" opacity="0.7" />
+                            <rect x="22.5" y="22.5" width="12" height="12" rx="3.5" stroke="var(--blue)"
+                                stroke-width="1.4" fill="rgba(0,123,255,0.12)" />
+                        </svg>
+                    </div>
+                    <div class="modal__header-text">
+                        <span class="modal__category" id="modal-category">Cartographie</span>
+                        <h2 class="modal__title" id="modal-title">Titre du projet</h2>
+                    </div>
+                </div>
+
+                <!-- Mention de confidentialité (projets et stages uniquement) -->
+                <p class="modal__confid" role="note">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <rect x="5" y="11" width="14" height="9" rx="2" />
+                        <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+                    </svg>
+                    <span>Dans le respect de la clause de confidentialité signée avec les entreprises, certaines
+                        informations ou travaux visuels n'ont pas pu être partagés&nbsp;!</span>
+                </p>
+                <style>
+                    .modal__confid {
+                        display: none;
+                        align-items: center;
+                        gap: 10px;
+                        margin: 1.4rem 0 0;
+                        padding: .8rem 1.3rem;
+                        border-radius: 12px;
+                        font-size: 1.25rem;
+                        line-height: 1.45;
+                        font-style: italic;
+                        color: #5c6b73;
+                        background: color-mix(in srgb, var(--blue) 7%, transparent);
+                        border-left: 3px solid color-mix(in srgb, var(--blue) 55%, transparent)
+                    }
+
+                    .is-exp .modal__confid {
+                        display: flex
+                    }
+
+                    .modal__confid svg {
+                        width: 18px;
+                        height: 18px;
+                        flex: none;
+                        color: var(--blue)
+                    }
+                </style>
+
+                <!-- Séparateur -->
+                <div class="modal__divider"></div>
+
+                <!-- Description -->
+                <div class="modal__section">
+                    <h3 class="modal__section-label">
+                        <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.4" />
+                            <line x1="8" y1="7.5" x2="8" y2="11.5" stroke="currentColor" stroke-width="1.4"
+                                stroke-linecap="round" />
+                            <circle cx="8" cy="5.25" r="0.75" fill="currentColor" />
+                        </svg>
+                        Description
+                    </h3>
+                    <p class="modal__text" id="modal-desc"></p>
+                </div>
+
+                <!-- Méthode -->
+                <div class="modal__section">
+                    <h3 class="modal__section-label">
+                        <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="2.5" y1="4" x2="13.5" y2="4" stroke="currentColor" stroke-width="1.4"
+                                stroke-linecap="round" />
+                            <line x1="2.5" y1="8" x2="9.5" y2="8" stroke="currentColor" stroke-width="1.4"
+                                stroke-linecap="round" />
+                            <line x1="2.5" y1="12" x2="6.5" y2="12" stroke="currentColor" stroke-width="1.4"
+                                stroke-linecap="round" />
+                        </svg>
+                        Méthodologie
+                    </h3>
+                    <p class="modal__text" id="modal-method"></p>
+                </div>
+
+                <!-- Outils -->
+                <div class="modal__section">
+                    <h3 class="modal__section-label">
+                        <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2.5 L13.5 6 L6.5 13 L2.5 13.5 L3 9.5 Z" stroke="currentColor"
+                                stroke-width="1.4" stroke-linejoin="round" />
+                            <line x1="9" y1="3.5" x2="12.5" y2="7" stroke="currentColor" stroke-width="1.4"
+                                stroke-linecap="round" />
+                        </svg>
+                        Outils utilisés
+                    </h3>
+                    <div class="modal__tools" id="modal-tools"></div>
+                </div>
+
+            </div>
+
+            <!-- Colonne droite : image -->
+            <div class="modal__right">
+            </div>
+
+        </div>
+    </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <script src="./logos.js"></script>
+    <script src="./galerie.js"></script>
+    <script src="./interactif.js"></script>
+    <script src="./fiche.js"></script>
+    <script src="./schema.js"></script>
+    <script src="./chiffres.js"></script>
+</body>
+
+</html>

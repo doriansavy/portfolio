@@ -1,0 +1,39 @@
+/* Chiffres clés : même largeur/cadre que les autres rubriques, colonnes égales quel que soit leur nombre */
+.is-exp .modal__section#exp-stats{background:#fff;border:1px solid var(--border);border-radius:20px;padding:28px}
+.exp-stats{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:16px;width:100%}
+.exp-stats div{position:relative;min-width:0}
+.exp-stats div i{display:block;width:34px;height:34px;margin-bottom:12px;color:#fff;opacity:.95}
+.exp-stats div i svg{width:100%;height:100%}
+.exp-stats div b{font-size:3rem}
+@media(max-width:700px){.exp-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Titres de rubriques avec pictogramme */
+.is-exp .modal__section-label{display:flex;align-items:center;gap:10px}
+.is-exp .modal__section-label svg{width:22px;height:22px;flex:none;opacity:1;stroke:var(--blue);fill:none}
+.is-exp .modal__section-label svg *{stroke:var(--blue);stroke-width:1.8}
+.is-exp #exp-phases{margin-top:-1rem}
+/* Croix et flèches fixes au scroll : l'animation d'ouverture laissait une transform sur le panneau, qui rattachait les boutons fixes au contenu */
+.is-exp .modal__panel{animation-fill-mode:backwards;transform:none}
+.is-exp .modal__close,.is-exp .modal__card-nav{position:fixed;top:1.8rem;z-index:50}
+.is-exp .modal__close{left:1.8rem}
+.is-exp .modal__card-nav{right:1.8rem}
+
+/* Badge Stage / Projet professionnel : dans le corps de la carte, sous la barre colorée */
+#projets-grid .card-premium__body>.proj-badge{display:flex;width:fit-content;margin:0 0 14px}
+#projets-grid .card-premium:has(.proj-badge) .card-premium__body{padding-top:40px}
+
+/* Cartes d une même ligne : même hauteur que la plus haute (espace blanc en bas si besoin) */
+#projets-grid{align-items:stretch!important;grid-auto-rows:auto}
+#projets-grid .card-premium{align-self:stretch!important;height:auto!important}
+#projets-grid .card-premium__body{flex:1 1 auto}
+
+/* Carte projet dont data-image est « logook » : logo centré verticalement entre le haut de la carte et la barre verte, avec de l'air autour */
+#projets-grid .card-premium .proj-img:has(img[src*="logook" i]){flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 44px}
+#projets-grid .card-premium .proj-img img[src*="logook" i]{height:auto;max-height:100%;object-fit:contain}
+
+/* Bouton « Voir le résultat » : à droite, sous les flèches de navigation (bureau ; sur mobile il reste en bas) */
+@media(min-width:901px){
+.is-exp .modal__result{top:calc(1.8rem + 56px)!important;right:1.8rem!important;left:auto!important}
+.is-exp:has(.modal__result) .modal__close{top:1.8rem!important}
+}
+/* Pas d'ancrage de scroll : évite un décalage quand le contenu change d'une fiche à l'autre */
+.is-exp .modal__panel{overflow-anchor:none}
